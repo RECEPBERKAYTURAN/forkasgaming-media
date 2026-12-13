@@ -1,14 +1,96 @@
 [
- {"id": "epic-ucretsiz", "ad": "Epic Games Store", "tip": "epic_free", "oyun": "UCRETSIZ", "kademe": 1},
- {"id": "gamerpower-steam", "ad": "GamerPower", "tip": "gamerpower", "oyun": "UCRETSIZ", "kademe": 2},
- {"id": "steam-cs2", "ad": "CS2 (Steam resmi)", "tip": "steam_news", "appid": 730, "oyun": "CS2", "kademe": 1},
- {"id": "steam-pubg", "ad": "PUBG (Steam resmi)", "tip": "steam_news", "appid": 578080, "oyun": "PUBG", "kademe": 1},
- {"id": "hltv-rss", "ad": "HLTV", "tip": "rss", "url": "https://www.hltv.org/rss/news", "oyun": "CS2", "kademe": 2},
- {"id": "gn-tr-espor", "ad": "Google News (TR espor)", "tip": "google_news", "sorgu": "espor (Eternal Fire OR \"FUT Esports\" OR \"BBL Esports\" OR \"Papara SuperMassive\" OR \"Galatasaray Espor\" OR \"Beşiktaş Espor\" OR \"Fenerbahçe Espor\") when:2d", "oyun": null, "kademe": 2},
- {"id": "gn-cs2", "ad": "Google News (CS2)", "tip": "google_news", "sorgu": "CS2 (Major OR IEM OR BLAST OR PGL OR transfer) when:2d", "oyun": "CS2", "kademe": 2},
- {"id": "gn-val", "ad": "Google News (Valorant)", "tip": "google_news", "sorgu": "VALORANT (VCT OR Masters OR Champions OR transfer) when:2d", "oyun": "VAL", "kademe": 2},
- {"id": "gn-lol", "ad": "Google News (LoL)", "tip": "google_news", "sorgu": "\"League of Legends\" (Worlds OR MSI OR LEC OR TCL OR transfer) when:2d", "oyun": "LOL", "kademe": 2},
- {"id": "gn-pubg", "ad": "Google News (PUBG)", "tip": "google_news", "sorgu": "\"PUBG Mobile\" OR \"PUBG\" turnuva OR esports when:2d", "oyun": "PUBG", "kademe": 2},
- {"id": "gn-fc", "ad": "Google News (EA FC)", "tip": "google_news", "sorgu": "\"EA SPORTS FC\" OR \"FC Pro\" OR \"EA FC\" when:2d", "oyun": "FC", "kademe": 2},
- {"id": "gn-gta6", "ad": "Google News (GTA 6)", "tip": "google_news", "sorgu": "\"GTA 6\" OR \"GTA VI\" Rockstar when:2d", "oyun": "GTA6", "kademe": 2}
+ {
+  "id": "epic-ucretsiz",
+  "ad": "Epic Games Store",
+  "tip": "epic_free",
+  "oyun": "UCRETSIZ",
+  "kademe": 1
+ },
+ {
+  "id": "gamerpower-steam",
+  "ad": "GamerPower",
+  "tip": "gamerpower",
+  "oyun": "UCRETSIZ",
+  "kademe": 2
+ },
+ {
+  "id": "steam-cs2",
+  "ad": "CS2 (Steam resmi)",
+  "tip": "steam_news",
+  "appid": 730,
+  "oyun": "CS2",
+  "kademe": 1
+ },
+ {
+  "id": "steam-pubg",
+  "ad": "PUBG (Steam resmi)",
+  "tip": "steam_news",
+  "appid": 578080,
+  "oyun": "PUBG",
+  "kademe": 1
+ },
+ {
+  "id": "hltv-rss",
+  "ad": "HLTV",
+  "tip": "rss",
+  "url": "https://www.hltv.org/rss/news",
+  "oyun": "CS2",
+  "kademe": 2
+ },
+ {
+  "id": "gn-tr-espor",
+  "ad": "Google News (TR espor)",
+  "tip": "google_news",
+  "sorgu": "espor OR e-spor when:2d",
+  "oyun": null,
+  "kademe": 2
+ },
+ {
+  "id": "gn-cs2",
+  "ad": "Google News (CS2)",
+  "tip": "google_news",
+  "sorgu": "CS2 (Major OR IEM OR BLAST OR PGL OR transfer) when:2d",
+  "oyun": "CS2",
+  "kademe": 2
+ },
+ {
+  "id": "gn-val",
+  "ad": "Google News (Valorant)",
+  "tip": "google_news",
+  "sorgu": "VALORANT (VCT OR Masters OR Champions OR transfer) when:2d",
+  "oyun": "VAL",
+  "kademe": 2
+ },
+ {
+  "id": "gn-lol",
+  "ad": "Google News (LoL)",
+  "tip": "google_news",
+  "sorgu": "\"League of Legends\" when:2d",
+  "oyun": "LOL",
+  "kademe": 2
+ },
+ {
+  "id": "gn-pubg",
+  "ad": "Google News (PUBG)",
+  "tip": "google_news",
+  "sorgu": "\"PUBG Mobile\" OR \"PUBG\" turnuva OR esports when:2d",
+  "oyun": "PUBG",
+  "kademe": 2
+ },
+ {
+  "id": "gn-fc",
+  "ad": "Google News (EA FC)",
+  "tip": "google_news",
+  "sorgu": "\"EA SPORTS FC\" OR \"FC Pro\" OR \"EA FC\" when:2d",
+  "oyun": "FC",
+  "kademe": 2
+ },
+ {
+  "id": "gn-gta6",
+  "ad": "Google News (GTA 6)",
+  "tip": "google_news",
+  "sorgu": "\"GTA 6\" OR \"GTA VI\" Rockstar when:2d",
+  "oyun": "GTA6",
+  "kademe": 2
+ }
 ]

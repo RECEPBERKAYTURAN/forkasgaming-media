@@ -25,6 +25,8 @@ HAVUZ = ROOT / "havuz"
 KAYNAKLAR = HAVUZ / "kaynaklar.json"
 DURUM = HAVUZ / "durum.json"
 GORULEN = HAVUZ / "gorulen.json"
+AKTIF = HAVUZ / "aktif.json"
+AKTIF_SAAT = 14  # son.md bu kadar saatlik birikimi gösterir
 TR = timezone(timedelta(hours=3))
 UA = {"User-Agent": "forkasgaming-havuz/1.0 (+https://github.com/RECEPBERKAYTURAN/forkasgaming-media)"}
 MAX_PER_SOURCE = 25
@@ -229,14 +231,17 @@ def main():
     gorulen = {k: v for k, v in gorulen.items() if datetime.fromisoformat(v) > esik}
 
     # sırala: kademe 1 önce, sonra yeni tarih
-    yeni.sort(key=lambda x: (x["kademe"], -x["_ts"]))
-    yeni = yeni[:MAX_TOTAL]
     for x in yeni:
-        x.pop("_ts", None)
+        x["ilk_gorulme"] = simdi.isoformat()
+    aktif = [x for x in load(AKTIF, []) if datetime.fromisoformat(x["ilk_gorulme"]) > simdi - timedelta(hours=AKTIF_SAAT)]
+    aktif += yeni
+    save(AKTIF, aktif)
+    yeni_adet = len(yeni)
+    yeni = sorted(aktif, key=lambda x: (x["kademe"], -x.get("_ts", 0)))[:MAX_TOTAL]
 
     stamp = simdi.astimezone(TR).strftime("%d.%m.%Y %H:%M")
     lines = [f"# Haber havuzu · {stamp} TSİ", "",
-             f"Son {WINDOW_HOURS} saatte ilk kez görülen {len(yeni)} haber. Daha önce havuza girenler tekrar gelmez.",
+             f"Son {AKTIF_SAAT} saatte havuza giren {len(yeni)} haber (bu çalışmada {yeni_adet} yeni). Daha önceki günlerde görülenler tekrar gelmez.",
              "Kademe 2 ve ikincil kaynaklar doğrulanmadan aday yapılmaz.", "",
              "| # | Oyun | Başlık | Kaynak | K | Tarih (TSİ) | Link |", "|---|---|---|---|---|---|---|"]
     for i, x in enumerate(yeni, 1):
@@ -248,7 +253,7 @@ def main():
     save(DURUM, durum)
     save(GORULEN, gorulen)
     print("\n".join(rapor))
-    print(f"Toplam yeni: {len(yeni)}")
+    print(f"Bu çalışmada yeni: {yeni_adet} · havuzda: {len(yeni)}")
     return 0
 
 
