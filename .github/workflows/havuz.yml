@@ -1,0 +1,33 @@
+name: Haber havuzu
+
+on:
+  schedule:
+    # 05:15 UTC = 08:15 TSİ, 15:15 UTC = 18:15 TSİ (slotlardan önce)
+    - cron: "15 5 * * *"
+    - cron: "15 15 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: havuz
+  cancel-in-progress: false
+
+jobs:
+  havuz:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests==2.32.3
+      - name: Havuzu güncelle
+        run: python scripts/havuz.py
+      - name: Kaydet
+        run: |
+          git config user.name "forkas-bot"
+          git config user.email "forkas-bot@users.noreply.github.com"
+          git add havuz
+          git diff --cached --quiet || (git commit -m "havuz: $(date -u +%FT%TZ)" && git pull --rebase -q && git push)
