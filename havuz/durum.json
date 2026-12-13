@@ -1,1 +1,98 @@
-{}
+{
+ "epic-ucretsiz": {
+  "aktif": true,
+  "hata_serisi": 0,
+  "son_adet": 1,
+  "toplam_yeni": 1,
+  "son_hata": null,
+  "son_calisma": "2026-12-13T13:33:50.042017+00:00"
+ },
+ "gamerpower-steam": {
+  "aktif": true,
+  "hata_serisi": 0,
+  "son_adet": 1,
+  "toplam_yeni": 1,
+  "son_hata": null,
+  "son_calisma": "2026-12-13T13:33:50.042017+00:00"
+ },
+ "steam-cs2": {
+  "aktif": true,
+  "hata_serisi": 0,
+  "son_adet": 1,
+  "toplam_yeni": 1,
+  "son_hata": null,
+  "son_calisma": "2026-12-13T13:33:50.042017+00:00"
+ },
+ "steam-pubg": {
+  "aktif": true,
+  "hata_serisi": 0,
+  "son_adet": 2,
+  "toplam_yeni": 2,
+  "son_hata": null,
+  "son_calisma": "2026-12-13T13:33:50.042017+00:00"
+ },
+ "hltv-rss": {
+  "aktif": true,
+  "hata_serisi": 0,
+  "son_adet": 10,
+  "toplam_yeni": 10,
+  "son_hata": null,
+  "son_calisma": "2026-12-13T13:33:50.042017+00:00"
+ },
+ "gn-tr-espor": {
+  "aktif": true,
+  "hata_serisi": 0,
+  "son_adet": 0,
+  "toplam_yeni": 0,
+  "son_hata": null,
+  "son_calisma": "2026-12-13T13:33:50.042017+00:00"
+ },
+ "gn-cs2": {
+  "aktif": true,
+  "hata_serisi": 0,
+  "son_adet": 1,
+  "toplam_yeni": 1,
+  "son_hata": null,
+  "son_calisma": "2026-12-13T13:33:50.042017+00:00"
+ },
+ "gn-val": {
+  "aktif": true,
+  "hata_serisi": 0,
+  "son_adet": 2,
+  "toplam_yeni": 2,
+  "son_hata": null,
+  "son_calisma": "2026-12-13T13:33:50.042017+00:00"
+ },
+ "gn-lol": {
+  "aktif": true,
+  "hata_serisi": 0,
+  "son_adet": 0,
+  "toplam_yeni": 0,
+  "son_hata": null,
+  "son_calisma": "2026-12-13T13:33:50.042017+00:00"
+ },
+ "gn-pubg": {
+  "aktif": true,
+  "hata_serisi": 0,
+  "son_adet": 9,
+  "toplam_yeni": 9,
+  "son_hata": null,
+  "son_calisma": "2026-12-13T13:33:50.042017+00:00"
+ },
+ "gn-fc": {
+  "aktif": true,
+  "hata_serisi": 0,
+  "son_adet": 1,
+  "toplam_yeni": 1,
+  "son_hata": null,
+  "son_calisma": "2026-12-13T13:33:50.042017+00:00"
+ },
+ "gn-gta6": {
+  "aktif": true,
+  "hata_serisi": 0,
+  "son_adet": 7,
+  "toplam_yeni": 7,
+  "son_hata": null,
+  "son_calisma": "2026-12-13T13:33:50.042017+00:00"
+ }
+}
