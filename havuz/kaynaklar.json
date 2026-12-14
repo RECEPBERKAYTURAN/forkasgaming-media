@@ -81,7 +81,7 @@
   "id": "gn-fc",
   "ad": "Google News (EA FC)",
   "tip": "google_news",
-  "sorgu": "\"EA SPORTS FC\" OR \"FC Pro\" OR \"EA FC\" when:2d",
+  "sorgu": "\"FC Pro\" OR eChampions OR ePremier OR \"FC Pro Open\" -Reytingi when:2d",
   "oyun": "FC",
   "kademe": 2
  },
@@ -91,6 +91,46 @@
   "tip": "google_news",
   "sorgu": "\"GTA 6\" OR \"GTA VI\" Rockstar when:2d",
   "oyun": "GTA6",
+  "kademe": 2
+ },
+ {
+  "id": "gn-fc-tr",
+  "ad": "Google News (EA FC Türkiye)",
+  "tip": "google_news",
+  "sorgu": "\"EA FC\" espor OR TEFL OR \"Wings Cup\" -Reytingi when:2d",
+  "oyun": "FC",
+  "kademe": 2
+ },
+ {
+  "id": "gn-yama-val",
+  "ad": "Google News (VALORANT yama notları)",
+  "tip": "google_news",
+  "sorgu": "VALORANT (\"patch notes\" OR \"yama notları\") when:3d",
+  "oyun": "VAL",
+  "kademe": 2
+ },
+ {
+  "id": "gn-yama-lol",
+  "ad": "Google News (LoL yama notları)",
+  "tip": "google_news",
+  "sorgu": "\"League of Legends\" (\"patch notes\" OR \"yama notları\") when:3d",
+  "oyun": "LOL",
+  "kademe": 2
+ },
+ {
+  "id": "gn-yama-fc",
+  "ad": "Google News (FC 27 güncelleme)",
+  "tip": "google_news",
+  "sorgu": "\"FC 27\" (\"Title Update\" OR \"Pitch Notes\" OR \"patch notes\" OR güncelleme) -Reytingi when:3d",
+  "oyun": "FC",
+  "kademe": 2
+ },
+ {
+  "id": "gn-yama-pubgm",
+  "ad": "Google News (PUBG Mobile güncelleme)",
+  "tip": "google_news",
+  "sorgu": "\"PUBG Mobile\" (update OR \"patch notes\" OR güncelleme) when:3d",
+  "oyun": "PUBG",
   "kademe": 2
  }
 ]
