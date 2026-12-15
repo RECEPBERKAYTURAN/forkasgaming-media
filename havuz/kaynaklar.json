@@ -148,5 +148,29 @@
   "sorgu": "\"PUBG Mobile\" (update OR \"patch notes\" OR güncelleme) when:3d",
   "oyun": "PUBG",
   "kademe": 2
+ },
+ {
+  "id": "steam-bf6",
+  "ad": "Battlefield 6 (Steam resmi)",
+  "tip": "steam_news",
+  "appid": 2807960,
+  "oyun": "BF6",
+  "kademe": 1
+ },
+ {
+  "id": "gn-bf6",
+  "ad": "Google News (Battlefield 6 / REDSEC)",
+  "tip": "google_news",
+  "sorgu": "(\"Battlefield 6\" OR \"Battlefield REDSEC\") when:2d",
+  "oyun": "BF6",
+  "kademe": 2
+ },
+ {
+  "id": "gn-cod",
+  "ad": "Google News (Call of Duty / Warzone / CDL)",
+  "tip": "google_news",
+  "sorgu": "(\"Modern Warfare 4\" OR \"Call of Duty: Warzone\" OR \"Call of Duty League\") when:2d",
+  "oyun": "COD",
+  "kademe": 2
  }
 ]

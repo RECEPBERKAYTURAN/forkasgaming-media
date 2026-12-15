@@ -36,6 +36,8 @@ WINDOW_HOURS = 30  # bundan eski haberler havuza girmez
 
 OYUN_ANAHTAR = {
     "RMT": ["rematch", "sloclap"],  # önce: "Major Rematch Championship" CS2 sayılmasın
+    "BF6": ["battlefield", "redsec"],  # CS2'den önce: "major" kelimesi karışmasın
+    "COD": ["call of duty", "warzone", "modern warfare", "black ops", "cdl ", "cod league"],  # CS2'den önce: "CDL Major"
     "CS2": ["cs2", "counter-strike", "counter strike", "hltv", "iem ", "blast", "pgl", "major", "esl pro"],
     "VAL": ["valorant", "vct", "vlr", "champions tour"],
     "LOL": ["league of legends", "lol ", "lec", "lck", "worlds", "msi", "tcl", "lolesports"],
