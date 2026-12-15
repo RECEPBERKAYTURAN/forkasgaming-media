@@ -30,6 +30,14 @@
   "kademe": 1
  },
  {
+  "id": "steam-rematch",
+  "ad": "Rematch (Steam resmi)",
+  "tip": "steam_news",
+  "appid": 2138720,
+  "oyun": "RMT",
+  "kademe": 1
+ },
+ {
   "id": "hltv-rss",
   "ad": "HLTV",
   "tip": "rss",
@@ -91,6 +99,14 @@
   "tip": "google_news",
   "sorgu": "\"GTA 6\" OR \"GTA VI\" Rockstar when:2d",
   "oyun": "GTA6",
+  "kademe": 2
+ },
+ {
+  "id": "gn-rematch",
+  "ad": "Google News (Rematch)",
+  "tip": "google_news",
+  "sorgu": "Rematch Sloclap when:2d",
+  "oyun": "RMT",
   "kademe": 2
  },
  {

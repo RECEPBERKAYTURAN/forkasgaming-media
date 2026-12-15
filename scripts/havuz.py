@@ -35,6 +35,7 @@ SEEN_DAYS = 10
 WINDOW_HOURS = 30  # bundan eski haberler havuza girmez
 
 OYUN_ANAHTAR = {
+    "RMT": ["rematch", "sloclap"],  # önce: "Major Rematch Championship" CS2 sayılmasın
     "CS2": ["cs2", "counter-strike", "counter strike", "hltv", "iem ", "blast", "pgl", "major", "esl pro"],
     "VAL": ["valorant", "vct", "vlr", "champions tour"],
     "LOL": ["league of legends", "lol ", "lec", "lck", "worlds", "msi", "tcl", "lolesports"],
