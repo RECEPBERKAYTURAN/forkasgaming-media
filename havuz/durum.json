@@ -5,7 +5,7 @@
   "son_adet": 0,
   "toplam_yeni": 1,
   "son_hata": null,
-  "son_calisma": "2026-12-16T15:57:45.540150+00:00"
+  "son_calisma": "2026-12-16T22:37:01.985329+00:00"
  },
  "gamerpower-steam": {
   "aktif": true,
@@ -13,7 +13,7 @@
   "son_adet": 0,
   "toplam_yeni": 2,
   "son_hata": null,
-  "son_calisma": "2026-12-16T15:57:45.540150+00:00"
+  "son_calisma": "2026-12-16T22:37:01.985329+00:00"
  },
  "steam-cs2": {
   "aktif": true,
@@ -21,7 +21,7 @@
   "son_adet": 0,
   "toplam_yeni": 1,
   "son_hata": null,
-  "son_calisma": "2026-12-16T15:57:45.540150+00:00"
+  "son_calisma": "2026-12-16T22:37:01.985329+00:00"
  },
  "steam-pubg": {
   "aktif": true,
@@ -29,79 +29,79 @@
   "son_adet": 0,
   "toplam_yeni": 3,
   "son_hata": null,
-  "son_calisma": "2026-12-16T15:57:45.540150+00:00"
+  "son_calisma": "2026-12-16T22:37:01.985329+00:00"
  },
  "hltv-rss": {
   "aktif": true,
-  "hata_serisi": 0,
+  "hata_serisi": 1,
   "son_adet": 3,
   "toplam_yeni": 28,
-  "son_hata": null,
+  "son_hata": "403 Client Error: Forbidden for url: https://www.hltv.org/rss/news",
   "son_calisma": "2026-12-16T15:57:45.540150+00:00"
  },
  "gn-tr-espor": {
   "aktif": true,
   "hata_serisi": 0,
-  "son_adet": 13,
-  "toplam_yeni": 66,
+  "son_adet": 4,
+  "toplam_yeni": 70,
   "son_hata": null,
-  "son_calisma": "2026-12-16T15:57:45.540150+00:00"
+  "son_calisma": "2026-12-16T22:37:01.985329+00:00"
  },
  "gn-cs2": {
   "aktif": true,
   "hata_serisi": 0,
-  "son_adet": 1,
+  "son_adet": 0,
   "toplam_yeni": 5,
   "son_hata": null,
-  "son_calisma": "2026-12-16T15:57:45.540150+00:00"
+  "son_calisma": "2026-12-16T22:37:01.985329+00:00"
  },
  "gn-val": {
   "aktif": true,
   "hata_serisi": 0,
   "son_adet": 1,
-  "toplam_yeni": 6,
+  "toplam_yeni": 7,
   "son_hata": null,
-  "son_calisma": "2026-12-16T15:57:45.540150+00:00"
+  "son_calisma": "2026-12-16T22:37:01.985329+00:00"
  },
  "gn-lol": {
   "aktif": true,
   "hata_serisi": 0,
   "son_adet": 1,
-  "toplam_yeni": 32,
+  "toplam_yeni": 33,
   "son_hata": null,
-  "son_calisma": "2026-12-16T15:57:45.540150+00:00"
+  "son_calisma": "2026-12-16T22:37:01.985329+00:00"
  },
  "gn-pubg": {
   "aktif": true,
   "hata_serisi": 0,
-  "son_adet": 4,
-  "toplam_yeni": 27,
+  "son_adet": 1,
+  "toplam_yeni": 28,
   "son_hata": null,
-  "son_calisma": "2026-12-16T15:57:45.540150+00:00"
+  "son_calisma": "2026-12-16T22:37:01.985329+00:00"
  },
  "gn-fc": {
   "aktif": true,
   "hata_serisi": 0,
-  "son_adet": 1,
+  "son_adet": 0,
   "toplam_yeni": 5,
   "son_hata": null,
-  "son_calisma": "2026-12-16T15:57:45.540150+00:00"
+  "son_calisma": "2026-12-16T22:37:01.985329+00:00"
  },
  "gn-gta6": {
   "aktif": true,
   "hata_serisi": 0,
-  "son_adet": 4,
-  "toplam_yeni": 34,
+  "son_adet": 5,
+  "toplam_yeni": 39,
   "son_hata": null,
-  "son_calisma": "2026-12-16T15:57:45.540150+00:00"
+  "son_calisma": "2026-12-16T22:37:01.985329+00:00"
  },
  "gn-fc-tr": {
   "aktif": true,
   "hata_serisi": 0,
-  "son_adet": 1,
+  "son_adet": 0,
   "toplam_yeni": 2,
   "son_hata": null,
-  "son_calisma": "2026-12-16T15:57:45.540150+00:00"
+  "son_calisma": "2026-12-16T22:37:01.985329+00:00"
  },
  "gn-yama-val": {
   "aktif": true,
@@ -109,7 +109,7 @@
   "son_adet": 0,
   "toplam_yeni": 0,
   "son_hata": null,
-  "son_calisma": "2026-12-16T15:57:45.540150+00:00"
+  "son_calisma": "2026-12-16T22:37:01.985329+00:00"
  },
  "gn-yama-lol": {
   "aktif": true,
@@ -117,7 +117,7 @@
   "son_adet": 0,
   "toplam_yeni": 0,
   "son_hata": null,
-  "son_calisma": "2026-12-16T15:57:45.540150+00:00"
+  "son_calisma": "2026-12-16T22:37:01.985329+00:00"
  },
  "gn-yama-fc": {
   "aktif": true,
@@ -125,15 +125,15 @@
   "son_adet": 0,
   "toplam_yeni": 0,
   "son_hata": null,
-  "son_calisma": "2026-12-16T15:57:45.540150+00:00"
+  "son_calisma": "2026-12-16T22:37:01.985329+00:00"
  },
  "gn-yama-pubgm": {
   "aktif": true,
   "hata_serisi": 0,
-  "son_adet": 1,
+  "son_adet": 0,
   "toplam_yeni": 11,
   "son_hata": null,
-  "son_calisma": "2026-12-16T15:57:45.540150+00:00"
+  "son_calisma": "2026-12-16T22:37:01.985329+00:00"
  },
  "steam-rematch": {
   "aktif": true,
@@ -141,7 +141,7 @@
   "son_adet": 0,
   "toplam_yeni": 0,
   "son_hata": null,
-  "son_calisma": "2026-12-16T15:57:45.540150+00:00"
+  "son_calisma": "2026-12-16T22:37:01.985329+00:00"
  },
  "gn-rematch": {
   "aktif": true,
@@ -149,62 +149,62 @@
   "son_adet": 0,
   "toplam_yeni": 0,
   "son_hata": null,
-  "son_calisma": "2026-12-16T15:57:45.540150+00:00"
+  "son_calisma": "2026-12-16T22:37:01.985329+00:00"
  },
  "steam-bf6": {
   "aktif": true,
   "hata_serisi": 0,
-  "son_adet": 0,
-  "toplam_yeni": 1,
+  "son_adet": 1,
+  "toplam_yeni": 2,
   "son_hata": null,
-  "son_calisma": "2026-12-16T15:57:45.540150+00:00"
+  "son_calisma": "2026-12-16T22:37:01.985329+00:00"
  },
  "gn-bf6": {
   "aktif": true,
   "hata_serisi": 0,
   "son_adet": 1,
-  "toplam_yeni": 1,
+  "toplam_yeni": 2,
   "son_hata": null,
-  "son_calisma": "2026-12-16T15:57:45.540150+00:00"
+  "son_calisma": "2026-12-16T22:37:01.985329+00:00"
  },
  "gn-cod": {
   "aktif": true,
   "hata_serisi": 0,
-  "son_adet": 0,
-  "toplam_yeni": 2,
+  "son_adet": 2,
+  "toplam_yeni": 4,
   "son_hata": null,
-  "son_calisma": "2026-12-16T15:57:45.540150+00:00"
+  "son_calisma": "2026-12-16T22:37:01.985329+00:00"
  },
  "xbox-wire": {
   "aktif": true,
   "hata_serisi": 0,
-  "son_adet": 4,
-  "toplam_yeni": 4,
+  "son_adet": 2,
+  "toplam_yeni": 6,
   "son_hata": null,
-  "son_calisma": "2026-12-16T15:57:45.540150+00:00"
+  "son_calisma": "2026-12-16T22:37:01.985329+00:00"
  },
  "ps-blog": {
   "aktif": true,
   "hata_serisi": 0,
-  "son_adet": 4,
-  "toplam_yeni": 4,
+  "son_adet": 1,
+  "toplam_yeni": 5,
   "son_hata": null,
-  "son_calisma": "2026-12-16T15:57:45.540150+00:00"
+  "son_calisma": "2026-12-16T22:37:01.985329+00:00"
  },
  "gn-ps": {
   "aktif": true,
   "hata_serisi": 0,
-  "son_adet": 21,
-  "toplam_yeni": 21,
+  "son_adet": 10,
+  "toplam_yeni": 31,
   "son_hata": null,
-  "son_calisma": "2026-12-16T15:57:45.540150+00:00"
+  "son_calisma": "2026-12-16T22:37:01.985329+00:00"
  },
  "gn-xbox": {
   "aktif": true,
   "hata_serisi": 0,
-  "son_adet": 12,
-  "toplam_yeni": 12,
+  "son_adet": 2,
+  "toplam_yeni": 14,
   "son_hata": null,
-  "son_calisma": "2026-12-16T15:57:45.540150+00:00"
+  "son_calisma": "2026-12-16T22:37:01.985329+00:00"
  }
 }
