@@ -5,7 +5,7 @@
   "son_adet": 0,
   "toplam_yeni": 1,
   "son_hata": null,
-  "son_calisma": "2026-12-16T01:09:02.450060+00:00"
+  "son_calisma": "2026-12-16T07:22:40.209966+00:00"
  },
  "gamerpower-steam": {
   "aktif": true,
@@ -13,7 +13,7 @@
   "son_adet": 0,
   "toplam_yeni": 2,
   "son_hata": null,
-  "son_calisma": "2026-12-16T01:09:02.450060+00:00"
+  "son_calisma": "2026-12-16T07:22:40.209966+00:00"
  },
  "steam-cs2": {
   "aktif": true,
@@ -21,31 +21,31 @@
   "son_adet": 0,
   "toplam_yeni": 1,
   "son_hata": null,
-  "son_calisma": "2026-12-16T01:09:02.450060+00:00"
+  "son_calisma": "2026-12-16T07:22:40.209966+00:00"
  },
  "steam-pubg": {
   "aktif": true,
   "hata_serisi": 0,
-  "son_adet": 0,
-  "toplam_yeni": 2,
+  "son_adet": 1,
+  "toplam_yeni": 3,
   "son_hata": null,
-  "son_calisma": "2026-12-16T01:09:02.450060+00:00"
+  "son_calisma": "2026-12-16T07:22:40.209966+00:00"
  },
  "hltv-rss": {
   "aktif": true,
   "hata_serisi": 0,
-  "son_adet": 2,
+  "son_adet": 0,
   "toplam_yeni": 25,
   "son_hata": null,
-  "son_calisma": "2026-12-16T01:09:02.450060+00:00"
+  "son_calisma": "2026-12-16T07:22:40.209966+00:00"
  },
  "gn-tr-espor": {
   "aktif": true,
   "hata_serisi": 0,
-  "son_adet": 12,
-  "toplam_yeni": 51,
+  "son_adet": 2,
+  "toplam_yeni": 53,
   "son_hata": null,
-  "son_calisma": "2026-12-16T01:09:02.450060+00:00"
+  "son_calisma": "2026-12-16T07:22:40.209966+00:00"
  },
  "gn-cs2": {
   "aktif": true,
@@ -53,7 +53,7 @@
   "son_adet": 0,
   "toplam_yeni": 4,
   "son_hata": null,
-  "son_calisma": "2026-12-16T01:09:02.450060+00:00"
+  "son_calisma": "2026-12-16T07:22:40.209966+00:00"
  },
  "gn-val": {
   "aktif": true,
@@ -61,23 +61,23 @@
   "son_adet": 0,
   "toplam_yeni": 5,
   "son_hata": null,
-  "son_calisma": "2026-12-16T01:09:02.450060+00:00"
+  "son_calisma": "2026-12-16T07:22:40.209966+00:00"
  },
  "gn-lol": {
   "aktif": true,
   "hata_serisi": 0,
-  "son_adet": 5,
-  "toplam_yeni": 21,
+  "son_adet": 10,
+  "toplam_yeni": 31,
   "son_hata": null,
-  "son_calisma": "2026-12-16T01:09:02.450060+00:00"
+  "son_calisma": "2026-12-16T07:22:40.209966+00:00"
  },
  "gn-pubg": {
   "aktif": true,
   "hata_serisi": 0,
-  "son_adet": 5,
+  "son_adet": 0,
   "toplam_yeni": 23,
   "son_hata": null,
-  "son_calisma": "2026-12-16T01:09:02.450060+00:00"
+  "son_calisma": "2026-12-16T07:22:40.209966+00:00"
  },
  "gn-fc": {
   "aktif": true,
@@ -85,15 +85,15 @@
   "son_adet": 0,
   "toplam_yeni": 4,
   "son_hata": null,
-  "son_calisma": "2026-12-16T01:09:02.450060+00:00"
+  "son_calisma": "2026-12-16T07:22:40.209966+00:00"
  },
  "gn-gta6": {
   "aktif": true,
   "hata_serisi": 0,
-  "son_adet": 11,
-  "toplam_yeni": 29,
+  "son_adet": 1,
+  "toplam_yeni": 30,
   "son_hata": null,
-  "son_calisma": "2026-12-16T01:09:02.450060+00:00"
+  "son_calisma": "2026-12-16T07:22:40.209966+00:00"
  },
  "gn-fc-tr": {
   "aktif": true,
@@ -101,7 +101,7 @@
   "son_adet": 0,
   "toplam_yeni": 1,
   "son_hata": null,
-  "son_calisma": "2026-12-16T01:09:02.450060+00:00"
+  "son_calisma": "2026-12-16T07:22:40.209966+00:00"
  },
  "gn-yama-val": {
   "aktif": true,
@@ -109,7 +109,7 @@
   "son_adet": 0,
   "toplam_yeni": 0,
   "son_hata": null,
-  "son_calisma": "2026-12-16T01:09:02.450060+00:00"
+  "son_calisma": "2026-12-16T07:22:40.209966+00:00"
  },
  "gn-yama-lol": {
   "aktif": true,
@@ -117,7 +117,7 @@
   "son_adet": 0,
   "toplam_yeni": 0,
   "son_hata": null,
-  "son_calisma": "2026-12-16T01:09:02.450060+00:00"
+  "son_calisma": "2026-12-16T07:22:40.209966+00:00"
  },
  "gn-yama-fc": {
   "aktif": true,
@@ -125,15 +125,15 @@
   "son_adet": 0,
   "toplam_yeni": 0,
   "son_hata": null,
-  "son_calisma": "2026-12-16T01:09:02.450060+00:00"
+  "son_calisma": "2026-12-16T07:22:40.209966+00:00"
  },
  "gn-yama-pubgm": {
   "aktif": true,
   "hata_serisi": 0,
-  "son_adet": 3,
+  "son_adet": 0,
   "toplam_yeni": 10,
   "son_hata": null,
-  "son_calisma": "2026-12-16T01:09:02.450060+00:00"
+  "son_calisma": "2026-12-16T07:22:40.209966+00:00"
  },
  "steam-rematch": {
   "aktif": true,
@@ -141,7 +141,7 @@
   "son_adet": 0,
   "toplam_yeni": 0,
   "son_hata": null,
-  "son_calisma": "2026-12-16T01:09:02.450060+00:00"
+  "son_calisma": "2026-12-16T07:22:40.209966+00:00"
  },
  "gn-rematch": {
   "aktif": true,
@@ -149,15 +149,15 @@
   "son_adet": 0,
   "toplam_yeni": 0,
   "son_hata": null,
-  "son_calisma": "2026-12-16T01:09:02.450060+00:00"
+  "son_calisma": "2026-12-16T07:22:40.209966+00:00"
  },
  "steam-bf6": {
   "aktif": true,
   "hata_serisi": 0,
-  "son_adet": 1,
+  "son_adet": 0,
   "toplam_yeni": 1,
   "son_hata": null,
-  "son_calisma": "2026-12-16T01:09:02.450060+00:00"
+  "son_calisma": "2026-12-16T07:22:40.209966+00:00"
  },
  "gn-bf6": {
   "aktif": true,
@@ -165,14 +165,14 @@
   "son_adet": 0,
   "toplam_yeni": 0,
   "son_hata": null,
-  "son_calisma": "2026-12-16T01:09:02.450060+00:00"
+  "son_calisma": "2026-12-16T07:22:40.209966+00:00"
  },
  "gn-cod": {
   "aktif": true,
   "hata_serisi": 0,
-  "son_adet": 2,
+  "son_adet": 0,
   "toplam_yeni": 2,
   "son_hata": null,
-  "son_calisma": "2026-12-16T01:09:02.450060+00:00"
+  "son_calisma": "2026-12-16T07:22:40.209966+00:00"
  }
 }

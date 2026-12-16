@@ -1,6 +1,19 @@
 {
- "olusturma": "2026-12-16T01:09:02.450060+00:00",
+ "olusturma": "2026-12-16T07:22:40.209966+00:00",
  "haberler": [
+  {
+   "id": "1c9dceec891d7fba",
+   "oyun": "PUBG",
+   "baslik": "PUBG: BATTLEGROUNDS Weekly Bans Notice (12/07~12/13)",
+   "kaynak": "Steam (resmi)",
+   "kademe": 1,
+   "tarih_tsi": "16.12 10:00",
+   "link": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463723369",
+   "bitis": null,
+   "kaynak_id": "steam-pubg",
+   "_ts": 1797404410.0,
+   "ilk_gorulme": "2026-12-16T07:22:40.209966+00:00"
+  },
   {
    "id": "d009f3be2a05099c",
    "oyun": "BF6",
@@ -13,6 +26,110 @@
    "kaynak_id": "steam-bf6",
    "_ts": 1797351883.0,
    "ilk_gorulme": "2026-12-16T01:09:02.450060+00:00"
+  },
+  {
+   "id": "c5a1670ab4e34f9e",
+   "oyun": "GTA6",
+   "baslik": "GTA 6 Ultimate Edition Hatası: Xbox'ta İçerikler Kayboluyor - Konsol Köşesi",
+   "kaynak": "Konsol Köşesi",
+   "kademe": 2,
+   "tarih_tsi": "16.12 09:32",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaU45RUR1c3A1Vnp3ekgzMDJYYnZvOTdkZWhQdkNJRzhIR2pHVUlIUWxCVXQwdFdEbHBsdVFrMXMwUV9WSjRCWlNsenY2S3lfUVNpQWMwVmdwTHNQYmEtTTV5VFF6dWRIa0lwU1liVERWd25iVlNnWVJKYmp5VmxMY0gwUEQ?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-gta6",
+   "_ts": 1797402727.0,
+   "ilk_gorulme": "2026-12-16T07:22:40.209966+00:00"
+  },
+  {
+   "id": "b3b5f149b96a6932",
+   "oyun": "LOL",
+   "baslik": "Ulusal Karayolu 6'nın Tuan Giao'dan Muong Lay'e kadar olan bölümünün iyileştirilmesi için 2,3 trilyon VND'den fazla harcama yapılması önerisi. - Vietnam.vn",
+   "kaynak": "Vietnam.vn",
+   "kademe": 2,
+   "tarih_tsi": "16.12 08:12",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSnk1aVhWLXdac2xvN3RBNEg2VHUyZFNvMlZ0eEhjVHFsYTFDaC00YU40aF9tbGpJRlItaEJSU25FdVJwMXhSeGtxZHJWVHRDVHVYbEJMQTk4QnFYVXdBd2hrblNyR3VuVnhiMDk5M3VKSTdfRk1MRWZ5d1lHN2J5enBNNFlwZEpPWG9YLTB3T2doUWpxZ2ltS0dXMA?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-lol",
+   "_ts": 1797397933.0,
+   "ilk_gorulme": "2026-12-16T07:22:40.209966+00:00"
+  },
+  {
+   "id": "bdb16224216eab44",
+   "oyun": "LOL",
+   "baslik": "Öneride, My An - Cao Lanh otoyolunun hemen dört şeritli tam bir karayoluna dönüştürülmemesi öngörülüyor. - Vietnam.vn",
+   "kaynak": "Vietnam.vn",
+   "kademe": 2,
+   "tarih_tsi": "16.12 08:12",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPajRNSHhDU1hkeGNjVGNhNkxsb3VCSXhFTVFhQ2szX2d2R1NQZ082WmlVLU4wUUNONGZ4dDFvNE11WU5DdUlIOWlnUG5EbGI2TUIxUmFpaExwcDNJcVk3VHM4aDZDdkttSGFoN29xcjBtUGtxcHZrcmlfQU9ISUtpTUU3WVVPb1dSdVF6dTl2eUhNY3BINWQ4RDNhSHh5a2R2?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-lol",
+   "_ts": 1797397931.0,
+   "ilk_gorulme": "2026-12-16T07:22:40.209966+00:00"
+  },
+  {
+   "id": "526fc98652b4e783",
+   "oyun": "LOL",
+   "baslik": "Hoai Lam'ın ilişkilerinin 'sona erdiğini' açıklamasının ardından Ngoc Trinh'in tepkisi. - Vietnam.vn",
+   "kaynak": "Vietnam.vn",
+   "kademe": 2,
+   "tarih_tsi": "16.12 06:57",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRHZXSGJNRmpqU0Jqb2JKNldOU1BZeVM1T0gzNjB3TnFIWEVYUGlZRjNmWUE3QXVwTUY4SzdrMVVPaXdMMl82LXA5YW9rQmdtN3phZjdDOVpnNzRSeVprakhwQ3Y2Y2xzMW8xb3FHby1weHZ1TUJyU09lY3N5M1BvR0RlbmxuWHN2dzVKd3A5dw?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-lol",
+   "_ts": 1797393463.0,
+   "ilk_gorulme": "2026-12-16T07:22:40.209966+00:00"
+  },
+  {
+   "id": "c6213d7737bd62cf",
+   "oyun": "LOL",
+   "baslik": "VNGGAMES, League of Legends evreninin hayran topluluğuna saygı duruşunda bulunarak PlayLeague etkinliğini başarıyla tamamladı. - Vietnam.vn",
+   "kaynak": "Vietnam.vn",
+   "kademe": 2,
+   "tarih_tsi": "16.12 06:25",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNHV5U3hSVklyMUF1Si1nN2h5YUszSFo3NXZXY25ZSG1OOGZIZWNoUEU0WDJsYkdweHZlVWhxZ0J0R0dQZ3BFWUlucUU3Rzk0aG80WG40TWk2NVBsQTM0LU9HN04tVlVINXFab1ZpbzU4VmkxU1JuWnBSQ0tmeVRQZnQ4QWFBUWRfVHNjTVRuSER3Q1oyYmlyNmFxUGF0WUdzU2h6by1IeU5fTGFYeXRVNy1yOEJKMURWRWphd0hGbw?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-lol",
+   "_ts": 1797391520.0,
+   "ilk_gorulme": "2026-12-16T07:22:40.209966+00:00"
+  },
+  {
+   "id": "fa659b2e567d528a",
+   "oyun": "LOL",
+   "baslik": "Bayan Thuy Lam, Chung Thanh Phong tarafından tasarlanan Four Seasons marka ao dai kıyafetiyle zarif ve şık görünüyor. - Vietnam.vn",
+   "kaynak": "Vietnam.vn",
+   "kademe": 2,
+   "tarih_tsi": "16.12 06:25",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZEJvZnVhTkkwalJ2VGdXLXVFNG5OZGY1eGdybjJfWWhsMzlPNlVBMnEwbU02SFF0QlRzMXBqRUhWN1M1MV96cjlmdmtoOS1jMkNrSU5zZW05UFhYWE1FbEtaY1BPb295Uk5pX1FlalAzTFZmNnROZnBIYlh2S0hRb3FrcXJKWUw3Y3B6dHNxajdaX1FtdmFTSXphdE8xcVhWWnc?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-lol",
+   "_ts": 1797391520.0,
+   "ilk_gorulme": "2026-12-16T07:22:40.209966+00:00"
+  },
+  {
+   "id": "4232f11c65015a04",
+   "oyun": "LOL",
+   "baslik": "Tam Trinh yol genişletme projesinin bitiş tarihi 2027 yılının ikinci çeyreğine kadar uzatıldı. - Vietnam.vn",
+   "kaynak": "Vietnam.vn",
+   "kademe": 2,
+   "tarih_tsi": "16.12 06:23",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQc3BfSzhidXBNRHU0UTl3Ty1uQ2FOVnhQM2ZLYkRSeVJJQi1Da3AxampMSF9wTUkwMDF4ZHJwZlNDZDJObHZzOU1iMGd0TUdrcFFCQXFTdDEwZFQ0YXNuMTNTTm1yUzRrcGloZk5NSVB2WkRBM3o3MHdEakVPS2R6d3liVXJqSVdnOWc?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-lol",
+   "_ts": 1797391415.0,
+   "ilk_gorulme": "2026-12-16T07:22:40.209966+00:00"
+  },
+  {
+   "id": "26bc790327e00344",
+   "oyun": "LOL",
+   "baslik": "Hanoi'de edebiyat ve sanat dallarında \"Ho Chi Minh Ödülü\" ve \"Devlet Ödülü\"nün verileceği bir tören düzenlenecek. - Vietnam.vn",
+   "kaynak": "Vietnam.vn",
+   "kademe": 2,
+   "tarih_tsi": "16.12 06:13",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWFQ5M0tLLW9qbVlTc2E1RWdaTzhEV19hb2NfaVlyTjNKN2JlOGZmbzY3WGhMREZnYTVzWl8xb2h1b0dVRVpYWGRZS0w0RXZ1M3JUWUE3MUNTX2oteWl6YzFSejVSR01VbFo3QXJmRWJGMXRLSWRqc1ZnVVlldGNRX3BEaHEtUjVyN18tRkhocWFMZkVsT3JtX3BXbzlPNlpyeEhmY29INUtwUUs1eDZ2YlYxdlY0ekNEMWpF?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-lol",
+   "_ts": 1797390810.0,
+   "ilk_gorulme": "2026-12-16T07:22:40.209966+00:00"
   },
   {
    "id": "73138983dcf8abf3",
@@ -106,6 +223,19 @@
    "ilk_gorulme": "2026-12-16T01:09:02.450060+00:00"
   },
   {
+   "id": "6ecd8d6f1ebde1fd",
+   "oyun": "GENEL",
+   "baslik": "Dünya Espor Şampiyonası, Endonezya'da başladı - Anadolu Ajansı",
+   "kaynak": "Anadolu Ajansı",
+   "kademe": 2,
+   "tarih_tsi": "15.12 21:00",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYWlCcGtJTy1KNWg4S3N0RkdMYmsweTBHamhwUFVpOHgyZVl2N3pseWlqUlo5eUhRMXlMemRvb3dDTkxvaWVGbW9uM1Y2NE9yQlRzR1Y2ekNDc1JhZzdzeFo1NUtUS0lHLUtUcUZvRERFeXJ0T0lXZm1pLWFuRjJRTTVTMA?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-tr-espor",
+   "_ts": 1797357607.0,
+   "ilk_gorulme": "2026-12-16T07:22:40.209966+00:00"
+  },
+  {
    "id": "3a87965f533db227",
    "oyun": "GENEL",
    "baslik": "Türkiye Milli Takımı, Espor Şampiyonası'nın ilk gününde 3 kez kaybetti, 1 kez kazandı - Son Dakika",
@@ -169,6 +299,19 @@
    "kaynak_id": "gn-tr-espor",
    "_ts": 1797355835.0,
    "ilk_gorulme": "2026-12-16T01:09:02.450060+00:00"
+  },
+  {
+   "id": "e1bd62b68c4fdf7b",
+   "oyun": "GENEL",
+   "baslik": "Kars’ta evinde silah ve mühimmat bulunan zanlı tutuklandı - https://www.ensondakika.com.tr/",
+   "kaynak": "https://www.ensondakika.com.tr/",
+   "kademe": 2,
+   "tarih_tsi": "15.12 20:30",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNd3RiS3VNSVpyNjIwZGMtZU1vbEdWOUVsWl9KSzBTTmtZTm12M2JwWUZFd1VLUFpBMzlfeFhldXB0ZjhKd2V0bWpYM2VaQUNXTHBBNlZMUi13N09Qc2xleUwzSkJ6ZnQ2ZWQ3QWlxZ3VHeU9yVVRubF9vSFQ2VDJBS3kwWnFYQS11Wi1pMmpiLTF5ZkVEcU1HaVNNNWZ2OHRWejBTVGpETmhSVEpoSk1SVw?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-tr-espor",
+   "_ts": 1797355835.0,
+   "ilk_gorulme": "2026-12-16T07:22:40.209966+00:00"
   },
   {
    "id": "86b0b3e566b4aa20",
@@ -457,30 +600,17 @@
    "ilk_gorulme": "2026-12-16T01:09:02.450060+00:00"
   },
   {
-   "id": "2ec69a32b496cdde",
-   "oyun": "PUBG",
-   "baslik": "İstanbul'da Düzenlenen 2026 PUBG MOBILE Dünya Şampiyonası Sona Erdi - Haber TR",
-   "kaynak": "Haber TR",
+   "id": "fd59ab4d72e2e975",
+   "oyun": "LOL",
+   "baslik": "[Video] 15 Aralık 2026'dan itibaren apartman binalarındaki elektrikli araç şarj alanlarında otomatik yangın söndürme sistemlerinin bulunması zorunlu olacak. - Vietnam.vn",
+   "kaynak": "Vietnam.vn",
    "kademe": 2,
-   "tarih_tsi": "15.12 14:45",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbnhrYUJGMldMT3J5SHk5T1ZOTDE0R1M1bGo0NURRY1FkMGp5X2Z4THFFVFJhaEVhejJUQjZ4WXUwWEtMUHNtVk1PQ1pJemR0UkhVVzZhOW40eTZRdmhvZlk2NU9NU2Q0ZjJ3Q0RNaDVwV2R5SlJrLU1kaHM4U1dhQkl3QlpkQkVZQ0xTWE1SZkI?oc=5",
+   "tarih_tsi": "15.12 14:22",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWm84b1Jlbi1QZ282YUtONV9qRjMwLXAzS2FvZU92cFdqSHdMUHdwMlJDRDFYR1EtMGpxZ2U5VWJHMjUtMzkwSmlKQ3RTajFETUt2U3VjU3htTFRoZXo0MW9RdTctUHh0cW1xbzRmVEtaNlp5Z1dNaVA2RnBiNnY0OGlnN203UVZZVE5ZZE91bjRyNUEtUFNRWG9sUFprU05MeUowUnN6Zk1hc3RJbl9BRlJoWQ?oc=5",
    "bitis": null,
-   "kaynak_id": "gn-yama-pubgm",
-   "_ts": 1797335147.0,
-   "ilk_gorulme": "2026-12-15T11:59:09.548551+00:00"
-  },
-  {
-   "id": "e3225135102f43b5",
-   "oyun": "CS2",
-   "baslik": "New player comparison page goes live",
-   "kaynak": "HLTV",
-   "kademe": 2,
-   "tarih_tsi": "15.12 14:41",
-   "link": "https://www.hltv.org/news/46257/new-player-comparison-page-goes-live",
-   "bitis": null,
-   "kaynak_id": "hltv-rss",
-   "_ts": 1797334860.0,
-   "ilk_gorulme": "2026-12-15T11:59:09.548551+00:00"
+   "kaynak_id": "gn-lol",
+   "_ts": 1797333774.0,
+   "ilk_gorulme": "2026-12-16T07:22:40.209966+00:00"
   },
   {
    "id": "99196bbfb21073dd",
@@ -509,45 +639,6 @@
    "ilk_gorulme": "2026-12-16T01:09:02.450060+00:00"
   },
   {
-   "id": "fb709fe0fc97a743",
-   "oyun": "LOL",
-   "baslik": "Yeni sızıntı Sony oyunlarının detaylarını ortaya çıkardı — God of War Laufey, Intergalactic: The Heretic Prophet ve diğerleri - EGW.News",
-   "kaynak": "EGW.News",
-   "kademe": 2,
-   "tarih_tsi": "15.12 12:47",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOM2xXMDFTTTljZUJHeHJ1RjJZejQwQ3RvMnRiQk9wdHNyY2FObXg5Tkp4cW5tVDY4Q2hRZjFSSURkZlM1MjNfT1Mxa05tWkVBOFJWTUpqc3RnTDNBbkhMakZfZDg5WUdCclljaVc1dDJhTEhqYWdnRVZvOW1tZXMzMXUtTWlFUmVHeUVPYV80M3NXNXRpdFJCbjJRMmM4LUU?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-lol",
-   "_ts": 1797328071.0,
-   "ilk_gorulme": "2026-12-15T11:59:09.548551+00:00"
-  },
-  {
-   "id": "5461873980cad660",
-   "oyun": "PUBG",
-   "baslik": "Özbekistan espor tarihinde ilk kez: Oldnot PUBG Mobile Dünya Şampiyonası’nın büyük finaline çıktı - Zamin.uz",
-   "kaynak": "Zamin.uz",
-   "kademe": 2,
-   "tarih_tsi": "15.12 12:25",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSXpCLUhVZ0tFc3A0XzdxblNlQl95Q2tXdUs2TUhoYUJoN0ZrS1lWdUU4LXRjclBWVFRKdGY5ZGlJdWVSYllTSlhtSTAzWm9MRWpMWjN6WE43VXBRUEp0dXYtRDA1eGRyR2kwcS1ELVp2QXI0S20zcnZtYU0wdmtmSDZ2azJDekdhSjVvaVVlM2hVMjRMR2I1bENMMGJadGlId3U1REpsZVNxeXZVV0owUmo2RklVdXhyQ1czX2t4dFhjZHlOeE5Ea3F2eHg?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-tr-espor",
-   "_ts": 1797326700.0,
-   "ilk_gorulme": "2026-12-15T11:59:09.548551+00:00"
-  },
-  {
-   "id": "764b315357c2b136",
-   "oyun": "PUBG",
-   "baslik": "PUBG Mobile Dünya Şampiyonası İstanbul’da Espor şöleni yaşattı - Teknoloji haberleri - LOG",
-   "kaynak": "Teknoloji haberleri - LOG",
-   "kademe": 2,
-   "tarih_tsi": "15.12 12:08",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMFd2bjhTQ3dRTmRSWG9zcExBSDRxZkZPVlFOMEZVVE0ya0JIM1BsMFNXZUJJQS16anVpVlVRUHZTd1ZQdVZFZzNEYzBWUldzVkhOU3Jaa2taaFdUeWxBVmM1bTdnOV9KVmRTMFMtREtZbk1leGNVVHF3VXRpSG5SU0ExeTlreWJYVThaYlBR?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-tr-espor",
-   "_ts": 1797325722.0,
-   "ilk_gorulme": "2026-12-15T11:59:09.548551+00:00"
-  },
-  {
    "id": "5cd931fcff6a2545",
    "oyun": "COD",
    "baslik": "Modern Warfare 4’ün 14 Aralık Güncellemesi, Jak 12’yi Zayıflatırken Diğer Av Tüfeklerini Güçlendiriyor - EGW.News",
@@ -561,43 +652,17 @@
    "ilk_gorulme": "2026-12-16T01:09:02.450060+00:00"
   },
   {
-   "id": "aa327892cc4226c2",
-   "oyun": "GTA6",
-   "baslik": "GTA 6'nın Mandy'si İnternetin Gözdesi Olacağını Hiç Düşünmemiş - Merlin'in Kazanı",
-   "kaynak": "Merlin'in Kazanı",
+   "id": "54c9abfe6884abdb",
+   "oyun": "LOL",
+   "baslik": "Ay Yeni Yılı tatili boyunca güvenlik ve düzenin güçlendirilmesi. - Vietnam.vn",
+   "kaynak": "Vietnam.vn",
    "kademe": 2,
-   "tarih_tsi": "15.12 11:01",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWHpCWkdRajRPOTlTR3Z5UmdBaGJuNXRMejBnQUhrc1RTOElXaG9uNE9oam9mbGJoaVF2Yy0tN0NGYk5YWF91TFhycFJNTERaR2E4b0F4ZDJPZkN2Ujd4VmF0cTUzZG1IMlFLeHlFRHV5Vm9zc1lJai1rUktrcXAyc2J2WHZmVTJ1aFRqNWRXaEt0amRaMjRseGhnajBCZk52NUdMTF9nQQ?oc=5",
+   "tarih_tsi": "15.12 08:59",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1oTW54cFZTbGNqT1FEc3lwR2JfeHpIZ1VhVVdicmJWOFBzNDJ4MDhkWkNzZm5TZEJRZ1lYOVpTc2lfQVhtOEJjR21kN3Njblc5N1JVaEpGRjA4Q1NPMFdzMHVrckVMWmZERVcxUWdGV1NyVVZFY3RpdFlaZw?oc=5",
    "bitis": null,
-   "kaynak_id": "gn-gta6",
-   "_ts": 1797321719.0,
-   "ilk_gorulme": "2026-12-15T11:59:09.548551+00:00"
-  },
-  {
-   "id": "f12ff3ae73d78d1b",
-   "oyun": "FC",
-   "baslik": "EA FC 27 TOTY Oylaması Başladı: İşte Adaylar - Turkmmo",
-   "kaynak": "Turkmmo",
-   "kademe": 2,
-   "tarih_tsi": "15.12 10:59",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5tZkpELVEzZGxGb25LMV9XS2RITHBpMlNFdGozQ0lLMkxSUTZTRHFSbVR3WWVoSE51Z3RKRHNIdzRpTTA2eXVOSUxaSG1WLURSWm51bER6NlFSRDZxTFFEUmZHdk9kOU01bXpxSjhSWHdJd3JFenRRbnFsa9IBgAFBVV95cUxPbzRZc1RKNHd5NEs0WGFMYUtadGFZZHBaYzBGbEd4ZkhGWDVHWm9SMk5lQ2phQmc1ZWZCVE9PZU5Ma2xqS1hIai1lbW52TUpHOEZiODMwbmpwcHpTUENPelV4U1BwVFpWbU1naVlaSVZXNl9VSWlyWDRjSXBDTHdjRg?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-fc-tr",
-   "_ts": 1797321560.0,
-   "ilk_gorulme": "2026-12-15T11:59:09.548551+00:00"
-  },
-  {
-   "id": "31fa17a4cb66a098",
-   "oyun": "GTA6",
-   "baslik": "Bir oyuncu GTA 6’ya Tofaş Doğan eklediğini duyurdu - Nirvana Haber",
-   "kaynak": "Nirvana Haber",
-   "kademe": 2,
-   "tarih_tsi": "15.12 09:45",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9sU0QzVm8wejRMX2pYRGdHd3oxVkZsbnNPVGwwZDBIOFpaZE1HYUlzRTZ1MFZNQkNIYzVqMWtiSkJzZTdTaWdEREREeXltclo0Wm1qaTkzYW5vaUJWbUtiWHRWbw?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-gta6",
-   "_ts": 1797317100.0,
-   "ilk_gorulme": "2026-12-15T11:59:09.548551+00:00"
+   "kaynak_id": "gn-lol",
+   "_ts": 1797314350.0,
+   "ilk_gorulme": "2026-12-16T07:22:40.209966+00:00"
   },
   {
    "id": "b48781885e6704ea",
@@ -613,30 +678,17 @@
    "ilk_gorulme": "2026-12-16T01:09:02.450060+00:00"
   },
   {
-   "id": "5cab20cdc9aacfb5",
-   "oyun": "VAL",
-   "baslik": "Beylikdüzü'nde Valorant ve FC 27 turnuvası düzenlendi - Alparslan Diyarı",
-   "kaynak": "Alparslan Diyarı",
+   "id": "10710e5ceb88f50e",
+   "oyun": "LOL",
+   "baslik": "İkinci olan Thúy Tiên'in tacı elinden alındı. - Vietnam.vn",
+   "kaynak": "Vietnam.vn",
    "kademe": 2,
-   "tarih_tsi": "15.12 05:48",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOE54VUowSXBzV0ZsRDktMUdLZTFKNnhwc1FwTHlmRF9zUFphYkF6TVZSbkVXYjJraXVFa1VGVERIWmQzVzREeUdxNEl0UG5uQ1pfeFRBRFJpMlhuRTY0VklYdUpFdFF1bzVmWjdOdDg5T0kzY3NjOVcxYllzTUJ1WDBPNWc4Vi1SX1BoNUZ4czl3OXFBeUdrU1dvbmxVTkE?oc=5",
+   "tarih_tsi": "15.12 06:58",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE10WWl2cS1yandHbk9XbzFreUtMeDlub2hoZ29zd0RtUnRkQ3E5WkQ3NlY1eDdYR3VEQThNOUwxcHpvT0lRQXVjLUI0ZnNWYnAxUVN1TGQ4azdyTTZfNklfSG1SSGF6b2NhM04wSg?oc=5",
    "bitis": null,
    "kaynak_id": "gn-lol",
-   "_ts": 1797302880.0,
-   "ilk_gorulme": "2026-12-15T11:59:09.548551+00:00"
-  },
-  {
-   "id": "7deedbf9392b9adf",
-   "oyun": "GENEL",
-   "baslik": "Trabzonspor vs Galatasaray maçı Hangi Kanalda Saat Kaçta Yayınlanacak? | 15 Aralık 2026 - Spor Ekranı",
-   "kaynak": "Spor Ekranı",
-   "kademe": 2,
-   "tarih_tsi": "15.12 03:59",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYXRQaG5SQXNaRlMwdjRtOXdXWGxadE5qT0RsRHN5dFlNX21TRjhVLW91MEc3Z1Q3TDNDLTk0UzFQeFcyaEV1TG4zRGduWDAxOXBab0p6c2J0bjNNQno4MjlSbnBacVc5T1VfeUNTNWNQb0g3ekEyRDZlam56bF82VmlVQ0RFc19PaTlaeU5nR2E5V05iVGI3TWFCMmtOZkI3SzFYUkVzUjY3RHc1U0ZuTURpY0RWMVIwNVRaTGF5SXM3QQ?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-tr-espor",
-   "_ts": 1797296385.0,
-   "ilk_gorulme": "2026-12-15T11:59:09.548551+00:00"
+   "_ts": 1797307100.0,
+   "ilk_gorulme": "2026-12-16T07:22:40.209966+00:00"
   },
   {
    "id": "514f5da2a735d57a",
@@ -652,32 +704,6 @@
    "ilk_gorulme": "2026-12-16T01:09:02.450060+00:00"
   },
   {
-   "id": "5bbf8cd07a8bdf6d",
-   "oyun": "VAL",
-   "baslik": "Popüler e-spor oyunu Valorant yeni projesini açıkladı. - Vietnam.vn",
-   "kaynak": "Vietnam.vn",
-   "kademe": 2,
-   "tarih_tsi": "15.12 03:32",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcjBPeDl1cFVwaXFqUVBUNjE1Xy1XVWlXNFdwWWtiNmpDNml2bWxGNGp1S3lzVkdfSUpHeHNtU0FaZkJ2X19tQXJneGhuZGlvWEpwQUtnVk9mVnQtbFo1VmE1M2RGSUZnRWFqOFZIazh5LVNJVG9DYUlOaWY3bEg1QVVn?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-tr-espor",
-   "_ts": 1797294747.0,
-   "ilk_gorulme": "2026-12-15T11:59:09.548551+00:00"
-  },
-  {
-   "id": "07cfb96d8fc570b2",
-   "oyun": "GTA6",
-   "baslik": "GTA 6 paletli video daha da güzel ve güzel - IndeksOnline",
-   "kaynak": "IndeksOnline",
-   "kademe": 2,
-   "tarih_tsi": "15.12 03:07",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQN0pBWHd5R2ZfVnMtdzBBNE5aUGotRmZJNFFFdUtSblhBRkxYZnl5dmhaWW1VcDBCNms0RXdDUmRjc01BOTBnREpZRWNhQnlwNnZjY0V0V3hucUFjRDdPMjVhQ3FPMVo4ZVVPVng0c0FvNXFpUFROOFJ2emk4Z3ZzNg?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-gta6",
-   "_ts": 1797293250.0,
-   "ilk_gorulme": "2026-12-15T11:59:09.548551+00:00"
-  },
-  {
    "id": "394a96765a9c250a",
    "oyun": "PUBG",
    "baslik": "OYUNCULAR - pubgesports.com",
@@ -689,97 +715,6 @@
    "kaynak_id": "gn-pubg",
    "_ts": 1797286160.0,
    "ilk_gorulme": "2026-12-16T01:09:02.450060+00:00"
-  },
-  {
-   "id": "c2fbafbdc79e0867",
-   "oyun": "LOL",
-   "baslik": "Bildirildiğine göre Saros satışları beklentilerin altında kaldı; analistler PC sürümü öneriyor - EGW.News",
-   "kaynak": "EGW.News",
-   "kademe": 2,
-   "tarih_tsi": "14.12 23:51",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOX21VQjFpQ2dhSmltZ2p1UGlIam94cmpqZUhEWjNSTUo0Q05KS0VGYlNNQ3lodDhMNmtwekxoZTBTM09vY1NjMWN3Uk1NcmFIaDdyckFmOGNybjRZejQ1NFFnejBDcmVnZ2RDM2pRalJuMjhlcUtST212NzFWVHhwbHdKRWJqOTFQWUp5ZVQxTm9iSkNRT2ctRWU1SER3Wm8?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-lol",
-   "_ts": 1797281472.0,
-   "ilk_gorulme": "2026-12-15T11:59:09.548551+00:00"
-  },
-  {
-   "id": "786b536d20602422",
-   "oyun": "PUBG",
-   "baslik": "PUBG UNITED 2026’da Şampiyonlar Belli Oldu: Gaming Stars, Dünya İkincisi! - Turkmmo",
-   "kaynak": "Turkmmo",
-   "kademe": 2,
-   "tarih_tsi": "14.12 19:43",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTUZHMXV1YjRtbGQyYlliTFA1OFpWSXRUR3N1UWVNYnQ4Q0FaanFPckdJZWtaNFU1ZzRteVpmYXFaX1dzZHJlSURuM3JaaHhxZWxRaG5GN1FLYWJVOXpjX2M1djZWTGVtM2UtS1ZSNU5pVWFOMU5Sbmx5WkptYUx3T0NVbDFQeGM5ZE9RNmlMTTlxOHlEWFE1R3B4NGoyajhqZ1ZXSUNuRzYtNnFLbzNV0gG0AUFVX3lxTFAyR3JzYzE0OVRBZzh2REJGYTlUb0JzeVBIamVXRkxWTXFmUUpJbU03QzFVUURCZmItLUZoTU5UNndOaldWM1hPOFNQRVZHODdHQ0cyWEUtYWJLZi1sdmhLQnBzRllJR2JrWkY3RGFQbEowazlrQ21QM0JJV0g1a0VWM0haTksyZm9qb3I2SkF3cWdZLWVPT2w4T0dUR0c4S1l0U3c5UE1RY3VqcnBkT2pKc3Q0Wg?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-pubg",
-   "_ts": 1797266629.0,
-   "ilk_gorulme": "2026-12-15T11:59:09.548551+00:00"
-  },
-  {
-   "id": "ea32105318dddb5d",
-   "oyun": "LOL",
-   "baslik": "Larian Studios, PAX East 2027’de “Divinity” oyununun bir saatten fazla süren canlı oynanışını sergileyecek - EGW.News",
-   "kaynak": "EGW.News",
-   "kademe": 2,
-   "tarih_tsi": "14.12 19:10",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMF9PVG1UWF9XbGV1ZDJJbXB5eWJxY0lNY1ByQmt6Mk5RQ3NXM2FfSDdhUG5FaXdaS2FyQXhLWDRCY2pEVHQ3UDgxdnRyeExJN2ZoTzRWQlBWbmVfcnFESW41ZnNSUkZSdWN6dW0tVFI2RUo5aGxTb1AtQjZmXzVXMmRHTkpFX3BzaXJaVjRTQlRPbUNjU293eC10bFdCbWM?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-lol",
-   "_ts": 1797264648.0,
-   "ilk_gorulme": "2026-12-15T11:59:09.548551+00:00"
-  },
-  {
-   "id": "4f27130bf611295f",
-   "oyun": "PUBG",
-   "baslik": "PUBG Mobile Dünya Şampiyonası İstanbul'da Dev Bir Kalabalıkla Taçlandı - Başak Gazetesi",
-   "kaynak": "Başak Gazetesi",
-   "kademe": 2,
-   "tarih_tsi": "14.12 16:11",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMnFTMEJwa0JRbm9uZnMwdGdoTy1MMElyM3VhUGpTU3gwYTBpMnR0bU5uRUllY1pIYnJIYmFqMWhHR05BUUVSMUZ1VlR4dndXWW1zSmhCZVA1Rm1zSzdrY2NObFc3SXFFTzNxNXMwM3o1cWhBUktlZ19ySDlDV2MxeWs4Mm9uWGhXTVBCcUxWWVoyR0MwWDNmZFNZaWVFbndMSGw1emNQSGhlYUlt0gGyAUFVX3lxTE9icmE0TG9NMDEtMW5vcEN0RE5QRkRHSVBuLUZxZ0tFd0E1WkQxbVZvdm1vZEl0eFZLdEU0MkNlVVlPdXhTcld3THMyNnpOa1BsOVpPcm5fWFRMQV9fdHNfQTJyTmItZnRud0xQTTVfTDJWckZxdTJiU2xvV3AwYlZuWHhkV1lXdnJJZkZPbXdWV043am5odE91S0l4aURXNWlaS3FCUkZHNlZkQ1A2ZXR1NHc?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-pubg",
-   "_ts": 1797253918.0,
-   "ilk_gorulme": "2026-12-15T11:59:09.548551+00:00"
-  },
-  {
-   "id": "51c3a659a0d14042",
-   "oyun": "GTA6",
-   "baslik": "Küfürlü GTA 6 başarımı Xbox’ta yasak getirdi, Microsoft cezaları kaldırıyor - Webmasto",
-   "kaynak": "Webmasto",
-   "kademe": 2,
-   "tarih_tsi": "14.12 14:58",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVktWazhldjJWdFQ0UmJRcVhaUEJMclNGekF2M2ZGbVFxMFNWM2RIazhUQ2s1dW43OXFUYWFyUTlQQXJpMjBieEhQT0Z3aTNGRFZjNjN4aVZUelV3YmhUSVZJTzF6TnBpVmVXVTlSN0UwQ3pQclI5Rnowc2tRTmVkS3lPcTBYdHpJY25yUzBtMnR4emtPaDBVNHYyWQ?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-gta6",
-   "_ts": 1797249480.0,
-   "ilk_gorulme": "2026-12-15T11:59:09.548551+00:00"
-  },
-  {
-   "id": "4318fa1f63a823b4",
-   "oyun": "PUBG",
-   "baslik": "PMGC 2026 Sona Erdi: Şampiyon Dplus KIA, Gaming Stars İkinci - Atarita",
-   "kaynak": "Atarita",
-   "kademe": 2,
-   "tarih_tsi": "14.12 13:54",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBWX2EwQXVnelJGbExRemRwb0pFSnE0am1nRzNYZ0VuZ28xUW5tOFVZT2RMLVpJZzQ3TDVHNk5RaE5lNVVOb002SUhPZmw0SEpQbUdaWUNZbmNhZFpJRUhKRVVwWQ?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-pubg",
-   "_ts": 1797245640.0,
-   "ilk_gorulme": "2026-12-15T11:59:09.548551+00:00"
-  },
-  {
-   "id": "e91caf2c8b648dee",
-   "oyun": "GTA6",
-   "baslik": "GTA 6 için en iyi ayarlar: PS5 ve Xbox’ta ilk değiştirmeniz gerekenler - Red Bull",
-   "kaynak": "Red Bull",
-   "kademe": 2,
-   "tarih_tsi": "14.12 09:00",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMbmV5STVOVWhrcm8zMTBET1ZNMGwxdnI4NXV2TnRsdWk0cHBMNlBQYk9VUEdERjFkdHd3N1lRcEtTWG4wa0tlSjFacG5XV0J4emFLRktPNlVwel9MWGRHZWN2d2lueksxMWlqUEVmdk1TdzVsVHc?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-gta6",
-   "_ts": 1797228000.0,
-   "ilk_gorulme": "2026-12-15T11:59:09.548551+00:00"
   }
  ]
 }
