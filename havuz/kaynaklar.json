@@ -172,5 +172,37 @@
   "sorgu": "(\"Modern Warfare 4\" OR \"Call of Duty: Warzone\" OR \"Call of Duty League\") when:2d",
   "oyun": "COD",
   "kademe": 2
+ },
+ {
+  "id": "xbox-wire",
+  "ad": "Xbox Wire (resmi)",
+  "tip": "rss",
+  "url": "https://news.xbox.com/en-us/feed/",
+  "oyun": "XBOX",
+  "kademe": 1
+ },
+ {
+  "id": "ps-blog",
+  "ad": "PlayStation Blog (resmi)",
+  "tip": "rss",
+  "url": "https://blog.playstation.com/feed/",
+  "oyun": "PS",
+  "kademe": 1
+ },
+ {
+  "id": "gn-ps",
+  "ad": "Google News (PlayStation)",
+  "tip": "google_news",
+  "sorgu": "(PlayStation OR PS5 OR \"PS Plus\" OR \"State of Play\") when:2d",
+  "oyun": "PS",
+  "kademe": 2
+ },
+ {
+  "id": "gn-xbox",
+  "ad": "Google News (Xbox)",
+  "tip": "google_news",
+  "sorgu": "(Xbox OR \"Game Pass\") when:2d",
+  "oyun": "XBOX",
+  "kademe": 2
  }
 ]

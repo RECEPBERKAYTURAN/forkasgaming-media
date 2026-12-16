@@ -44,6 +44,9 @@ OYUN_ANAHTAR = {
     "PUBG": ["pubg", "pmgc", "pmpl", "pubg mobile", "pnc"],
     "FC": ["ea sports fc", "ea fc", "fc 26", "fc 27", "fc pro", "fifa", "ultimate team"],
     "GTA6": ["gta 6", "gta vi", "grand theft auto vi", "grand theft auto 6", "rockstar"],
+    # Platformlar oyunlardan SONRA: oyun adı geçen haber oyunda kalır, geçmeyen platform haberi PS/XBOX olur (16.12)
+    "PS": ["playstation", "ps5", "ps plus", "state of play", "dualsense", "ps portal"],
+    "XBOX": ["xbox", "game pass", "developer_direct", "developer direct"],
     "UCRETSIZ": ["free", "ücretsiz", "giveaway", "bedava"],
 }
 
