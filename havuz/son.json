@@ -1,5 +1,5 @@
 {
- "olusturma": "2026-12-17T10:52:53.268798+00:00",
+ "olusturma": "2026-12-17T11:40:45.098432+00:00",
  "haberler": [
   {
    "id": "70d2442328d7f6b7",
@@ -93,6 +93,32 @@
    "ilk_gorulme": "2026-12-16T22:37:01.985329+00:00"
   },
   {
+   "id": "8c4a8bfa68c3a25c",
+   "oyun": "CS2",
+   "baslik": "The EVPs and All-Stars of PGL Major Singapore 2026",
+   "kaynak": "HLTV",
+   "kademe": 2,
+   "tarih_tsi": "17.12 14:04",
+   "link": "https://www.hltv.org/news/46252/the-evps-and-all-stars-of-pgl-major-singapore-2026",
+   "bitis": null,
+   "kaynak_id": "hltv-rss",
+   "_ts": 1797505440.0,
+   "ilk_gorulme": "2026-12-17T11:40:45.098432+00:00"
+  },
+  {
+   "id": "e6747c016b8e295c",
+   "oyun": "GTA6",
+   "baslik": "GTA 6 Ultimate Edition içerikleri kayboluyor: Xbox için çözüm - ShiftDelete.Net",
+   "kaynak": "ShiftDelete.Net",
+   "kademe": 2,
+   "tarih_tsi": "17.12 13:52",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1TR1JBM2s4NjRCS01nR0JLT0owSlRrWTJCZGYxa0owb0dEa2QtcGNtaG9GU3c1Nk1FWHpLTXhkbnpZTy1OeHpPOEt1dXZlRlIwSloxZXM3WEl4czd0MEEwWUs3MXA4SHhiYlZ6Y21RbHE5bU1YcUJ2c2ozblk?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-xbox",
+   "_ts": 1797504764.0,
+   "ilk_gorulme": "2026-12-17T11:40:45.098432+00:00"
+  },
+  {
    "id": "eb114f08801b2a7d",
    "oyun": "GTA6",
    "baslik": "GTA 6'da ilginç hata: Ultimate Edition öğeleri kayboluyor! - DonanımHaber",
@@ -106,6 +132,19 @@
    "ilk_gorulme": "2026-12-17T10:52:53.268798+00:00"
   },
   {
+   "id": "9d7d8a5f3989f207",
+   "oyun": "XBOX",
+   "baslik": "Mega Man: Dual Override’ın Çıkış Tarihi Açıklandı: Oyun 23 Nisan 2027’de Geliyor - Atarita",
+   "kaynak": "Atarita",
+   "kademe": 2,
+   "tarih_tsi": "17.12 12:57",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zS0VkaDlIaEItbnVEUTJ4eDBfOGVXX1Qxa0d1TVJzSEo2NDdINTRXWEpFV2dNRUprRF9kajIwbjNkb3MzbWNOX1pUMjRBSW5OcTJFYVJXamxyQW5uMzlKUDcyNTJ0dzBockVXVQ?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-xbox",
+   "_ts": 1797501426.0,
+   "ilk_gorulme": "2026-12-17T11:40:45.098432+00:00"
+  },
+  {
    "id": "a04a9579981f4477",
    "oyun": "XBOX",
    "baslik": "Oyun Dünyasını Sarsan İddia: Xbox, Microsoft’tan Ayrılabilir mi? - Teknoport",
@@ -117,6 +156,19 @@
    "kaynak_id": "gn-xbox",
    "_ts": 1797498162.0,
    "ilk_gorulme": "2026-12-17T10:52:53.268798+00:00"
+  },
+  {
+   "id": "c1ea9676ea57401a",
+   "oyun": "XBOX",
+   "baslik": "Metro 2039 Hakkında Bildiğimiz Her Şey: Çıkış Tarihi, Fiyatı, Hikâyesi, Hunter ve Oynanışı - Atarita",
+   "kaynak": "Atarita",
+   "kademe": 2,
+   "tarih_tsi": "17.12 11:55",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA3bjZFQ3ZPeUFBVXQyRE5mb0I2RFp2ZkJoblRSOURpX1VhX0JTX1NvZUljT0JzRlBUUEpzMWFPUEZTNE1JcEQ3cWVzZzdLUkxZTVpLQU1ubUJVM2FwODJleF84MWtaVnRibzZGTkNvY04?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-xbox",
+   "_ts": 1797497705.0,
+   "ilk_gorulme": "2026-12-17T11:40:45.098432+00:00"
   },
   {
    "id": "aea8ec5f0041e2a9",
@@ -145,6 +197,32 @@
    "ilk_gorulme": "2026-12-17T10:52:53.268798+00:00"
   },
   {
+   "id": "0530018d98300cd2",
+   "oyun": "PS",
+   "baslik": "Bilkom’dan Teknoloji Tutkunlarına Yeni Yıl Hediye Rehberi - Tamindir",
+   "kaynak": "Tamindir",
+   "kademe": 2,
+   "tarih_tsi": "17.12 11:10",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5Mb3ZxQ3VRNnhmRzF0cjRWajNsSmkzUUw0dXN4ZzM5cEowR2lYdGx6aXRQQ3NIYnFBX0RBNDZpQkVUSjkzNjZsY3JhTE84dmZtcDJOY2lqYkZDWWNaVENES0NnN0RPOGtoZS1qRFpVNWU3S0JjdW10YQ?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-ps",
+   "_ts": 1797495000.0,
+   "ilk_gorulme": "2026-12-17T11:40:45.098432+00:00"
+  },
+  {
+   "id": "8a81e57ce27ae0e4",
+   "oyun": "PUBG",
+   "baslik": "PUBG Mobile Dünya Şampiyonası, eğlence dünyasını İstanbul'da buluşturdu - beinsports.com.tr",
+   "kaynak": "beinsports.com.tr",
+   "kademe": 2,
+   "tarih_tsi": "17.12 10:52",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVHR1T2pIQnh3RHlmRmZ0ZDRDXzNMaEhmZl9tNTl1bjJzMC1Od3JJc185ZkloWkdQN2l2WHd4NjR1d05ueU0zdmpJc1NXNzFDbmZ1enlfZ05OUXR5bnZKOFczZmQwcTNJeWR0MXZSa0F1OHYzRE52UVBSeVpqSG5KZnpNckNqeld3anFFUF9lOUMwa1lFVzhsUDNmUWNrRUdTNFNQUk1UZVNJUQ?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-tr-espor",
+   "_ts": 1797493952.0,
+   "ilk_gorulme": "2026-12-17T11:40:45.098432+00:00"
+  },
+  {
    "id": "f275d352dc23b8f9",
    "oyun": "PS",
    "baslik": "Microsoft'tan Xbox için ayrılık sinyali: PlayStation gibi bağımsız mı olacak? - TRHaber",
@@ -169,6 +247,19 @@
    "kaynak_id": "gn-tr-espor",
    "_ts": 1797488784.0,
    "ilk_gorulme": "2026-12-17T10:52:53.268798+00:00"
+  },
+  {
+   "id": "246b47744697e4a0",
+   "oyun": "LOL",
+   "baslik": "Yetkililer, kaynağı bilinmeyen 14 ton sosis ve hayvan organı ele geçirdi. - Vietnam.vn",
+   "kaynak": "Vietnam.vn",
+   "kademe": 2,
+   "tarih_tsi": "17.12 07:35",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMDhEX3pTc3RFdG9nWHVQY0JCVV81N1FwT2lCT3ZlUmxybmpnV1A4N1ZaT2JKdjBBQ2lYeXNTemktQnlSa2ZyUTdJXy1ZV2hheTlpRS1QZXFZZk92cE1yYjZpMEREbVFrandFNGEwTk5oZmZqbWJXOXFURUVycTliYUZhLUZWSjhfT2hxRzNyTnlSdw?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-lol",
+   "_ts": 1797482118.0,
+   "ilk_gorulme": "2026-12-17T11:40:45.098432+00:00"
   },
   {
    "id": "6acc85bb4bed48cb",
@@ -689,97 +780,6 @@
    "kaynak_id": "gn-tr-espor",
    "_ts": 1797435684.0,
    "ilk_gorulme": "2026-12-17T06:55:24.555088+00:00"
-  },
-  {
-   "id": "45fa452fa02a4ab4",
-   "oyun": "PS",
-   "baslik": "Engin Günaydın ilk parasıyla köşk kiraladı! Mahalleden neden kovulduğunu anlattı - Son Dakika",
-   "kaynak": "Son Dakika",
-   "kademe": 2,
-   "tarih_tsi": "16.12 18:36",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWUppbzFCaXRkd1d2OXp0aVV6Tkk5S2tWa2dpcm16UERYVHEtQ2c3bW5ERmZpWV9wTmlJM2RvUXEyNUkzRnNhaktBSVBvT2h4eFlzVVRPQTFTRm5BWGdKejBvZXBhX2JRNmVndUtBQ1FNLXVzNnNaQkFpZHR3dW5JOWVZWHdFUU1vNDIwZHc4aENBVm9T?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-ps",
-   "_ts": 1797435405.0,
-   "ilk_gorulme": "2026-12-17T06:55:24.555088+00:00"
-  },
-  {
-   "id": "80e722182e9c3de3",
-   "oyun": "GTA6",
-   "baslik": "GTA 6 PC Sürümünü Çalıştıracak Laptop Önerileri (2026) - Tamindir",
-   "kaynak": "Tamindir",
-   "kademe": 2,
-   "tarih_tsi": "16.12 17:32",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE82ZjlPekFHMGR3NHZoUlI5UHhTZDJxcHFqU045OTJxX1pRR3prTnBBRTI0OTdXS2dWNk5SMHZqbGh3Y3VLN3pqcl9feXlQbkZtLWo4VmFXeERYblR6cElxRGl0Wmh2RWF0M2hYbDFPbWhBVEdIR0lpQWhSeHVrUQ?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-gta6",
-   "_ts": 1797431541.0,
-   "ilk_gorulme": "2026-12-16T22:37:01.985329+00:00"
-  },
-  {
-   "id": "5a4429e43f6d2be4",
-   "oyun": "PS",
-   "baslik": "PlayStation 5 26.08-14.42.00 Güncellemesi Yayınlandı - Merlin'in Kazanı",
-   "kaynak": "Merlin'in Kazanı",
-   "kademe": 2,
-   "tarih_tsi": "16.12 17:20",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZUc2M3lNcndHUFhxbEVQaUNCWlA0ZkY2dkZFeEZaUG9iVkFxaUxkbGUzaE1YOExwSnltbEVnc21JdTlIWXg5TWtrVDFxNGVKQ0tSUUVja0NnMmJ0bERMRUhjV0cwY202bl8zenhaZ2JOYlViY2NWYU80YW91QW9WN0NVblNlRkxQYld4aUgxTGk2Y3ZFc2VHUzhfMkhlRldPVGc?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-ps",
-   "_ts": 1797430837.0,
-   "ilk_gorulme": "2026-12-16T22:37:01.985329+00:00"
-  },
-  {
-   "id": "a4e92afae8da6be0",
-   "oyun": "PS",
-   "baslik": "Ocak Ayında PlayStation Plus Servisinden 6 Oyun Ayrılacak - Merlin'in Kazanı",
-   "kaynak": "Merlin'in Kazanı",
-   "kademe": 2,
-   "tarih_tsi": "16.12 17:10",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSFdpMmdSWmZaWDZKN1Vib01VYUtVZnZhakZMNWQtLU53RVRWeHNIZi1DYzM2NUFlV0I5UG9jVXpMVTFfQ1lFaEtBQXpfWnZYM3F2RXkySDNiSF8yQjg4aGROQ0lqUjhPODQ1amxGX19aV20zbVhOaGUzRkNnaWI3RkVqVm4tNmtlR0F4QTVxWmJQRmpHUDZ4SnVqWTU3cTEwci1n?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-ps",
-   "_ts": 1797430235.0,
-   "ilk_gorulme": "2026-12-16T22:37:01.985329+00:00"
-  },
-  {
-   "id": "91d8f8cb5ad0e885",
-   "oyun": "XBOX",
-   "baslik": "Atomic Heart: The CUBE'un Xbox Sürümü İptal mi Ediliyor? - Merlin'in Kazanı",
-   "kaynak": "Merlin'in Kazanı",
-   "kademe": 2,
-   "tarih_tsi": "16.12 17:10",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbW5pN0lqLUNlOXZZSFpkVzBmc1RWWE1KdE5XNGdFOEFuN2wzM2tPZks5RXZULWp5YXYxdnBLOHRRem16dTRNTkpwcmJuSk9pR2RYNFc4UEFrZEJ4R0JvR01IYkVvSGZscDVUOXBudFZLd29Wa0Jld2d4VUkzeE9PRGxMTTlwNlBkdXhkZm80LW4yLUNITllrOFU2ZTZyRlk?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-xbox",
-   "_ts": 1797430235.0,
-   "ilk_gorulme": "2026-12-17T10:52:53.268798+00:00"
-  },
-  {
-   "id": "ac70998295d94d60",
-   "oyun": "COD",
-   "baslik": "Activision, Modern Warfare 4 oyuncularına kaldırılan COD puanlarını iade etti ve 10 seviye atlama hakkı ekledi - EGW.News",
-   "kaynak": "EGW.News",
-   "kademe": 2,
-   "tarih_tsi": "16.12 16:51",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYllsbXplOGxyOEFNOFB2MGJsVG1TR0k1SS1wYml4emlwUG92OVhpdngwUHh1Z0l5dzB2QnpWZGg1OFNJbUNDa2wxMllGamQ1S1hKYTFpQlRWRzZOOGpheW1yVmRtNThKeW4yVHNzUUhicXBWQmc1UjR6WWVrbnE2eXAxQnFpWmFCTElPMjQxUGhkSDU4bFI2WS1CQTZMTTA?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-cod",
-   "_ts": 1797429108.0,
-   "ilk_gorulme": "2026-12-16T22:37:01.985329+00:00"
-  },
-  {
-   "id": "e757f362d16edd3f",
-   "oyun": "XBOX",
-   "baslik": "Oyun dünyasında devrim: Xbox için 2027 yılında bağımsızlık yolu göründü - Havadis",
-   "kaynak": "Havadis",
-   "kademe": 2,
-   "tarih_tsi": "16.12 16:26",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTE9mdVZDcXpqbThYa2d5cS1tdG94cTRfRnhBWUFXZE5TeHpHakl6NW5EUE1uU0g5N2N3eVRaTFZKOVVfY3RWR1ZlZUp4S09EZlk2RkRpOFNqWV81eUhjX2tJNGd2V0lXRWZxVzlhZmJaamVZZkNUNjdZLU9ray12dUhzTFVpanRsaUt5UXlnbXdBdmRRYTg4YVJaRWtWeG1kTGU2cjJLcjktS1JsUzJfNw?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-xbox",
-   "_ts": 1797427598.0,
-   "ilk_gorulme": "2026-12-17T10:52:53.268798+00:00"
   }
  ]
 }
