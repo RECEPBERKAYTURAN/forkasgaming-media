@@ -1,5 +1,5 @@
 {
- "olusturma": "2026-12-17T06:55:24.555088+00:00",
+ "olusturma": "2026-12-17T10:52:53.268798+00:00",
  "haberler": [
   {
    "id": "70d2442328d7f6b7",
@@ -93,6 +93,84 @@
    "ilk_gorulme": "2026-12-16T22:37:01.985329+00:00"
   },
   {
+   "id": "eb114f08801b2a7d",
+   "oyun": "GTA6",
+   "baslik": "GTA 6'da ilginç hata: Ultimate Edition öğeleri kayboluyor! - DonanımHaber",
+   "kaynak": "DonanımHaber",
+   "kademe": 2,
+   "tarih_tsi": "17.12 13:02",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQS1NlbEJROUF5cTBhcnExcHZ4eXhXQ0o0dWMwUzJLR3FDS2lnSzZRcGUxYll6OWRybEV1ZXhOSFlCN19aMnBjV2NVUU9lTE9HTzBzblc3ZmdtUXBybWlTN0tQZWhKdG5ZUVZOSUxySF9uQjhUQU9Od2dDaUJ1WVJhZTNyRHVfQTJrQnJIZllNb1ROZ0t5Z1A1OQ?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-gta6",
+   "_ts": 1797501720.0,
+   "ilk_gorulme": "2026-12-17T10:52:53.268798+00:00"
+  },
+  {
+   "id": "a04a9579981f4477",
+   "oyun": "XBOX",
+   "baslik": "Oyun Dünyasını Sarsan İddia: Xbox, Microsoft’tan Ayrılabilir mi? - Teknoport",
+   "kaynak": "Teknoport",
+   "kademe": 2,
+   "tarih_tsi": "17.12 12:02",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUVdFRVptWkxWRjMtWHBmZFhBZWJTdy1ZY2VLZkV6djFfVlRwSlVULXhzckgxaUw2d1ktclgwbEZBTWtEckc1MmtLd1AwWkJnSkJTUHQtbWdVMEJHcGhscEQzeU81emdiWGpIUjRqUEhlYktYZDU3bE5ZTkxRWGxYdGtfWHBjUm43R2k3SEpsMHJNajFKSkw3bkVyOXY?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-xbox",
+   "_ts": 1797498162.0,
+   "ilk_gorulme": "2026-12-17T10:52:53.268798+00:00"
+  },
+  {
+   "id": "aea8ec5f0041e2a9",
+   "oyun": "XBOX",
+   "baslik": "Xbox'ta büyük değişim iddiası: Microsoft'tan ayrılma hazırlığı başlayabilir - Ege Telgraf",
+   "kaynak": "Ege Telgraf",
+   "kademe": 2,
+   "tarih_tsi": "17.12 11:53",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdWo0aGF3d3JSY3dPNXMyQUp2XzJPMlVVWlN4VUoxSWRtdnhkanBUaXppWTU3Q0NjcGRCanhQeEFQMG1tbVJfTllWZU5fYVVfRm9PejhkcE1qYVZSbTFoaExRcEhTY05rd0pnZDQzSFhQV1lmcjUwdzFvLTM5M1ZVYkZvb1cwd1N5SUgzcW5XcjNmNS1pYW1aVWY5OA?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-xbox",
+   "_ts": 1797497580.0,
+   "ilk_gorulme": "2026-12-17T10:52:53.268798+00:00"
+  },
+  {
+   "id": "b0473e839234e290",
+   "oyun": "XBOX",
+   "baslik": "Xbox'ın Microsoft'tan ayrılması 2027'de başlayabilir: Analist tahmini - ShiftDelete.Net",
+   "kaynak": "ShiftDelete.Net",
+   "kademe": 2,
+   "tarih_tsi": "17.12 11:32",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RN2oyYUF3ODJYSGVMVDgxSXBwZ2RlU0ZiRGlPMnVfcElNZTNERDlNQ01YY3djd1RVS0ktbWtNc1h3Ty1uRWREVUZDWGlvNVRKVVhkQkNvU0VUS0N1MzNsR25NS2J4ZG5USEJyN08tVFc3U2RtMUdYb3pCb1BPLTA?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-xbox",
+   "_ts": 1797496348.0,
+   "ilk_gorulme": "2026-12-17T10:52:53.268798+00:00"
+  },
+  {
+   "id": "f275d352dc23b8f9",
+   "oyun": "PS",
+   "baslik": "Microsoft'tan Xbox için ayrılık sinyali: PlayStation gibi bağımsız mı olacak? - TRHaber",
+   "kaynak": "TRHaber",
+   "kademe": 2,
+   "tarih_tsi": "17.12 10:51",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVW9Bb3puNnJNLVJvZVFiV0F3S1dwSkdseVNpMFdtN2o2c3dESXlUUGpXN2cxMjUzSmhwQnJXYXcyNGtpdDhjWG90TzNGb0FUenVscWJ2dTA3SVhHOEtDckFsMjdCa05SOEhWNVE2eWxNMWZWMTZycEpWQ3lGRGJnMy00QjZGYTBmYU1aS3pPRzcyQ3N5YjJyd09weFlOcjhwb3ZFQ3pLRGp6cVdxWXpwMmNGd1I5Vl9wb2tiUkRUcW1lZGc?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-ps",
+   "_ts": 1797493860.0,
+   "ilk_gorulme": "2026-12-17T10:52:53.268798+00:00"
+  },
+  {
+   "id": "0d368e8be9e0b3b6",
+   "oyun": "GENEL",
+   "baslik": "Litvanya – Kazakistan - Canlı Sonuç - Sofascore",
+   "kaynak": "Sofascore",
+   "kademe": 2,
+   "tarih_tsi": "17.12 09:26",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBpU3d1VTF1NHNTaEIwSGU1ZURPWXdvV2VoaXV0bU81c1h4VzBneWdnb3ItZlhjLUs2ZDZfbDF1WW9USjdjeVdkZ3R3TW95enpQMXpBLVg1R2NWX1lFR3psWk92N19EZEE1WnlSTzByakhyX09ESTZWeHJkV3VHZw?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-tr-espor",
+   "_ts": 1797488784.0,
+   "ilk_gorulme": "2026-12-17T10:52:53.268798+00:00"
+  },
+  {
    "id": "6acc85bb4bed48cb",
    "oyun": "LOL",
    "baslik": "Thanh Hoa: \"Dijital Vatandaş Hizmet İstasyonu\" modelinin pilot uygulaması - Vietnam.vn",
@@ -145,6 +223,19 @@
    "ilk_gorulme": "2026-12-17T06:55:24.555088+00:00"
   },
   {
+   "id": "530fd9ddceffecd2",
+   "oyun": "LOL",
+   "baslik": "Japon bir fotoğrafçı, \"Uluslararası Bir Perspektiften Da Nang\" fotoğraf yarışmasında birincilik ödülünü kazandı. - Vietnam.vn",
+   "kaynak": "Vietnam.vn",
+   "kademe": 2,
+   "tarih_tsi": "17.12 07:21",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPR0ZTTjFDRHptZnhteVduRWFPOXV4b0NRZ1g3UktLYlh0enJxM1BlU1lWaGZrQnBkaU1oWENTUlF2bVdINFdjc2xUaWhkeVZWX2NWcnJKMU0teTFEQWJvOHZzcUpNLUlHdVVaT0NOVWtxSllGOWplVnJZa25MZ3NJajRFZjlnS0FGWmY4YjJlc1A4Y3J5RWxnSTRDNF9tOE9UNHpWWTQ1MWcxVHhOUVR1MTBB?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-lol",
+   "_ts": 1797481281.0,
+   "ilk_gorulme": "2026-12-17T10:52:53.268798+00:00"
+  },
+  {
    "id": "ad2c009497580381",
    "oyun": "LOL",
    "baslik": "Uluslararası Orkide ve Çiçek Sanatı Sergisi - Vietnam.vn",
@@ -169,6 +260,19 @@
    "kaynak_id": "gn-lol",
    "_ts": 1797481157.0,
    "ilk_gorulme": "2026-12-17T06:55:24.555088+00:00"
+  },
+  {
+   "id": "8765dbe0550586b6",
+   "oyun": "LOL",
+   "baslik": "BTS üyesi Jimin, dezavantajlı öğrencileri desteklemek için 100 milyon won bağışladı. - Vietnam.vn",
+   "kaynak": "Vietnam.vn",
+   "kademe": 2,
+   "tarih_tsi": "17.12 07:05",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPX3BMSTBMNm9adlRRNVRtNDNGcWVRcEpuZ2pRNnh3RjlOVl9iRU9lNlpyV2diVF9Yb0FwRnNsVnpETnF0Tlo2aV9Cb3JYUWtpcC0tcGh5dGRjS1oyX2c2dGl6VjMzQjZzaFMzXzh6eXVNOXVTY3Y3d2NWWTZUZkVBMW9hRVBuaExsTEcyS2xhV2dwTEpiUkRQbDBtcEdNQQ?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-lol",
+   "_ts": 1797480333.0,
+   "ilk_gorulme": "2026-12-17T10:52:53.268798+00:00"
   },
   {
    "id": "0ad66d7302174dad",
@@ -197,6 +301,32 @@
    "ilk_gorulme": "2026-12-17T06:55:24.555088+00:00"
   },
   {
+   "id": "39b2141e27b7df9c",
+   "oyun": "XBOX",
+   "baslik": "Oyun Dünyasında Bomba İddia: Xbox Microsoft'tan Ayrılıyor mu? - Merlin'in Kazanı",
+   "kaynak": "Merlin'in Kazanı",
+   "kademe": 2,
+   "tarih_tsi": "17.12 06:47",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNa1JxbzBqU2h4QU5QM1FDcGRPb2VKbEh5U0s1eVRhSk1QWjY4U3VCZzlOb3hjOWtPbHFnUVYzRjZVYTlIS0V3YWdOQ0x4ZkxPOE96UGdKN1RjQmFqd0hhblJYR2paTUs3MUZLQnFxdVVmSlNTX1R0ZnI0ZlJLbmQ2Zg?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-xbox",
+   "_ts": 1797479224.0,
+   "ilk_gorulme": "2026-12-17T10:52:53.268798+00:00"
+  },
+  {
+   "id": "dba109e8266c1a68",
+   "oyun": "LOL",
+   "baslik": "Quang Ngai: Tra Khuc Nehri'nde balık avlarken teknelerinin alabora olması sonucu kaybolan çifti arama çalışmaları devam ediyor. - Vietnam.vn",
+   "kaynak": "Vietnam.vn",
+   "kademe": 2,
+   "tarih_tsi": "17.12 06:42",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeHE1N25uazdNRTdjcFZ2a1dBNWFsM1hrYzBSdjNuNDhTU2lPcWRYZHVvMHdDdmktRDI1RE5YRVV6ME1QRUF2aEI2VUhmUW9aWEVpa2NTTjFLbkZ2VU9wbHh5WXdzc1EzNFJzaWszUkhDcGFoblNaTFhvemFsQ2lhbHhkRktIN0xURl9haHlubzM2d01Qa0FTTkI3ZWJDQXQwd013SEJqQnByZUd3QVhyZVNMMzI?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-lol",
+   "_ts": 1797478968.0,
+   "ilk_gorulme": "2026-12-17T10:52:53.268798+00:00"
+  },
+  {
    "id": "c714d8599c42f203",
    "oyun": "LOL",
    "baslik": "Hanoi, tüm otobüslerin elektrikli ve yeşil enerji araçlarına dönüştürülmesini hızlandırıyor. - Vietnam.vn",
@@ -208,6 +338,32 @@
    "kaynak_id": "gn-lol",
    "_ts": 1797478739.0,
    "ilk_gorulme": "2026-12-17T06:55:24.555088+00:00"
+  },
+  {
+   "id": "ea52a5f3f438c545",
+   "oyun": "LOL",
+   "baslik": "Ho Chi Minh Şehri, 17 Aralık'ta birçok merkezi yolda trafiği kısıtladı. - Vietnam.vn",
+   "kaynak": "Vietnam.vn",
+   "kademe": 2,
+   "tarih_tsi": "17.12 06:25",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSnUyWXFoRjJydnZuN21lZ0VkbGVQeDJ5aDc5bzhkNmNCMUdMaG1oMlM1WFdteTlYRTRydVdoT1hfQkgtcEY4RWtlNEhWRkdtTGE0NWw3UFMzbnJ1bC1kd3RKRzJwTDN3RHp6NDlpVDM4a1R6alczZU93R01VSGlhNEs0UnJxdF9lMFlXYXZmQWtBUjdhQU51WmNPTjA5SjQ?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-lol",
+   "_ts": 1797477900.0,
+   "ilk_gorulme": "2026-12-17T10:52:53.268798+00:00"
+  },
+  {
+   "id": "78554bdf6940e60c",
+   "oyun": "LOL",
+   "baslik": "Vietnam, Panama'nın doğal afetlerin sonuçlarının üstesinden gelmesine yardımcı olmak için 50.000 dolar yardımda bulundu. - Vietnam.vn",
+   "kaynak": "Vietnam.vn",
+   "kademe": 2,
+   "tarih_tsi": "17.12 06:06",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUTV2ZVU1bnpYeXc0dkZIbm5qd2dwQWFjRGwwblM4azhjMElBa2IydGR2OHY3MnY2UUp4cXppUm1GVG9QcXZSZVB6T2Z6dkJlRnZnTVMtcUZIbzAxNHI3b0FqaFdLX3U3UVJETVNLMEJsSl9iUndoQnRoWkJHa1Zvcy1fNDB3Y1UwbGpYNVI1Zy1yeDhBcGZDc3J3?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-lol",
+   "_ts": 1797476783.0,
+   "ilk_gorulme": "2026-12-17T10:52:53.268798+00:00"
   },
   {
    "id": "d150b280b3e4f270",
@@ -431,6 +587,19 @@
    "ilk_gorulme": "2026-12-16T22:37:01.985329+00:00"
   },
   {
+   "id": "095403314043e45f",
+   "oyun": "XBOX",
+   "baslik": "Xbox 2027'de Microsoft'tan Ayrılabilir: Bağımsız Şirket Olma İhtimali Gündemde - R10.net",
+   "kaynak": "R10.net",
+   "kademe": 2,
+   "tarih_tsi": "16.12 20:19",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5TYmFlRFU5V01CNFFWQUo4VWNtMTZsXzFuRUYzQmlKSVZYcTlKbHl0c1ZfY19pV2JvOHZKU3NYSTdCSHY3ZVB2cTdiLWMzSHZfUnN3djUtNDRxdFY0UzZLVV9uWDR1VWFyYXc1V0tHZ0lWZENEbVFsRWt3?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-xbox",
+   "_ts": 1797441568.0,
+   "ilk_gorulme": "2026-12-17T10:52:53.268798+00:00"
+  },
+  {
    "id": "ed6f8c384279be6c",
    "oyun": "GTA6",
    "baslik": "CD Projekt Red, GTA 6’nın The Witcher 4’ün doğru yolda olduğunu kanıtladığını söyledi - EGW.News",
@@ -574,6 +743,19 @@
    "ilk_gorulme": "2026-12-16T22:37:01.985329+00:00"
   },
   {
+   "id": "91d8f8cb5ad0e885",
+   "oyun": "XBOX",
+   "baslik": "Atomic Heart: The CUBE'un Xbox Sürümü İptal mi Ediliyor? - Merlin'in Kazanı",
+   "kaynak": "Merlin'in Kazanı",
+   "kademe": 2,
+   "tarih_tsi": "16.12 17:10",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbW5pN0lqLUNlOXZZSFpkVzBmc1RWWE1KdE5XNGdFOEFuN2wzM2tPZks5RXZULWp5YXYxdnBLOHRRem16dTRNTkpwcmJuSk9pR2RYNFc4UEFrZEJ4R0JvR01IYkVvSGZscDVUOXBudFZLd29Wa0Jld2d4VUkzeE9PRGxMTTlwNlBkdXhkZm80LW4yLUNITllrOFU2ZTZyRlk?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-xbox",
+   "_ts": 1797430235.0,
+   "ilk_gorulme": "2026-12-17T10:52:53.268798+00:00"
+  },
+  {
    "id": "ac70998295d94d60",
    "oyun": "COD",
    "baslik": "Activision, Modern Warfare 4 oyuncularına kaldırılan COD puanlarını iade etti ve 10 seviye atlama hakkı ekledi - EGW.News",
@@ -587,173 +769,17 @@
    "ilk_gorulme": "2026-12-16T22:37:01.985329+00:00"
   },
   {
-   "id": "9f547338a8e037ec",
-   "oyun": "PUBG",
-   "baslik": "OYUNCULAR - pubgesports.com",
-   "kaynak": "pubgesports.com",
+   "id": "e757f362d16edd3f",
+   "oyun": "XBOX",
+   "baslik": "Oyun dünyasında devrim: Xbox için 2027 yılında bağımsızlık yolu göründü - Havadis",
+   "kaynak": "Havadis",
    "kademe": 2,
-   "tarih_tsi": "16.12 16:22",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBqZGw4a3BXMl9DODdBemNwdjhNeU9LcC1JbXVIS2JjMVFzYmZEQkFwb2t2dU1BTHFrUk1Nak12SkVaTUhtOG02aUkwcEtUWC1G?oc=5",
+   "tarih_tsi": "16.12 16:26",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTE9mdVZDcXpqbThYa2d5cS1tdG94cTRfRnhBWUFXZE5TeHpHakl6NW5EUE1uU0g5N2N3eVRaTFZKOVVfY3RWR1ZlZUp4S09EZlk2RkRpOFNqWV81eUhjX2tJNGd2V0lXRWZxVzlhZmJaamVZZkNUNjdZLU9ray12dUhzTFVpanRsaUt5UXlnbXdBdmRRYTg4YVJaRWtWeG1kTGU2cjJLcjktS1JsUzJfNw?oc=5",
    "bitis": null,
-   "kaynak_id": "gn-pubg",
-   "_ts": 1797427369.0,
-   "ilk_gorulme": "2026-12-17T06:55:24.555088+00:00"
-  },
-  {
-   "id": "0a55adf248365140",
-   "oyun": "PS",
-   "baslik": "Until Dawn 2 PS5 Pro'da Bile 30 FPS Hızında Çalışacak - Fanzade",
-   "kaynak": "Fanzade",
-   "kademe": 2,
-   "tarih_tsi": "16.12 16:15",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBuM1BRMFhvenR6VUticVE4RUc0aFpzcDhSNzVVVVlaeFIzaE1iLWhyeWowWDQ0emJkYXVuY0k3UVU2dzNfYmxZMzZJRThhMEdrTmNJMW5WVFdISHc4cHNGd1FvX3RPUko0NElUd1lLYjRYLU1lYjJJakhjeEN0MU0?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-ps",
-   "_ts": 1797426953.0,
-   "ilk_gorulme": "2026-12-16T22:37:01.985329+00:00"
-  },
-  {
-   "id": "65857729720171d4",
-   "oyun": "GENEL",
-   "baslik": "Sökerorg – WRAITH PCIFIC - Canlı Sonuç - Sofascore",
-   "kaynak": "Sofascore",
-   "kademe": 2,
-   "tarih_tsi": "16.12 15:16",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNU1k3emV1R0ZqOVFyaFc5N214UlBoWTY1UWhMa0Zlcjh6RmZzOEdEbkN6ZlhHcEZvZjhSWTdNVEFmQ0I4dm12VWNLTlJRWnA5d1hUTzctbVdUZFRXTzlGeE9JTDJsOUJLQ3NsT0t0YTI4Sm96MXgtamJ2NFEzX05WeQ?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-tr-espor",
-   "_ts": 1797423405.0,
-   "ilk_gorulme": "2026-12-16T22:37:01.985329+00:00"
-  },
-  {
-   "id": "2b19bf73cd710c84",
-   "oyun": "PS",
-   "baslik": "Claude Code 2.1.348 auto mode ve hook hatalarını düzeltti - Meteora Web",
-   "kaynak": "Meteora Web",
-   "kademe": 2,
-   "tarih_tsi": "16.12 14:55",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYjU1MG51TXMtNDlSbXBfblJhNUZvSFN3VFYwMThMWGhXNkdCM1FzQnp6VU5XNVdyc25HOWhBMERUTjlnNFYxUVRnaUdTWExqQWhLUE11MGxjTVpQb3NlaEJBNEFOaWJUV0NyWGdRaFZRN2VZRUdSeVlibEE3REQta2I1MA?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-ps",
-   "_ts": 1797422136.0,
-   "ilk_gorulme": "2026-12-16T22:37:01.985329+00:00"
-  },
-  {
-   "id": "07cb79e064b8e186",
-   "oyun": "GENEL",
-   "baslik": "Chicken Coop Esports – Orbit Esports - Canlı Sonuç - Sofascore",
-   "kaynak": "Sofascore",
-   "kademe": 2,
-   "tarih_tsi": "16.12 14:27",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaXRwZXBKS1VURm1SYllNdUQyNXYzWFhPSTMxTUtQVzU4YngwLUY1WkVCWWJoT1VCYkhFS0U5N1R4NEJ6bjE4Zjd6eENwNXZxQXMyZ1NWY20yU1JFTmdrcjkzTllRY0hBVzhSbUM2ZjZHOEQzUHNnSmZEeUZTWFdZcGtTMmVfdUZtUmtpQUFCckQ?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-tr-espor",
-   "_ts": 1797420431.0,
-   "ilk_gorulme": "2026-12-16T22:37:01.985329+00:00"
-  },
-  {
-   "id": "5ad41966728a3edf",
-   "oyun": "PS",
-   "baslik": "PS Plus kullanıcıları 2026'da 2,5 milyar saatten fazla oyun oynadı: GTA V ve Spider-Man listede - Ege Telgraf",
-   "kaynak": "Ege Telgraf",
-   "kademe": 2,
-   "tarih_tsi": "16.12 13:19",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPM25WcHg2N2ZhWmJqRU5HbFdGal90cTdHLTF0azlMTE5CajZaWmkyb3JQVkJJWGxJSnY1TGw3WS1OV2ZSWENtQkNxS1NRcUd1YjZXdEJFZGNJMGhqa1Z5cTZYNlc0TzF6dXk2Qk9Vc0dXY2V0Zm9fdGYwcUdLb0NXRFgtQ2ZwV2lMVDN6TUplZ0YwOWlUV3hGa3A1S3V6YjZ2QkM3aHE5Wmc5dVZuaEFjYktUb2pxUQ?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-ps",
-   "_ts": 1797416340.0,
-   "ilk_gorulme": "2026-12-16T22:37:01.985329+00:00"
-  },
-  {
-   "id": "733f3072c73dbd7e",
-   "oyun": "PS",
-   "baslik": "Until Dawn 2, PS5 ve PS5 Pro'da 30 FPS çalışacak! - Technopat",
-   "kaynak": "Technopat",
-   "kademe": 2,
-   "tarih_tsi": "16.12 12:50",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPa195YVowQ0lYQXdOMWVpUXBLRFRjOEFvMzFoTXlPUGtaM2FmUlYtWERndVlkemtzcFlJSTVyMWpSTHBUbkc5ZUJZT1h2TTJkcXpDQ0Z3OUVyS1V0NmF2bE1WMHppRU1waW4xQjdJVl9YdURZRkVjdUtYTWNNNFFQd2FBd2U3R2tYcEdtWUtrZTMtdWViWXhnTXJuNzBWNXhO?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-ps",
-   "_ts": 1797414618.0,
-   "ilk_gorulme": "2026-12-16T22:37:01.985329+00:00"
-  },
-  {
-   "id": "1ee8aa839ce35108",
-   "oyun": "PUBG",
-   "baslik": "TESFED Türkiye Kupası - 2026 - FC - Viewership, Overview, Prize Pool - Esports Charts",
-   "kaynak": "Esports Charts",
-   "kademe": 2,
-   "tarih_tsi": "16.12 11:02",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9oYzJONXQ3dl9ZWWdIek1wTWp3MUczVVpmbUpGRUpsYldlSmZ3UnU5MUJ3WEpGQ29xTDBWcGVrMFZWMXNNcmtScHJRVGlSNnFIX3VKSG94X19ZaHNPVm9ab0dyUk1YQ2pVcHY1NWNkbDdJZw?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-pubg",
-   "_ts": 1797408134.0,
-   "ilk_gorulme": "2026-12-16T22:37:01.985329+00:00"
-  },
-  {
-   "id": "d1f659d1a5e96695",
-   "oyun": "PS",
-   "baslik": "İşte 2026 Yılında En Çok Oynanan PS Plus Oyunları - Merlin'in Kazanı",
-   "kaynak": "Merlin'in Kazanı",
-   "kademe": 2,
-   "tarih_tsi": "16.12 08:14",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPb1ZNWXRISmtONHRvREJZYU5YRGlXc09nS0E0QXB5TDRHZmxYakpnT3pGWGFzOU5pR1pySG1iaXAwMHAwUTlMVHZfLTZmY0RMNGZOVnJJNEwxMDYxWmtHaVJjTzlNVnBFVGxUZ0s3QXA1bktCUkJlUUhWclZyOE55dTc4MjZHcGYwOWZRNVVaZlkyc2NrRjVwYw?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-ps",
-   "_ts": 1797398067.0,
-   "ilk_gorulme": "2026-12-16T22:37:01.985329+00:00"
-  },
-  {
-   "id": "928d42d91b5207bf",
-   "oyun": "LOL",
-   "baslik": "Lien Chieu genel kargo, dökme yük ve konteyner limanının inşası için 12.800 milyar VND yatırım yapılacak. - Vietnam.vn",
-   "kaynak": "Vietnam.vn",
-   "kademe": 2,
-   "tarih_tsi": "16.12 07:56",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUTdTU2ptT1d4SW5BZzl2OENPM1k1RlE3QV9WZGxTMWhJNGxsZHh5cHl3SFFoTEVWcnVvVFJrbU5jM3NST1VOS1ZzM1RteUFyR1N2LWw3ejBKSW1XbURSdEFESGF3RHF1M1B3Mkt0bGwxSVMtMjU2UkRaRVlhZVAyS01LaFUzNjE2OV84eHl2OV9ySFd3b0Ytd1RBTjJCaVF1Nnp3ZU9Jdw?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-lol",
-   "_ts": 1797396974.0,
-   "ilk_gorulme": "2026-12-17T06:55:24.555088+00:00"
-  },
-  {
-   "id": "713f94ab75a59a17",
-   "oyun": "PS",
-   "baslik": "Sony'nin Yapay Zeka Patenti PlayStation 6 İçin İlk İşaret Olabilir - Merlin'in Kazanı",
-   "kaynak": "Merlin'in Kazanı",
-   "kademe": 2,
-   "tarih_tsi": "16.12 07:19",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPY0gzd3N2QmVhd3RJVHNjQV82TS1OVjZUUEIxczltb1liQ2xORUx2MHZjME9HeVl5SGstWGxFc0lHeGVKUi14QzNKUEZqMGoxSUVXYlhBdzlpT0F3cWE2RGVyMHFKcUF4ME9xcnpTTGIzQll2NHRHUkE4YUJSb1NHcURyM0dmeFpKVGItS0tiVlM4b2ZwNEJ3ZUlBR1drdDNqaGJ5blNsT0E4Zm0xZThtNmJ6Q3E?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-ps",
-   "_ts": 1797394762.0,
-   "ilk_gorulme": "2026-12-16T22:37:01.985329+00:00"
-  },
-  {
-   "id": "78a95ad41b8f7c3f",
-   "oyun": "LOL",
-   "baslik": "Phu Quoc Uluslararası Havalimanı, tarihsel olarak en yüksek yolcu sayısına ulaştı. - Vietnam.vn",
-   "kaynak": "Vietnam.vn",
-   "kademe": 2,
-   "tarih_tsi": "16.12 06:15",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdktjczBZeE1YdHpZUm5jYTlNMmE5X0txeDlpOHVIa3ZfVWpRaC1HUFZpYXl3RmVIQTBMa056bUVrd244ZXBXdU5iUjU5c3VvRWt4Rk5WcFZQRmZlQlNfLU14Tkp1S0RGUVJMZ29ySHVaa0pMaG5XWlBOMWsySzdrRlhIcXUyOUZRMG96eElZTGpacHE5eUpEOU1NMnQ?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-lol",
-   "_ts": 1797390941.0,
-   "ilk_gorulme": "2026-12-16T22:37:01.985329+00:00"
-  },
-  {
-   "id": "1a688c731ef55356",
-   "oyun": "GENEL",
-   "baslik": "Marsborne – EMPIRE - Canlı Sonuç - Sofascore",
-   "kaynak": "Sofascore",
-   "kademe": 2,
-   "tarih_tsi": "16.12 01:28",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5xSXFxTXFKNWo3WFp2OTFlSmRWenhtb1dHZkZtd294aHNMV1ZEaXo1QjFNWTFLMVIycFFreTFZZ000eHo1MzBVOXkyMENmb0xjallHRWI1UGl3TVFfNEtvQzFXXzg1VUhRdnVJTkYyWU55dERNbTk3bQ?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-tr-espor",
-   "_ts": 1797373739.0,
-   "ilk_gorulme": "2026-12-16T22:37:01.985329+00:00"
+   "kaynak_id": "gn-xbox",
+   "_ts": 1797427598.0,
+   "ilk_gorulme": "2026-12-17T10:52:53.268798+00:00"
   }
  ]
 }
