@@ -1,5 +1,5 @@
 {
- "olusturma": "2026-12-19T10:45:45.879485+00:00",
+ "olusturma": "2026-12-19T10:53:02.665384+00:00",
  "haberler": [
   {
    "id": "51d6e36fcc8f2413",
@@ -67,6 +67,19 @@
    "ilk_gorulme": "2026-12-19T10:45:45.879485+00:00"
   },
   {
+   "id": "2d0494dbf12bf0d8",
+   "oyun": "PS",
+   "baslik": "PlayStation Plus’a 100 Saatlik Dev Oyun Geldi! PS4 ve PS5 Sahiplerine Müjde - Konsol Köşesi",
+   "kaynak": "Konsol Köşesi",
+   "kademe": 2,
+   "tarih_tsi": "19.12 13:18",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNak9Ec0dtQk9LVUo1ZmZGQVg1WlFxUnI4MDlPNVNpQWVEVVNSaUp4bTV6bVM4RXNLMGIwT1hxdzZfZ1k5QkFWSzYwanlMNVl3UGpJVjBPN2k1TllpNmNhSEJlb2IydFVDN0E4RUpSWDUzTlVpSUJuckFvM1YxeVhoSkF2N21RUWs?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-ps",
+   "_ts": 1797675513.0,
+   "ilk_gorulme": "2026-12-19T10:53:02.665384+00:00"
+  },
+  {
    "id": "2f3eb45e8515fbf7",
    "oyun": "GTA6",
    "baslik": "2026'nın En İyi PlayStation Oyunları Açıklandı! GTA 6, 9 Ödül Kazandı - Tamindir",
@@ -78,6 +91,19 @@
    "kaynak_id": "gn-gta6",
    "_ts": 1797675300.0,
    "ilk_gorulme": "2026-12-19T10:45:45.879485+00:00"
+  },
+  {
+   "id": "15a363a6e78e3af0",
+   "oyun": "XBOX",
+   "baslik": "Halo filmi ve Warcraft dizisi resmen duyuruldu - Webmasto",
+   "kaynak": "Webmasto",
+   "kademe": 2,
+   "tarih_tsi": "19.12 13:09",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DS2E2R01oaFRJWFB2SE1mQUxlREw5ZXZJMFJFblBKR184dUJ3TEhmOXJfRzJmQllPNkoxTS1YcGNwdHBITlRQSTc1QV9za0tVNVBkQS1oXzFlLW5WTDVnWTVJdTNzSnFPZ0xtZ1NyLXdRZExiWHc?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-xbox",
+   "_ts": 1797674978.0,
+   "ilk_gorulme": "2026-12-19T10:53:02.665384+00:00"
   },
   {
    "id": "1de8a1c98ddad62b",
@@ -559,6 +585,19 @@
    "kaynak_id": "gn-tr-espor",
    "_ts": 1797591558.0,
    "ilk_gorulme": "2026-12-19T08:22:57.756905+00:00"
+  },
+  {
+   "id": "f2abfec7d6b3c275",
+   "oyun": "GENEL",
+   "baslik": "Bursa’da zabıta ekiplerinden kaldırım işgaline müdahale: Zabıta sahaya indi, vatandaş rahat etti - Haberizma",
+   "kaynak": "Haberizma",
+   "kademe": 2,
+   "tarih_tsi": "18.12 11:15",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYUY0ZHFrbFl6N3lMenRtMDlkaktPS0VGSnFXV0dsWjVhZzZfeGF2c0ZsSnJnLWNqNG1rRWV6OERwbXE1d0VmOFNMWGo1RTlSQ19Xc1NnYlBxQWJKUTNzcTlMQUo2ZkxTS2tITXhNa0YzaEIyUTJEdk9zQ0IyNjlBN0VXaWRoS1ZlcUVFNlItWHRHcWpZSU1KZlNsSVB6bVhMVExtSlNkMGhrV2NHT3hqc3YwWXZETWEzQmZlYmJ4NHZnNVU?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-tr-espor",
+   "_ts": 1797581722.0,
+   "ilk_gorulme": "2026-12-19T10:53:02.665384+00:00"
   }
  ]
 }
