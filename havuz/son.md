@@ -1,6 +1,6 @@
-# Haber havuzu · 20.12.2026 13:49 TSİ
+# Haber havuzu · 20.12.2026 13:53 TSİ
 
-Son 14 saatte havuza giren 54 haber (bu çalışmada 19 yeni). Daha önceki günlerde görülenler tekrar gelmez.
+Son 14 saatte havuza giren 54 haber (bu çalışmada 0 yeni). Daha önceki günlerde görülenler tekrar gelmez.
 Kademe 2 ve ikincil kaynaklar doğrulanmadan aday yapılmaz.
 
 | # | Oyun | Başlık | Kaynak | K | Tarih (TSİ) | Link |
@@ -67,13 +67,13 @@ Kademe 2 ve ikincil kaynaklar doğrulanmadan aday yapılmaz.
 - steam-pubg: 0 yeni
 - steam-rematch: 0 yeni
 - hltv-rss: 0 yeni
-- gn-tr-espor: 6 yeni
+- gn-tr-espor: 0 yeni
 - gn-cs2: 0 yeni
 - gn-val: 0 yeni
 - gn-lol: 0 yeni
-- gn-pubg: 1 yeni
+- gn-pubg: 0 yeni
 - gn-fc: 0 yeni
-- gn-gta6: 5 yeni
+- gn-gta6: 0 yeni
 - gn-rematch: 0 yeni
 - gn-fc-tr: 0 yeni
 - gn-yama-val: 0 yeni
@@ -81,9 +81,9 @@ Kademe 2 ve ikincil kaynaklar doğrulanmadan aday yapılmaz.
 - gn-yama-fc: 0 yeni
 - gn-yama-pubgm: 0 yeni
 - steam-bf6: 0 yeni
-- gn-bf6: 2 yeni
+- gn-bf6: 0 yeni
 - gn-cod: 0 yeni
 - xbox-wire: 0 yeni
 - ps-blog: 0 yeni
-- gn-ps: 3 yeni
-- gn-xbox: 2 yeni
+- gn-ps: 0 yeni
+- gn-xbox: 0 yeni
