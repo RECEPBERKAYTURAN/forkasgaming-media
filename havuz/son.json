@@ -1,18 +1,161 @@
 {
- "olusturma": "2026-12-20T08:22:57.031923+00:00",
+ "olusturma": "2026-12-20T10:49:25.442935+00:00",
  "haberler": [
   {
-   "id": "05e712d88c9fbab2",
-   "oyun": "UCRETSIZ",
-   "baslik": "1000xRESIST ücretsiz (bitiş 20.12 19:00 TSİ)",
-   "kaynak": "Epic Games Store (resmi)",
-   "kademe": 1,
-   "tarih_tsi": "19.12 19:00",
-   "link": "https://store.epicgames.com/tr/p/1000xresist-fd0537",
-   "bitis": "2026-12-20T16:00:00+00:00",
-   "kaynak_id": "epic-ucretsiz",
-   "_ts": 1797696000.0,
-   "ilk_gorulme": "2026-12-19T19:05:05.631792+00:00"
+   "id": "06d3e01e10a0ab13",
+   "oyun": "GTA6",
+   "baslik": "İran'dan GTA 6 kararı: Oyunun satışı ve dağıtımı yasaklandı - İstanbul Ticaret Gazetesi",
+   "kaynak": "İstanbul Ticaret Gazetesi",
+   "kademe": 2,
+   "tarih_tsi": "20.12 13:44",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZDdMalJsejRBMXltdHNBLUhOZGFjaWJwNlZscU00eVl1TEg0YldjUTBTdEhuZG5LQWdTVmlhaFBSRE9uMVM3TEpxU1V5SGw5SXczUlhMSlVpcTJnal9DeExXOWZnZXpvNzIwc1NhU1hqT2FVRWNqeXYzNGs3VnpIY1dSa1p3V2ZnaGhHVUpWOE5TVEhrZkQ3ZA?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-gta6",
+   "_ts": 1797763491.0,
+   "ilk_gorulme": "2026-12-20T10:49:25.442935+00:00"
+  },
+  {
+   "id": "97b8c49b965108d5",
+   "oyun": "PUBG",
+   "baslik": "Türkiye PUBG Mobile Erkek Millî Takımı Dünya Şampiyonu - Akdeniz Gazetesi",
+   "kaynak": "Akdeniz Gazetesi",
+   "kademe": 2,
+   "tarih_tsi": "20.12 13:40",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTkZZa2ppckpjdlV3bUVsU0ZHTWtZR19FWUdyeVdkQm51X2phRDhZQ2o3dy0tSklvSzRlLV9POWpJUXg3NTFaVkZrdUI5SWFRVkNoRjF1U0dPMFdiemwyS1dWUWNudl9TcjctWTdLN081b2Vxc3pubUlQOXlMSGRVWHF2Y0lydmM0c3N0U0Y3MA?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-pubg",
+   "_ts": 1797763200.0,
+   "ilk_gorulme": "2026-12-20T10:49:25.442935+00:00"
+  },
+  {
+   "id": "d4799c8576fb1878",
+   "oyun": "BF6",
+   "baslik": "Steam'de EA indirimleri başladı: FC 27, Battlefield 6 ve dahası - PCHocasi",
+   "kaynak": "PCHocasi",
+   "kademe": 2,
+   "tarih_tsi": "20.12 12:25",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaU1BREFWY2NNdGkxa2NWQXpZU2VxRG5ISTdwMnN1a1ltbDJ4U1ZObkNhem8wVlZwTDdZMzdHU2R4QkpaVG9FWVdwQkZPVWtlV2kzMnFhTEdNalItSUI4Vi1OcnlTZEx5NjNuV3NZLUtFOVItZ2RkT09BWHpmRThCUVVSMXRndHZSeV8yLVdB?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-bf6",
+   "_ts": 1797758700.0,
+   "ilk_gorulme": "2026-12-20T10:49:25.442935+00:00"
+  },
+  {
+   "id": "ef490b7c1df055ca",
+   "oyun": "PS",
+   "baslik": "Türk sinemasının ünlü \"Pardon\" senaryosu bu kez karakolda bitti! Çark Caddesi'ndeki playstation hırsızlığında akılalmaz karışıklık - Medyabar",
+   "kaynak": "Medyabar",
+   "kademe": 2,
+   "tarih_tsi": "20.12 12:12",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSk95QjdwVExVTkVsaTNrM2JaeEJ1N1B6MlJSb1pTdzlFdndyTUhsaG5ILUpvSl9uT3ppM0tsYjdJSlZjN2lDdmpLeGE0UkN4bjJkU2dNWVg4U1VKQW9FMWZBQTlsbzJxODJFN1p2RWI0ZHlhSHREWjdXSDNjTE1ZQS1EX2tLQdIBiwFBVV95cUxNeE00NFdkbWEtZS0wMjFNdGpHTm9vZHc4MXFMY3VWcHlLbE1yWHh2THhqb1U1ak9Tc29vV2pNanBQWUg3UDh3eEdxMVhxbk5MLXp1NlRSRUd6cUVsalFGY2FYcWozVV9MbEhGc1VrMXdMZmNaSXpvU194YlZnQzNHNml5SGU3ZlZPN0dN?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-ps",
+   "_ts": 1797757920.0,
+   "ilk_gorulme": "2026-12-20T10:49:25.442935+00:00"
+  },
+  {
+   "id": "bac0a702ec21f59f",
+   "oyun": "XBOX",
+   "baslik": "Halo’nun ilk uzun metrajlı filmi ve Warcraft dizisi duyuruldu - TREND - Mynet",
+   "kaynak": "Mynet",
+   "kademe": 2,
+   "tarih_tsi": "20.12 12:03",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVTdOVmFpY3RQMWR3UlVnb1BjOVJ6THJfVEZERU00QTVqOEtqUFV2VlZTR1BxdkdOMWg5UGI5M3RvdklocldUelhPbFdSbmUzNlZqc0ZiR0FWdWZoNUdENlNOa3FBbnUxeVNjMTUxUkt1UFBjUGNTbHZQSk1kU3ZkamZva0g4Wmhu0gGOAUFVX3lxTE53bng5bUZYZEh1Y0NFN3BwcGo4WkY5b1diUGswb0hJbjFobmFLR0FjTWhEbUdqTC1uUndTeV9IYVBQc2lTa2tZai1qN01Edm9YZnlqakpqdmhPNzJOTVR6Vl9NZWlmS3hWZEw5R3VBemRIam5XN3EzYkVTdkVmX25CUEdNWVFlazN1a0VBbXc?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-xbox",
+   "_ts": 1797757386.0,
+   "ilk_gorulme": "2026-12-20T10:49:25.442935+00:00"
+  },
+  {
+   "id": "60965eaa2bb20b70",
+   "oyun": "PS",
+   "baslik": "Bu Hafta Çıkacak Oyunlar (21-27 Aralık 2026) - Atarita",
+   "kaynak": "Atarita",
+   "kademe": 2,
+   "tarih_tsi": "20.12 12:00",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ReFZFT2hxclBObUVyMjVIM3l5S0R1bFo1S29pZnVnUTlBVVdZZkZqQWswLTFJV0FGMk5iR2VvUkNybzF4ZFo2TWZjZ2NRZHlLZFdvR0RjeG1JOHV4WVZiMFFfWi10YVlUQ3MxV3lwMA?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-ps",
+   "_ts": 1797757200.0,
+   "ilk_gorulme": "2026-12-20T10:49:25.442935+00:00"
+  },
+  {
+   "id": "c9b7a0ba76da7807",
+   "oyun": "GTA6",
+   "baslik": "İran'dan \"GTA 6\" yasağı: Satışına izin verilmeyecek - gunes.com",
+   "kaynak": "gunes.com",
+   "kademe": 2,
+   "tarih_tsi": "20.12 11:54",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUVVvcVYwemtHRlFZN1RUY0FYUjV2azg0U0k4OEpEQWZjRHhJSXVCSjJhYTFlbUFOVHNhanE5OEtMR0N5YlNaeG5MODZLQ3NPN3l5aUZwVmp1NEd6RTdDVWlMME9ldWxaTlVMX1lTaDYxc2NRTkhSa1dDaHpCMENmbGRGbTZLNGhNUU13?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-gta6",
+   "_ts": 1797756840.0,
+   "ilk_gorulme": "2026-12-20T10:49:25.442935+00:00"
+  },
+  {
+   "id": "93e2b7c2e3ddf8ca",
+   "oyun": "GENEL",
+   "baslik": "Nilüfer Belediyesi E-Spor Merkezi hizmete girdi - Haber Gündemim",
+   "kaynak": "Haber Gündemim",
+   "kademe": 2,
+   "tarih_tsi": "20.12 11:53",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTGVlYjlEMjlnUzdDSUptNGpaVGdFc3NTdTN0Smhpc3U1WG1zb0dLZ0hrV2FFVW1sbzJ4RDNaSXJXZjRhSi1BVXpybnlxam1hSGtNWFB4QWg3ZGo2TnNnTHFjVG9pWmtPck1vWWJyN1pLWWFsek02UDZGcFRUZEY3SXd1dm1yZFg5ZnpIZlRR?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-tr-espor",
+   "_ts": 1797756790.0,
+   "ilk_gorulme": "2026-12-20T10:49:25.442935+00:00"
+  },
+  {
+   "id": "8e68629a8ed7442c",
+   "oyun": "GENEL",
+   "baslik": "Konyaspor’da beklenmedik karar! O oyuncu ile yollar ayrıldı - Yeni Konya",
+   "kaynak": "Yeni Konya",
+   "kademe": 2,
+   "tarih_tsi": "20.12 11:39",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSVh3UzdhYnA2eS1NVjdZYmpCTDZqZXhUVW83c2EwVzNlUy04bXU1bnRmV29IN1g0T2VaQldpNFJ5UV9mSWlVTGt2LTVuN1BJb01VVTlQR3RjQ1lweXBYUkRUc0lFZzZxY0NDallNRl9Ua0w1djRHSnl2b3U0RERhSDdMYTJEVXhZc0RGM2dkNVRURkpEUDhVbXI0ZG1STWJzVUE?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-tr-espor",
+   "_ts": 1797755940.0,
+   "ilk_gorulme": "2026-12-20T10:49:25.442935+00:00"
+  },
+  {
+   "id": "da75bcc504c9b964",
+   "oyun": "GTA6",
+   "baslik": "İran GTA 6'yı yasakladı - Evrensel",
+   "kaynak": "Evrensel",
+   "kademe": 2,
+   "tarih_tsi": "20.12 11:36",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ySUx0WmZNaDBqLU54c3Bfckh2ckhHY0h1UWNZQ1hDZHdVWlVsOEphRnZuSWRLVllSOGJyYXVsNUJEYXZ4ckIwMWRzbUdLY2pRMVFiakdPVU9qQnJOYkdCdnczY0l6ZGlyOXBzdVp0OA?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-gta6",
+   "_ts": 1797755760.0,
+   "ilk_gorulme": "2026-12-20T10:49:25.442935+00:00"
+  },
+  {
+   "id": "f0914e6f05381642",
+   "oyun": "GTA6",
+   "baslik": "GTA 6 İran'da yasaklandı - Diken",
+   "kaynak": "Diken",
+   "kademe": 2,
+   "tarih_tsi": "20.12 11:33",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBnaklBTXFuY0E0UVhjWEdMM3J2dTk2VGV6WFhlLWJEb2xpb3htNmVyVzdwY3Z5a0daaDVMMnVUOHJ4VnVHX3B3VlYyX0FRTENoaDdDUzV1YXpZTERqTXc?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-gta6",
+   "_ts": 1797755615.0,
+   "ilk_gorulme": "2026-12-20T10:49:25.442935+00:00"
+  },
+  {
+   "id": "e385675c3e236848",
+   "oyun": "PS",
+   "baslik": "Sony, Playstation 6 teknolojisini patentledi: Nvidia'ya yaklaşıyor - DonanımHaber",
+   "kaynak": "DonanımHaber",
+   "kademe": 2,
+   "tarih_tsi": "20.12 11:30",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeTgySTh2ZmN3SDNNYUJWQWF2akxmVEhyajMyeWtrRkotTnNzcGJlcUJ4YXo4Z0RQcWxKTTRrZllsMUppUVNOMnFiMnAtenB3RWIyVU8xMHczbGdkMlZ6ZFdYRWVBNTFkZ2hBVkg2MEpPakh5OTFlS2swLWRKUkF6emR5aE9LSG45TkxBbUJaMlI2a1BWX0I4Rktn?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-ps",
+   "_ts": 1797755400.0,
+   "ilk_gorulme": "2026-12-20T10:49:25.442935+00:00"
   },
   {
    "id": "b0c2d66a3c2841bf",
@@ -41,6 +184,19 @@
    "ilk_gorulme": "2026-12-20T08:22:57.031923+00:00"
   },
   {
+   "id": "28e7bddea7a35c7d",
+   "oyun": "GENEL",
+   "baslik": "Nilüfer Belediyesi’nden gençlere tam donanımlı e-spor merkezi - DHA | Demirören Haber Ajansı",
+   "kaynak": "DHA | Demirören Haber Ajansı",
+   "kademe": 2,
+   "tarih_tsi": "20.12 10:58",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaURrRjZ0Z3JzV2dBY3lLX3d3MDBmZm43dnpINWN4ZWlXZENsOVRjOUFINFV6SVVuVjFuUjRZSk5aZ2tUQ1ZvQkczdlNSbVUyT05oamVhbng2NUlnRk5jNkNfLUVDS2tubjBPZXlGVmZPVVRGOThKbmxfN3J5MWQ4dExFaXRtbnI5V3BEbmtBRG4yc3A3NTR5QmhhbGJOYXgzM0FN?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-tr-espor",
+   "_ts": 1797753538.0,
+   "ilk_gorulme": "2026-12-20T10:49:25.442935+00:00"
+  },
+  {
    "id": "328f073e984e476b",
    "oyun": "PS",
    "baslik": "PSN hesabı canlı destek üzerinden çalındı - ShiftDelete.Net",
@@ -65,6 +221,19 @@
    "kaynak_id": "gn-ps",
    "_ts": 1797750896.0,
    "ilk_gorulme": "2026-12-20T08:22:57.031923+00:00"
+  },
+  {
+   "id": "583358474b7f8542",
+   "oyun": "XBOX",
+   "baslik": "Xbox ve Skydance, İlk Halo Filmini ve Warcraft Dizisini Duyurdu - https://www.gamereactor.com.tr/",
+   "kaynak": "https://www.gamereactor.com.tr/",
+   "kademe": 2,
+   "tarih_tsi": "20.12 10:07",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNjNjZWRfMWpoWDU5X01SM3N4eFJPZnVYX3dsai1LQmNzTUs5TmNXNE9FeE1lYXFCbzRMRmxTcm1RcC03UXZzNXNvRnk2azRiVTFHYnhjdlhGMmpfUnNpdnlHTmxDZFhBbEZ1dERDSmE0UkdtTmZSTE9HYks5dzNxZnNxSVlPZ0JnMTdYTFlEendJaDVCVVc3RmdR?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-xbox",
+   "_ts": 1797750474.0,
+   "ilk_gorulme": "2026-12-20T10:49:25.442935+00:00"
   },
   {
    "id": "ee8c7dd82bfb1082",
@@ -119,6 +288,19 @@
    "ilk_gorulme": "2026-12-20T08:22:57.031923+00:00"
   },
   {
+   "id": "21237367f228cf64",
+   "oyun": "GENEL",
+   "baslik": "Nilüfer Belediyesi Pancar Deposu E-Spor Merkezi hizmete açıldı - hibya.com",
+   "kaynak": "hibya.com",
+   "kademe": 2,
+   "tarih_tsi": "20.12 09:33",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMFZ0X1pNdkcwWWdhM2o3YTVIUUgyYlNRUTZvODM3bzY1WWZjRy1uczJ1dkRoT3dwRGdmY29JRVhKZTk1UVhpZzBWZVdKRWktcG5POEdWLUVaWDg4ekVuYmpsQ0oyeGl1Mm1XMVpNTGFYVFptaHVnbHlidU9NVGZwZE43U0pNMkV1ZkZGM2U0cDQ?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-tr-espor",
+   "_ts": 1797748422.0,
+   "ilk_gorulme": "2026-12-20T10:49:25.442935+00:00"
+  },
+  {
    "id": "efd850b446099ce9",
    "oyun": "GTA6",
    "baslik": "GTA 6 Çıktığından Beri Oyuncuların Başka Oyunlara Ayıracak Vakti Kalmadı - Merlin'in Kazanı",
@@ -145,6 +327,19 @@
    "ilk_gorulme": "2026-12-20T08:22:57.031923+00:00"
   },
   {
+   "id": "46f1aa27d50be8f0",
+   "oyun": "PS",
+   "baslik": "Bursa'da gençlere yeni merkez! 15 bilgisayar ve 3 PlayStation ile kapılarını açtı - Bursada Bugün",
+   "kaynak": "Bursada Bugün",
+   "kademe": 2,
+   "tarih_tsi": "20.12 09:18",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPb1czbHNyR1BYTm5qemJnS3paeHBGUVFGWFpGNHNkMzU3bW1jVDJ0TV9hR1RNRVlmQWZOejZGMTZodlA4YVU3WUpzdkUzMGFVWUpFR3lnYUpPbjNZOHF4aTZvRmFRNFVBRmFYMVc2c0VYQjhRSW92SWVHLXo4ZUF1RVJHQkxiSFBDQVhFMGY5bnBqdVJwbFpVcWdLMXRFUVhibDNpNFVwR3lJZk1PMGZLY1o3a2NUeTM5RExMZHdKbzllUTh6WkdR0gHKAUFVX3lxTE5UMmNOM3dEQXBDdEtZbm91Mk5mZGhuUDVnaGx3Sk1CYnRwOGVEZGJKTDZ0M211VWRPMVJqNHVmRzdlUlNUUTVGQ0NwOGNXOWRUMC1iWFYyb0JYa0VBTTg0QTVxaGxzTzhRbGpLdUJ5cU8ySFlsU1c3YTU0c0M0ZFVfY1RjSUg0UWVFb25Sa0R5clVvWjE4QjVKLVV1d1U0dld1bHFKYk1QM3I2cUY5OTlxbEl3QzR5MF9KXzN2cGlHSVhBTzV0aVpmOUE?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-tr-espor",
+   "_ts": 1797747480.0,
+   "ilk_gorulme": "2026-12-20T10:49:25.442935+00:00"
+  },
+  {
    "id": "aa95e05031bae58d",
    "oyun": "GENEL",
    "baslik": "Nilüfer'de gençler için e-spor merkezi açıldı - Saray Medya",
@@ -156,6 +351,19 @@
    "kaynak_id": "gn-tr-espor",
    "_ts": 1797747360.0,
    "ilk_gorulme": "2026-12-20T08:22:57.031923+00:00"
+  },
+  {
+   "id": "4a0e24de6ba8960c",
+   "oyun": "GENEL",
+   "baslik": "Nilüfer'de gençler için e-spor merkezi açıldı - Saray Medya",
+   "kaynak": "Saray Medya",
+   "kademe": 2,
+   "tarih_tsi": "20.12 09:16",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOWF0dEVXc080ZXA2SEpFMWx6ajNJaEF6c1RPSFhFX2FoQlViNWVUeUFYbHdMT18zNXpQb1ZYTnhTclVKZExLWjBSQ0VKOWE3TDhUSmplbHhoRTJXeVdwWG1zNTdmb0RIaHRCdmh2ZG1rMkVXQWduWFZFVHFURktKUTFqTkZ2MVZjaEt6dkxsMA?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-tr-espor",
+   "_ts": 1797747360.0,
+   "ilk_gorulme": "2026-12-20T10:49:25.442935+00:00"
   },
   {
    "id": "dca06b1c8df2d11a",
@@ -275,6 +483,32 @@
    "ilk_gorulme": "2026-12-20T08:22:57.031923+00:00"
   },
   {
+   "id": "38b76c9bf5c25e2f",
+   "oyun": "GTA6",
+   "baslik": "GTA 6'daki WAiNK gerçek dünyaya geldi, bir site gerçek arabaları tarıyor - Pasquale Pillitteri",
+   "kaynak": "Pasquale Pillitteri",
+   "kademe": 2,
+   "tarih_tsi": "20.12 01:20",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdjEtWkN4NE9TOEVwWDhKUFNDTUQzWDRzY3pEWFhoOWpCZF9HTnhPV2FqTHlCUkpWMGZoZDVLUklEekx3VnMzaGhYLUhFUW9XYXlHLVJaRXhuOFVfS3NFTDdLQldvTUt5VXMtNGd3MzVYeldQamlITHUwY29rYUFwUGdzVWdPcDYzY2gxSDJKZVdqcEZXQ1ZVR1BWMmZsUF9P?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-gta6",
+   "_ts": 1797718844.0,
+   "ilk_gorulme": "2026-12-20T10:49:25.442935+00:00"
+  },
+  {
+   "id": "0dcf8dd002438a09",
+   "oyun": "BF6",
+   "baslik": "GOG, 256 TL'lik strateji oyununu ücretsiz yaptı! - PCHocasi",
+   "kaynak": "PCHocasi",
+   "kademe": 2,
+   "tarih_tsi": "20.12 01:05",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9aUDUzUDZhd2pXSmQ5cW81SUNrcVFuelVwd3NmcmptX0JXT2pRUlJuSTJTd3FvVncxaDRoOTI2b2JRVlZTU1d4N3ZDaHo3YzFJZ1kwR3ZweERHM29iaUpZN1R3RHBmeE85T3dvenNIQjg5N0RKN2hwME1B?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-bf6",
+   "_ts": 1797717951.0,
+   "ilk_gorulme": "2026-12-20T10:49:25.442935+00:00"
+  },
+  {
    "id": "3c7d7c8a108b5e7f",
    "oyun": "GTA6",
    "baslik": "PS Blog Game of the Year 2026'da GTA 6, 9 platin topladı - Oyun Günlüğü",
@@ -366,19 +600,6 @@
    "ilk_gorulme": "2026-12-20T08:22:57.031923+00:00"
   },
   {
-   "id": "f93a368e796519a3",
-   "oyun": "PUBG",
-   "baslik": "PUBG Mobile Erkek Milli Takımı 2. kez dünya şampiyonu - beinsports.com.tr",
-   "kaynak": "beinsports.com.tr",
-   "kademe": 2,
-   "tarih_tsi": "19.12 21:44",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWnNZbTFrcWJSRFBEYTU3NVRWQzdjRWhXVXlpZVZ2RThPSDFBS0VESUFZdml4XzJFVzlTUlZsNDluT2Z5N3BzZkN5djdLOU9WNW9JdTBZTVF0YjViYml0ZlplYkNNV0FER3hOcmxnbFplSV8zRUtHTkoxajk1NWJCRWpJeWhXcmpFNm1haA?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-tr-espor",
-   "_ts": 1797705884.0,
-   "ilk_gorulme": "2026-12-19T19:05:05.631792+00:00"
-  },
-  {
    "id": "4b067bf42f3194e0",
    "oyun": "LOL",
    "baslik": "MSI Vector 16 HX AI 400 işlemci frekansı 300 MHz'e düşüyor - Technopat",
@@ -390,84 +611,6 @@
    "kaynak_id": "gn-cod",
    "_ts": 1797705825.0,
    "ilk_gorulme": "2026-12-20T08:22:57.031923+00:00"
-  },
-  {
-   "id": "e3163ea5e49057e7",
-   "oyun": "PUBG",
-   "baslik": "PUBG Mobile Erkek Milli Takımı, IESF Dünya Espor Şampiyonası’nda şampiyon oldu - Canlı Gaste",
-   "kaynak": "Canlı Gaste",
-   "kademe": 2,
-   "tarih_tsi": "19.12 21:37",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaHpKcEJjbTVQV1BvcFFPbzZmOXJxTDhfVVdmQUU1aEoyYmlScjFTdFVxUW13TUJoeEotaXlfM0YxTTM5bXhya1ByVDg5OHktVE02bVVoaFBCR190REpWSnBESjhsSVhDLU5nWHRhaVdRQi1LSElPM0p4OTlhS3ljZ3pxNzlvaW9JMGdoMHJwNl9GOGlMMVdrVDI0MEFEQ0R4RFhTM3d1NzE1OWpudG1JSzJB?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-tr-espor",
-   "_ts": 1797705443.0,
-   "ilk_gorulme": "2026-12-19T19:05:05.631792+00:00"
-  },
-  {
-   "id": "3955c734b8b58c6d",
-   "oyun": "CS2",
-   "baslik": "HLTV Awards: 2026 panel vote nominees revealed",
-   "kaynak": "HLTV",
-   "kademe": 2,
-   "tarih_tsi": "19.12 21:30",
-   "link": "https://www.hltv.org/news/46285/hltv-awards-2026-panel-vote-nominees-revealed",
-   "bitis": null,
-   "kaynak_id": "hltv-rss",
-   "_ts": 1797705000.0,
-   "ilk_gorulme": "2026-12-19T19:05:05.631792+00:00"
-  },
-  {
-   "id": "94aea2666507fb5e",
-   "oyun": "XBOX",
-   "baslik": "Warcraft dizisi geliyor: Fallout ve Westworld'ü yapan ekip hazırlayacak - DonanımHaber",
-   "kaynak": "DonanımHaber",
-   "kademe": 2,
-   "tarih_tsi": "19.12 21:30",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaUFSMzcwQ2hpeVF3a21sbGNVZDN5THBnR1A2M1c5cUFNSjZUamJvNVRlSk82V19SQU9mYUhzQzJ5UklhZlNpQTRxTVFCR09hOUl6ejZQUkJvcEtnRlVUQWF2SFZPbXgxUHUtVWxXTVV4dnFiY3NGUjRLVW1EWVVnY1A2UjJ0RmRmTjNSWVBvRG5nY0luRlJNbkVn?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-xbox",
-   "_ts": 1797705000.0,
-   "ilk_gorulme": "2026-12-19T19:05:05.631792+00:00"
-  },
-  {
-   "id": "395ee32fa76e90f2",
-   "oyun": "PS",
-   "baslik": "Forza Horizon 6 ve Fable, PlayStation 5’te En Çok Ön Sipariş Alan Oyunlar Arasında - Atarita",
-   "kaynak": "Atarita",
-   "kademe": 2,
-   "tarih_tsi": "19.12 21:00",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9DWkZZeWU3ZWZNUkVrcjB1WWdtMFFNb2EyN2QzaktHR0N2c2R3aU5DcFN5QWZTajZIYTRpekVLMElHWnBfd0pJdUdOa1AycEtyWllQTndYaTlkQjc1VVR5cHVVVGpGa1djcGxHckN3?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-ps",
-   "_ts": 1797703200.0,
-   "ilk_gorulme": "2026-12-19T19:05:05.631792+00:00"
-  },
-  {
-   "id": "8626b61472d745bb",
-   "oyun": "CS2",
-   "baslik": "DENDELE set to bench maxxkor",
-   "kaynak": "HLTV",
-   "kademe": 2,
-   "tarih_tsi": "19.12 20:53",
-   "link": "https://www.hltv.org/news/46287/dendele-set-to-bench-maxxkor",
-   "bitis": null,
-   "kaynak_id": "hltv-rss",
-   "_ts": 1797702780.0,
-   "ilk_gorulme": "2026-12-19T19:05:05.631792+00:00"
-  },
-  {
-   "id": "b1c31622d1b01750",
-   "oyun": "CS2",
-   "baslik": "Media: MIBR target Nikodeon",
-   "kaynak": "HLTV",
-   "kademe": 2,
-   "tarih_tsi": "19.12 20:37",
-   "link": "https://www.hltv.org/news/46286/media-mibr-target-nikodeon",
-   "bitis": null,
-   "kaynak_id": "hltv-rss",
-   "_ts": 1797701820.0,
-   "ilk_gorulme": "2026-12-19T19:05:05.631792+00:00"
   },
   {
    "id": "58b00dca72674dbe",
@@ -483,45 +626,6 @@
    "ilk_gorulme": "2026-12-20T08:22:57.031923+00:00"
   },
   {
-   "id": "f2a83bbea327c6b5",
-   "oyun": "PS",
-   "baslik": "En İyi Anime Oyunları: Dövüş ve RPG Türünde 10 Oyun - Atarita",
-   "kaynak": "Atarita",
-   "kademe": 2,
-   "tarih_tsi": "19.12 20:00",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1INHZFbTI1TGhZSzVQTk55TWYzUUhiY0xMeEctTnBTSGFiQnRCSkxwWnRGTGMzZkxJaURfN1BkcXlZcVRMWFpJZEhlQVBwNHRV?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-ps",
-   "_ts": 1797699600.0,
-   "ilk_gorulme": "2026-12-19T19:05:05.631792+00:00"
-  },
-  {
-   "id": "c35c7b8911f15570",
-   "oyun": "COD",
-   "baslik": "Modern Warfare 4 kısa süreliğine ücretsiz oldu - ShiftDelete.Net",
-   "kaynak": "ShiftDelete.Net",
-   "kademe": 2,
-   "tarih_tsi": "19.12 19:49",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LaE1DNVRjSE1KV2VaQ0o5ZW5OVjQ4SERYUFZJdy1ET3JUaWpfbUJ5N0dSRXJ6MW9SNENkYnpNSlFkUk5LRkk4R3JSSTdGSWJTUGNyc2hDWWN6WnpmR3hjR1dVajVvTzg?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-cod",
-   "_ts": 1797698960.0,
-   "ilk_gorulme": "2026-12-19T19:05:05.631792+00:00"
-  },
-  {
-   "id": "21a3a4a9039cc19e",
-   "oyun": "PS",
-   "baslik": "Çark Caddesi'nde PlayStation hırsızlığı! - Medyabar",
-   "kaynak": "Medyabar",
-   "kademe": 2,
-   "tarih_tsi": "19.12 19:47",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16Uk9oWVFDS1RDbkEyZ0xWWWhkWHNFSUdLU2pwZG5VSW4tS043OXJPQXRiSjItYVZhcFlIakV2T3FURXBnamtHU2hOeXJKZ1JlTDZlVk1zUkRZemx0RUVDbHdMRl81cWtuRDAwdEJpSFhWV1FScHJNMHYyRktmNWfSAYQBQVVfeXFMTTY1cmYtZWVqWWtEa0MzZUJEelNGQW8yV1U3LV9yYkhJR0tNUXh5SUpLT19ELWIxUk9WVGc3V3hHdmJPTDhVYWlTTkpHV3NGV0V5VWY0ckFDX3VPX2JRMnNFX29leUJnXzByMVFTdXl4ZmMzNnhoaUV1R0dWUGx2d21lOU1p?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-ps",
-   "_ts": 1797698820.0,
-   "ilk_gorulme": "2026-12-19T19:05:05.631792+00:00"
-  },
-  {
    "id": "2012c393db0751be",
    "oyun": "LOL",
    "baslik": "2027’de çıkacak oyunlar: Fable’dan Final Fantasy VII’ye tarihleri ve fiyatları - İndigo Dergisi",
@@ -535,45 +639,6 @@
    "ilk_gorulme": "2026-12-20T08:22:57.031923+00:00"
   },
   {
-   "id": "3b8940a80aaa6515",
-   "oyun": "XBOX",
-   "baslik": "Oyun Dünyasından Dev Hamle: \"Halo\" Filmi ve \"Warcraft\" Dizisi Geliyor! - Beyazperde",
-   "kaynak": "Beyazperde",
-   "kademe": 2,
-   "tarih_tsi": "19.12 18:47",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ySG1NVDRJT3VMeGtLdlpvOWhSSjEyX1UxWE9qblkwMjVONGxwXzY2TnU5M2N3NDR2SkxZN1ozSmdZYmsxakk4XzJDY3RjNzB2RFk3U3pmS3NDcUloYXdoSGhfcXAybGVzb3M3bkZxZDJ3dw?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-xbox",
-   "_ts": 1797695228.0,
-   "ilk_gorulme": "2026-12-19T19:05:05.631792+00:00"
-  },
-  {
-   "id": "38fb7677cf753a61",
-   "oyun": "XBOX",
-   "baslik": "Halo filmi resmen geliyor: Warcraft dizisi de yolda - Ekranom",
-   "kaynak": "Ekranom",
-   "kademe": 2,
-   "tarih_tsi": "19.12 18:20",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5TbjdadXJxaWFtTVhNVXNIcERGamtwdUV3YXljWS1OM1R3UUJRTk5IZWlrYVBNYnpZcFFTbTBNTTRqeEpKTlJiS0EyMW41aTVtOUJnc2QwMWFhVzl6aERuRFk0aWh3UjQ?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-xbox",
-   "_ts": 1797693657.0,
-   "ilk_gorulme": "2026-12-19T19:05:05.631792+00:00"
-  },
-  {
-   "id": "53028f8ef10f6434",
-   "oyun": "GENEL",
-   "baslik": "Bursa'nın Dijital Arenası Kapılarını Açtı: Genç Yetenekler Pancar Deposu'nda Buluştu - Havadis",
-   "kaynak": "Havadis",
-   "kademe": 2,
-   "tarih_tsi": "19.12 18:18",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNUt6LTZvLTJqcGkxWlo2ZTBVeTJwOHdtZjNnXzZLSG9aVi14TUhlTFZkRTV5akFxb1E3dElnR01SQjJjMUYwNnBRY2pvZUVhVC02ZDA4enNGcFFhbHhoaGtHSzM0U2c1djRFYjBPYjJ2SmZWemg5d3dBMk5WODBuVjFwNjI4Wlp5emtFNFgxSDVQV2ktRW5BckdPSGFELXBOYjlQMkZvb0doWm15aVFVOExCYVJoRTd6SUdqZw?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-tr-espor",
-   "_ts": 1797693518.0,
-   "ilk_gorulme": "2026-12-19T19:05:05.631792+00:00"
-  },
-  {
    "id": "26f0b20e3844cd85",
    "oyun": "GENEL",
    "baslik": "Bursa'da Pancar Deposu E-Spor Merkezi hizmete açıldı - Sosyal TV",
@@ -585,58 +650,6 @@
    "kaynak_id": "gn-tr-espor",
    "_ts": 1797692820.0,
    "ilk_gorulme": "2026-12-20T08:22:57.031923+00:00"
-  },
-  {
-   "id": "b096bd3ac4bf6402",
-   "oyun": "GENEL",
-   "baslik": "Bursa’nın ilk e-spor merkezi Nilüfer’de açıldı - Genç Gazete",
-   "kaynak": "Genç Gazete",
-   "kademe": 2,
-   "tarih_tsi": "19.12 18:00",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1jS3hIV1hvLXQ0S0d6T3NLcDczZnAtN3RkamYtZWVmRHI5VHRNNG9VZ2ZPSkYzWVpqTjlVR2JMWWUwaXNmZ1ZKZURDcFJITk5FU2NsYllYeF9xVGgxS29pUDctajhuUzVqMkVDNlluR0dDdGtWdDNlNGI1aw?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-tr-espor",
-   "_ts": 1797692400.0,
-   "ilk_gorulme": "2026-12-19T19:05:05.631792+00:00"
-  },
-  {
-   "id": "f30047c0aebd7760",
-   "oyun": "GENEL",
-   "baslik": "Bursa’nın ilk e-spor merkezi gençleri turnuvayla buluşturdu - Aksiyon.com.TR",
-   "kaynak": "Aksiyon.com.TR",
-   "kademe": 2,
-   "tarih_tsi": "19.12 17:45",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMHpDSWtIbkoxNE1PRzFVV0FDTlJfbXhrZDI5VW44LUs3ckhra3FReEl5NkZfSXdEV0pZbzZfczNFYXlxSjhQTnBLbGtoQUdjVmtDVW4xN01yN2xyMjZhZVVGX0ZYbGpCNG9XWmhkamhCMnZzUDRhZWh2dHZYR0JZVVdjLWxWWWt5dzlxUmVQQUNoQnQxMDFlNdIBngFBVV95cUxNb2JfY2QyMC1HbXVTUWUzMVBYclFQUW1UdHVVZDB5SGtBcV9wWUhQLVhiWkhZTFl5SGdFeWhrMWpVTFctVW1LY096a2M0dHhmc1VpMHV1MkJIZUtPbVBvZGZMMTFuVnZSQWVZdzhCS1lpajVFVmxTYWVqdXoxNHJfME9MMDluSnhHOEEzdGpSQjlCS2Uyc2dNM0NVbzFXQQ?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-tr-espor",
-   "_ts": 1797691558.0,
-   "ilk_gorulme": "2026-12-19T19:05:05.631792+00:00"
-  },
-  {
-   "id": "d66bf18f194beea0",
-   "oyun": "PUBG",
-   "baslik": "iPhone 15 PUBG Kaç FPS Verir? 2026 Aralık - Reflex Haber",
-   "kaynak": "Reflex Haber",
-   "kademe": 2,
-   "tarih_tsi": "19.12 17:45",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBpSFVTMGktT2ozOC1zWnNGbFpqTWQ1NGhUbFgtSHZyblZiR19aYTgyT2Q2R04yRUFHNHRrQ1RCZzF5YWlOZktEQWVIa0s4VExzRW1MSGo5YnpPWnBKbF84cm9pZE5Ha3JydUl4RElpaGM3UQ?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-yama-pubgm",
-   "_ts": 1797691532.0,
-   "ilk_gorulme": "2026-12-19T19:05:05.631792+00:00"
-  },
-  {
-   "id": "48c611bd2fe43686",
-   "oyun": "GENEL",
-   "baslik": "Bursa Nilüfer’de e-spor merkezi 32 takımlı turnuvayla açıldı - Bursa Haberdar",
-   "kaynak": "Bursa Haberdar",
-   "kademe": 2,
-   "tarih_tsi": "19.12 17:40",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMEFmTDZGS0N3am1rbFQ1THgtMnJvT2kzN3RkNFdoQm1PTnZVWDBsb3ZaQTFMaElyS0RHQTRoT2t0WWNKV08ydGE4Mzh3ZmN3T2tQelF2UFY5OUNGUHZsREtVN1pCb3U1TkJRRE4yUXh0Nzk4TFFhNnhKdHVxbXNMR3Z0OWtsNFFDTmoxT19PUm00dw?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-tr-espor",
-   "_ts": 1797691249.0,
-   "ilk_gorulme": "2026-12-19T19:05:05.631792+00:00"
   },
   {
    "id": "c3e660ab246352a2",
@@ -689,32 +702,6 @@
    "kaynak_id": "gn-lol",
    "_ts": 1797666365.0,
    "ilk_gorulme": "2026-12-20T08:22:57.031923+00:00"
-  },
-  {
-   "id": "da2ab379c04d5f16",
-   "oyun": "GENEL",
-   "baslik": "Inner Circle Esports – Heroic - Canlı Sonuç - Sofascore",
-   "kaynak": "Sofascore",
-   "kademe": 2,
-   "tarih_tsi": "19.12 05:43",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZ3JtdzV6Z2gxbDR1T1ZwYjdEODFDc1FfNlhBZUdiSEdHaGU0d211R1BXNWFmczdyZTBBTTBSTkQ0cEZyTjQ2emJrMDlxU08yVV9TTE5yT0dYYUtLV0hyTmZKOF93cEhBdUltb0R3UnZIM2g0V3BvOEpzem5LQlVNZHhCaU1YUXc?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-tr-espor",
-   "_ts": 1797648209.0,
-   "ilk_gorulme": "2026-12-19T19:05:05.631792+00:00"
-  },
-  {
-   "id": "5feb2bf42ab373d6",
-   "oyun": "GENEL",
-   "baslik": "MLBB Kadın Milli Takımı, IESF Dünya Espor Şampiyonası’nda dünya üçüncüsü oldu - Ajansspor",
-   "kaynak": "Ajansspor",
-   "kademe": 2,
-   "tarih_tsi": "18.12 17:50",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbmlsSEtibUoxdVgxRHdCaHZpT3ZFdV9OSXgxUmdGVnBIQjJoUkNjcXdRcFptZ3ZISDVkOUs5cG1rd1ltLXVNVVJBdl9aak5abldWSGk3SmJVRVBaU2EyMERfMHBjdWNUUEVOX1VvZlNKMWpMQXVmZFlPd2JTQjBWV1lnV2FnM0RGRHdjYU1nS1lJRUJ5VjNZbmZZbEZsXy00Nm1mU09yWWpuZEZ0bXlr?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-tr-espor",
-   "_ts": 1797605401.0,
-   "ilk_gorulme": "2026-12-19T19:05:05.631792+00:00"
   }
  ]
 }
