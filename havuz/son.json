@@ -1,6 +1,58 @@
 {
- "olusturma": "2026-12-21T10:53:09.788149+00:00",
+ "olusturma": "2026-12-21T12:57:34.158520+00:00",
  "haberler": [
+  {
+   "id": "e6ecc84590a8c4e8",
+   "oyun": "PS",
+   "baslik": "Sony PS5'in Dayanıklılık Testlerini Gösterdi - Webtekno",
+   "kaynak": "Webtekno",
+   "kademe": 2,
+   "tarih_tsi": "21.12 15:22",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeDk3NHdPSk5NdnRjbEJuQy00dUpPN0g0QTVlSVFIOGtmLWo2NzNHbXRGN3J1YkVDSTNQX0FWM0tvQzhqaFJWS1JERWhiRzRjenBMMEpNcHFkYS0zS3g4X193YU5GV0wxLUZMNXdKMDVQQ29kbDB1cjhNc29OUE9zeG1RVUNpUQ?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-ps",
+   "_ts": 1797855778.0,
+   "ilk_gorulme": "2026-12-21T12:57:34.158520+00:00"
+  },
+  {
+   "id": "b3a66c9d11362e3f",
+   "oyun": "XBOX",
+   "baslik": "PS6 ve Xbox Project Helix fiyatı ile 2027 çıkış beklentisi - Teknoblog",
+   "kaynak": "Teknoblog",
+   "kademe": 2,
+   "tarih_tsi": "21.12 15:16",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeFlNeWlLLUxwVVpXQ01CeHRGbkZWSnY1TXZ0MjdqRC1FMERHVkdnNDF6cFJtOEI2OWRHaTVtaE5VUUs3ZHRHZktUbG5YWTVhcU9DYW9RSDlwX3NSOFo2LTZEallSdDNqM1M1TVpFZXQyZkh0NEt2OVNtYUdqMWRCY01LQzhLbEpWTlMyYjdn?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-xbox",
+   "_ts": 1797855401.0,
+   "ilk_gorulme": "2026-12-21T12:57:34.158520+00:00"
+  },
+  {
+   "id": "921f3bd0d50304fb",
+   "oyun": "PUBG",
+   "baslik": "Manifest'ten M8 Dünya Şampiyonası'na Özel Şarkı - Turkmmo",
+   "kaynak": "Turkmmo",
+   "kademe": 2,
+   "tarih_tsi": "21.12 15:02",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNa1JkZUdsalllVG91TEJFMFdQYzc5VlF2MVdINEZxMERMNFZjS0pTazY2blBqZ3gwRE9ZcExFNlZxMVM0c0UzTzBYZGkxXzZRSnRyWlhZVUlaTDhyQmdUYkt2cGRTRHNPWk1OSWhnTUpMWktIOU9kdXhYS09YVDJXStIBhgFBVV95cUxQUnNSd3oybmZkM2FzbEJCbUtLVk1SMGpabVkxaXhEamNEaVRjWVMxRUl0WEVLdHVCbW5HSDl2N1Z1SERqU1phVzdKcHAtUHNRTFpBcG12NWNBQVBBR3ZFTDhoWEF4VnJ5c19UMWVXZ2RfaWFGSWdUUmxsdmtSTkpmYTV6Rll0Zw?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-pubg",
+   "_ts": 1797854550.0,
+   "ilk_gorulme": "2026-12-21T12:57:34.158520+00:00"
+  },
+  {
+   "id": "a5288bc9f003ac57",
+   "oyun": "PUBG",
+   "baslik": "Türkiye, IESF Dünya Espor Şampiyonası 2026’da PUBG Mobile Altın Madalyası Kazandı - Atarita",
+   "kaynak": "Atarita",
+   "kademe": 2,
+   "tarih_tsi": "21.12 15:00",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3WHBaeWtXTUM2bnA3dTZ6bG4wczc5Z1Z4MW5CWEhRLUpCeUUwekctZUY2dXJIeVphVkRreFBQRzd0SUxDVFpOMHdIVkNVU1NXRloxUlVXVjk5NEhmYThvR2RpMzVWWG9ld1RSRDQ0Vjk?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-tr-espor",
+   "_ts": 1797854400.0,
+   "ilk_gorulme": "2026-12-21T12:57:34.158520+00:00"
+  },
   {
    "id": "72667e3bd878ef54",
    "oyun": "PS",
@@ -145,6 +197,32 @@
    "ilk_gorulme": "2026-12-21T10:53:09.788149+00:00"
   },
   {
+   "id": "d9110c62422eab16",
+   "oyun": "PS",
+   "baslik": "Bloklu Hagrid, Fasulye Sırığı ve Büyü FlipEndo. İlk Harry Potter oyunu işte böyle görünüyordu. - Letem světem Applem",
+   "kaynak": "Letem světem Applem",
+   "kademe": 2,
+   "tarih_tsi": "21.12 11:04",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZWdnaWJJNmI3N0F2OUw0ZURYRThQUDRxM3BtSjBEWjlJSnYwdHRyZGRvVUQ3VlhGRGJWU01DSk5sY3lFUzFtdGFONUhVNjQta19yRkdsd2RUanVIczllT1N0em52aTl2YThRU2ZkV2o5dmppT0pfeFA1ZENQQ2EtVlVLbGpGd2RGZFUwVGlOX2RmS015SFJXTnFpUldtMVpIeEkzNWNmeDZremdqUExHTkhxRDJGcVpsVXRoNmlqSE1HT05QNG5OemNKU092SUFOR3htTDJ0ckM?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-ps",
+   "_ts": 1797840269.0,
+   "ilk_gorulme": "2026-12-21T12:57:34.158520+00:00"
+  },
+  {
+   "id": "05cadbe1b49a67a6",
+   "oyun": "GTA6",
+   "baslik": "SAMSUNG TV’LERDE KONSOLSUZ GTA VI BAŞLADI, TÜRKİYE LİSTEDE YOK - Denizli Yeni Olay Haber",
+   "kaynak": "Denizli Yeni Olay Haber",
+   "kademe": 2,
+   "tarih_tsi": "21.12 11:01",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUWVmWHpXV1BreVFWSHM3UFlsenotQTNaTVFtNnk5R0FLbWMxTHJtUExGSE1MN3RRemtIVEhIcFl6YlBTaU5vcEh6aU9qTVZKU2lHQUlGaVhld2FKZUJTVjlRcDNwN2QyUTJiT09EbnBJNXNnV2VkYW9FVlpfNkhRcS1kV1I1bUczSExSWElya2VQVGVFd1RZbHk5SVl4V0NGNlV0QV9SaV8?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-xbox",
+   "_ts": 1797840073.0,
+   "ilk_gorulme": "2026-12-21T12:57:34.158520+00:00"
+  },
+  {
    "id": "cf83895056247b7a",
    "oyun": "GTA6",
    "baslik": "GTA 6 bağımlılığı çekimleri aksattı - CNN Türk",
@@ -195,6 +273,19 @@
    "kaynak_id": "gn-val",
    "_ts": 1797837743.0,
    "ilk_gorulme": "2026-12-21T10:53:09.788149+00:00"
+  },
+  {
+   "id": "76bbcf37f3d4b743",
+   "oyun": "GTA6",
+   "baslik": "GTA 6’ya Orta Doğu’da Bir Yasak Daha: İran Satışları Durdurdu - BeeTekno.com",
+   "kaynak": "BeeTekno.com",
+   "kademe": 2,
+   "tarih_tsi": "21.12 10:18",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQVRyTzBtWW16SUJkaEpaaXh5dVNhdjNMMGNLYUNDY1lQMzVsRDBDNmdVVmVOSEhnNTZXbXlTVVJLYjZUT3dXeFRfZzBJWTFuZlowMXltdHRrU3BBUnZZS2FSY3k2Y0NmRHlYWHpoU3RfcEZhX1h0WG5fanJHOEZDN25LWF9Ydw?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-gta6",
+   "_ts": 1797837524.0,
+   "ilk_gorulme": "2026-12-21T12:57:34.158520+00:00"
   },
   {
    "id": "a1ed2aa4a76a20d2",
@@ -286,6 +377,32 @@
    "kaynak_id": "gn-gta6",
    "_ts": 1797825849.0,
    "ilk_gorulme": "2026-12-21T05:23:13.790189+00:00"
+  },
+  {
+   "id": "ef4a31586637089f",
+   "oyun": "VAL",
+   "baslik": "Playoff'lar - VALORANT Esports",
+   "kaynak": "VALORANT Esports",
+   "kademe": 2,
+   "tarih_tsi": "21.12 06:39",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWTVLb3lKZFBuYVc4aTVuaXpvUENpTDRYNHI4MGxFWk5TcHZMcnlSSFhpVVNMT19OQi1qTDZ6RFRoNlc1R0F0TDUwb2MxbS1mUjRta2VVczB5M0RSREhiVGN0UjVZMm9fcDBNS3UwbC0xam5GMTVEc3hhVUtHUEFuTUhxUG9HTlRRdHNj?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-val",
+   "_ts": 1797824376.0,
+   "ilk_gorulme": "2026-12-21T12:57:34.158520+00:00"
+  },
+  {
+   "id": "f11dc1c4804bc776",
+   "oyun": "VAL",
+   "baslik": "Gruplar Fikstür | Masters Tokyo - VALORANT Esports",
+   "kaynak": "VALORANT Esports",
+   "kademe": 2,
+   "tarih_tsi": "21.12 05:43",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYW01dkxxMjRpMHR0UjB1NE9IT2d5WVBIbDd6U09QMV9xaXAzMkpKT05nUUFKNW5rU2hqNGpWcEd4dWxvTGtfT1ViOXBQUmN2UkhTa3dESlBoTG9uQnQ1UjBqVzJweGd2M1YtQ2dxNHJqVnNOdUdjM3E2aGFsR3Mzd2JaeUVuQ08wUUpTdkZiMDRiZw?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-val",
+   "_ts": 1797820983.0,
+   "ilk_gorulme": "2026-12-21T12:57:34.158520+00:00"
   },
   {
    "id": "291d6572db5ec087",
@@ -405,6 +522,19 @@
    "ilk_gorulme": "2026-12-21T05:23:13.790189+00:00"
   },
   {
+   "id": "22185cabdd1cb998",
+   "oyun": "VAL",
+   "baslik": "Gruplar Fikstür | VCT EMEA Kickoff 2024 - VALORANT Esports",
+   "kaynak": "VALORANT Esports",
+   "kademe": 2,
+   "tarih_tsi": "20.12 21:34",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYkNwamE2YWNUcFhmRVBWVlh5MnU4UUFjV3M5ZVRfdWpLWWphQUlyUVhSWHVYNWlnelFVOTJ6M1IzNHFwbEZ2OFk2YWJyM2c1b2pLaXMwZlNrRHBjLVJ3aGYtQ0xPQTVvYldfVGZ1cEdsUDRaTlB2ZUUwNHRQa0xnclpudzJKUzdSSzM1ZklRNWdYUQ?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-val",
+   "_ts": 1797791652.0,
+   "ilk_gorulme": "2026-12-21T12:57:34.158520+00:00"
+  },
+  {
    "id": "f9b0b3522b5cabf7",
    "oyun": "VAL",
    "baslik": "Finaller Fikstür | Avrupa Elemesi Playoff'u - VALORANT Esports",
@@ -442,6 +572,19 @@
    "kaynak_id": "gn-ps",
    "_ts": 1797786360.0,
    "ilk_gorulme": "2026-12-21T05:23:13.790189+00:00"
+  },
+  {
+   "id": "bc3357e81fc087c7",
+   "oyun": "VAL",
+   "baslik": "Gruplar - VALORANT Esports",
+   "kaynak": "VALORANT Esports",
+   "kademe": 2,
+   "tarih_tsi": "20.12 19:27",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcENPSEp4VHlIanA2RUlYdGNRc3N4dWI0Y3N6d3ZFUW5oN1hYc3JjV0RwU2JrcjZrUVBhNXZveXFvS2p0OXQyUm9uMnp2U1NPRl9jVHA2RmtoX2Fhcll3WHZ4WFk4NldyTkVqZmdELS1Qb05DNXZycUQ1M0ZlbUU5UmlwZUR1SVdFQ1FB?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-val",
+   "_ts": 1797784040.0,
+   "ilk_gorulme": "2026-12-21T12:57:34.158520+00:00"
   },
   {
    "id": "858be7d7f063373b",
