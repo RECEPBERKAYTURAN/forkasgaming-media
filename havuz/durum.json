@@ -5,7 +5,7 @@
   "son_adet": 0,
   "toplam_yeni": 5,
   "son_hata": null,
-  "son_calisma": "2026-12-21T12:57:34.158520+00:00"
+  "son_calisma": "2026-12-21T15:23:15.149442+00:00"
  },
  "gamerpower-steam": {
   "aktif": true,
@@ -13,7 +13,7 @@
   "son_adet": 0,
   "toplam_yeni": 4,
   "son_hata": null,
-  "son_calisma": "2026-12-21T12:57:34.158520+00:00"
+  "son_calisma": "2026-12-21T15:23:15.149442+00:00"
  },
  "steam-cs2": {
   "aktif": true,
@@ -21,7 +21,7 @@
   "son_adet": 0,
   "toplam_yeni": 3,
   "son_hata": null,
-  "son_calisma": "2026-12-21T12:57:34.158520+00:00"
+  "son_calisma": "2026-12-21T15:23:15.149442+00:00"
  },
  "steam-pubg": {
   "aktif": true,
@@ -29,23 +29,23 @@
   "son_adet": 0,
   "toplam_yeni": 3,
   "son_hata": null,
-  "son_calisma": "2026-12-21T12:57:34.158520+00:00"
+  "son_calisma": "2026-12-21T15:23:15.149442+00:00"
  },
  "hltv-rss": {
   "aktif": true,
   "hata_serisi": 0,
-  "son_adet": 0,
-  "toplam_yeni": 61,
+  "son_adet": 1,
+  "toplam_yeni": 62,
   "son_hata": null,
-  "son_calisma": "2026-12-21T12:57:34.158520+00:00"
+  "son_calisma": "2026-12-21T15:23:15.149442+00:00"
  },
  "gn-tr-espor": {
   "aktif": true,
   "hata_serisi": 0,
-  "son_adet": 1,
-  "toplam_yeni": 190,
+  "son_adet": 2,
+  "toplam_yeni": 192,
   "son_hata": null,
-  "son_calisma": "2026-12-21T12:57:34.158520+00:00"
+  "son_calisma": "2026-12-21T15:23:15.149442+00:00"
  },
  "gn-cs2": {
   "aktif": true,
@@ -53,31 +53,31 @@
   "son_adet": 0,
   "toplam_yeni": 8,
   "son_hata": null,
-  "son_calisma": "2026-12-21T12:57:34.158520+00:00"
+  "son_calisma": "2026-12-21T15:23:15.149442+00:00"
  },
  "gn-val": {
   "aktif": true,
   "hata_serisi": 0,
-  "son_adet": 4,
-  "toplam_yeni": 27,
+  "son_adet": 2,
+  "toplam_yeni": 29,
   "son_hata": null,
-  "son_calisma": "2026-12-21T12:57:34.158520+00:00"
+  "son_calisma": "2026-12-21T15:23:15.149442+00:00"
  },
  "gn-lol": {
   "aktif": true,
   "hata_serisi": 0,
-  "son_adet": 0,
-  "toplam_yeni": 72,
+  "son_adet": 2,
+  "toplam_yeni": 74,
   "son_hata": null,
-  "son_calisma": "2026-12-21T12:57:34.158520+00:00"
+  "son_calisma": "2026-12-21T15:23:15.149442+00:00"
  },
  "gn-pubg": {
   "aktif": true,
   "hata_serisi": 0,
-  "son_adet": 1,
+  "son_adet": 0,
   "toplam_yeni": 37,
   "son_hata": null,
-  "son_calisma": "2026-12-21T12:57:34.158520+00:00"
+  "son_calisma": "2026-12-21T15:23:15.149442+00:00"
  },
  "gn-fc": {
   "aktif": true,
@@ -85,15 +85,15 @@
   "son_adet": 0,
   "toplam_yeni": 8,
   "son_hata": null,
-  "son_calisma": "2026-12-21T12:57:34.158520+00:00"
+  "son_calisma": "2026-12-21T15:23:15.149442+00:00"
  },
  "gn-gta6": {
   "aktif": true,
   "hata_serisi": 0,
-  "son_adet": 1,
-  "toplam_yeni": 89,
+  "son_adet": 2,
+  "toplam_yeni": 91,
   "son_hata": null,
-  "son_calisma": "2026-12-21T12:57:34.158520+00:00"
+  "son_calisma": "2026-12-21T15:23:15.149442+00:00"
  },
  "gn-fc-tr": {
   "aktif": true,
@@ -101,7 +101,7 @@
   "son_adet": 0,
   "toplam_yeni": 3,
   "son_hata": null,
-  "son_calisma": "2026-12-21T12:57:34.158520+00:00"
+  "son_calisma": "2026-12-21T15:23:15.149442+00:00"
  },
  "gn-yama-val": {
   "aktif": true,
@@ -109,7 +109,7 @@
   "son_adet": 0,
   "toplam_yeni": 0,
   "son_hata": null,
-  "son_calisma": "2026-12-21T12:57:34.158520+00:00"
+  "son_calisma": "2026-12-21T15:23:15.149442+00:00"
  },
  "gn-yama-lol": {
   "aktif": true,
@@ -117,7 +117,7 @@
   "son_adet": 0,
   "toplam_yeni": 0,
   "son_hata": null,
-  "son_calisma": "2026-12-21T12:57:34.158520+00:00"
+  "son_calisma": "2026-12-21T15:23:15.149442+00:00"
  },
  "gn-yama-fc": {
   "aktif": true,
@@ -125,7 +125,7 @@
   "son_adet": 0,
   "toplam_yeni": 0,
   "son_hata": null,
-  "son_calisma": "2026-12-21T12:57:34.158520+00:00"
+  "son_calisma": "2026-12-21T15:23:15.149442+00:00"
  },
  "gn-yama-pubgm": {
   "aktif": true,
@@ -133,7 +133,7 @@
   "son_adet": 0,
   "toplam_yeni": 14,
   "son_hata": null,
-  "son_calisma": "2026-12-21T12:57:34.158520+00:00"
+  "son_calisma": "2026-12-21T15:23:15.149442+00:00"
  },
  "steam-rematch": {
   "aktif": true,
@@ -141,7 +141,7 @@
   "son_adet": 0,
   "toplam_yeni": 0,
   "son_hata": null,
-  "son_calisma": "2026-12-21T12:57:34.158520+00:00"
+  "son_calisma": "2026-12-21T15:23:15.149442+00:00"
  },
  "gn-rematch": {
   "aktif": true,
@@ -149,7 +149,7 @@
   "son_adet": 0,
   "toplam_yeni": 0,
   "son_hata": null,
-  "son_calisma": "2026-12-21T12:57:34.158520+00:00"
+  "son_calisma": "2026-12-21T15:23:15.149442+00:00"
  },
  "steam-bf6": {
   "aktif": true,
@@ -157,7 +157,7 @@
   "son_adet": 0,
   "toplam_yeni": 3,
   "son_hata": null,
-  "son_calisma": "2026-12-21T12:57:34.158520+00:00"
+  "son_calisma": "2026-12-21T15:23:15.149442+00:00"
  },
  "gn-bf6": {
   "aktif": true,
@@ -165,7 +165,7 @@
   "son_adet": 0,
   "toplam_yeni": 7,
   "son_hata": null,
-  "son_calisma": "2026-12-21T12:57:34.158520+00:00"
+  "son_calisma": "2026-12-21T15:23:15.149442+00:00"
  },
  "gn-cod": {
   "aktif": true,
@@ -173,38 +173,38 @@
   "son_adet": 0,
   "toplam_yeni": 16,
   "son_hata": null,
-  "son_calisma": "2026-12-21T12:57:34.158520+00:00"
+  "son_calisma": "2026-12-21T15:23:15.149442+00:00"
  },
  "xbox-wire": {
   "aktif": true,
   "hata_serisi": 0,
-  "son_adet": 0,
-  "toplam_yeni": 19,
+  "son_adet": 2,
+  "toplam_yeni": 21,
   "son_hata": null,
-  "son_calisma": "2026-12-21T12:57:34.158520+00:00"
+  "son_calisma": "2026-12-21T15:23:15.149442+00:00"
  },
  "ps-blog": {
   "aktif": true,
   "hata_serisi": 0,
-  "son_adet": 0,
-  "toplam_yeni": 12,
+  "son_adet": 2,
+  "toplam_yeni": 14,
   "son_hata": null,
-  "son_calisma": "2026-12-21T12:57:34.158520+00:00"
+  "son_calisma": "2026-12-21T15:23:15.149442+00:00"
  },
  "gn-ps": {
   "aktif": true,
   "hata_serisi": 0,
-  "son_adet": 2,
-  "toplam_yeni": 97,
+  "son_adet": 1,
+  "toplam_yeni": 98,
   "son_hata": null,
-  "son_calisma": "2026-12-21T12:57:34.158520+00:00"
+  "son_calisma": "2026-12-21T15:23:15.149442+00:00"
  },
  "gn-xbox": {
   "aktif": true,
   "hata_serisi": 0,
   "son_adet": 2,
-  "toplam_yeni": 75,
+  "toplam_yeni": 77,
   "son_hata": null,
-  "son_calisma": "2026-12-21T12:57:34.158520+00:00"
+  "son_calisma": "2026-12-21T15:23:15.149442+00:00"
  }
 }
