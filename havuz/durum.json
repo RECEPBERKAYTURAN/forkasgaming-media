@@ -5,7 +5,7 @@
   "son_adet": 0,
   "toplam_yeni": 6,
   "son_hata": null,
-  "son_calisma": "2026-12-22T10:53:26.338184+00:00"
+  "son_calisma": "2026-12-22T12:42:05.585503+00:00"
  },
  "gamerpower-steam": {
   "aktif": true,
@@ -13,7 +13,7 @@
   "son_adet": 0,
   "toplam_yeni": 4,
   "son_hata": null,
-  "son_calisma": "2026-12-22T10:53:26.338184+00:00"
+  "son_calisma": "2026-12-22T12:42:05.585503+00:00"
  },
  "steam-cs2": {
   "aktif": true,
@@ -21,7 +21,7 @@
   "son_adet": 0,
   "toplam_yeni": 3,
   "son_hata": null,
-  "son_calisma": "2026-12-22T10:53:26.338184+00:00"
+  "son_calisma": "2026-12-22T12:42:05.585503+00:00"
  },
  "steam-pubg": {
   "aktif": true,
@@ -29,23 +29,23 @@
   "son_adet": 0,
   "toplam_yeni": 3,
   "son_hata": null,
-  "son_calisma": "2026-12-22T10:53:26.338184+00:00"
+  "son_calisma": "2026-12-22T12:42:05.585503+00:00"
  },
  "hltv-rss": {
   "aktif": true,
   "hata_serisi": 0,
-  "son_adet": 2,
+  "son_adet": 0,
   "toplam_yeni": 66,
   "son_hata": null,
-  "son_calisma": "2026-12-22T10:53:26.338184+00:00"
+  "son_calisma": "2026-12-22T12:42:05.585503+00:00"
  },
  "gn-tr-espor": {
   "aktif": true,
   "hata_serisi": 0,
-  "son_adet": 18,
-  "toplam_yeni": 211,
+  "son_adet": 2,
+  "toplam_yeni": 213,
   "son_hata": null,
-  "son_calisma": "2026-12-22T10:53:26.338184+00:00"
+  "son_calisma": "2026-12-22T12:42:05.585503+00:00"
  },
  "gn-cs2": {
   "aktif": true,
@@ -53,47 +53,47 @@
   "son_adet": 0,
   "toplam_yeni": 9,
   "son_hata": null,
-  "son_calisma": "2026-12-22T10:53:26.338184+00:00"
+  "son_calisma": "2026-12-22T12:42:05.585503+00:00"
  },
  "gn-val": {
   "aktif": true,
   "hata_serisi": 0,
-  "son_adet": 1,
+  "son_adet": 0,
   "toplam_yeni": 32,
   "son_hata": null,
-  "son_calisma": "2026-12-22T10:53:26.338184+00:00"
+  "son_calisma": "2026-12-22T12:42:05.585503+00:00"
  },
  "gn-lol": {
   "aktif": true,
   "hata_serisi": 0,
-  "son_adet": 1,
+  "son_adet": 0,
   "toplam_yeni": 82,
   "son_hata": null,
-  "son_calisma": "2026-12-22T10:53:26.338184+00:00"
+  "son_calisma": "2026-12-22T12:42:05.585503+00:00"
  },
  "gn-pubg": {
   "aktif": true,
   "hata_serisi": 0,
-  "son_adet": 1,
+  "son_adet": 0,
   "toplam_yeni": 39,
   "son_hata": null,
-  "son_calisma": "2026-12-22T10:53:26.338184+00:00"
+  "son_calisma": "2026-12-22T12:42:05.585503+00:00"
  },
  "gn-fc": {
   "aktif": true,
   "hata_serisi": 0,
-  "son_adet": 1,
+  "son_adet": 0,
   "toplam_yeni": 9,
   "son_hata": null,
-  "son_calisma": "2026-12-22T10:53:26.338184+00:00"
+  "son_calisma": "2026-12-22T12:42:05.585503+00:00"
  },
  "gn-gta6": {
   "aktif": true,
   "hata_serisi": 0,
-  "son_adet": 1,
-  "toplam_yeni": 98,
+  "son_adet": 3,
+  "toplam_yeni": 101,
   "son_hata": null,
-  "son_calisma": "2026-12-22T10:53:26.338184+00:00"
+  "son_calisma": "2026-12-22T12:42:05.585503+00:00"
  },
  "gn-fc-tr": {
   "aktif": true,
@@ -101,7 +101,7 @@
   "son_adet": 0,
   "toplam_yeni": 3,
   "son_hata": null,
-  "son_calisma": "2026-12-22T10:53:26.338184+00:00"
+  "son_calisma": "2026-12-22T12:42:05.585503+00:00"
  },
  "gn-yama-val": {
   "aktif": true,
@@ -109,7 +109,7 @@
   "son_adet": 0,
   "toplam_yeni": 0,
   "son_hata": null,
-  "son_calisma": "2026-12-22T10:53:26.338184+00:00"
+  "son_calisma": "2026-12-22T12:42:05.585503+00:00"
  },
  "gn-yama-lol": {
   "aktif": true,
@@ -117,7 +117,7 @@
   "son_adet": 0,
   "toplam_yeni": 0,
   "son_hata": null,
-  "son_calisma": "2026-12-22T10:53:26.338184+00:00"
+  "son_calisma": "2026-12-22T12:42:05.585503+00:00"
  },
  "gn-yama-fc": {
   "aktif": true,
@@ -125,7 +125,7 @@
   "son_adet": 0,
   "toplam_yeni": 0,
   "son_hata": null,
-  "son_calisma": "2026-12-22T10:53:26.338184+00:00"
+  "son_calisma": "2026-12-22T12:42:05.585503+00:00"
  },
  "gn-yama-pubgm": {
   "aktif": true,
@@ -133,7 +133,7 @@
   "son_adet": 0,
   "toplam_yeni": 14,
   "son_hata": null,
-  "son_calisma": "2026-12-22T10:53:26.338184+00:00"
+  "son_calisma": "2026-12-22T12:42:05.585503+00:00"
  },
  "steam-rematch": {
   "aktif": true,
@@ -141,7 +141,7 @@
   "son_adet": 0,
   "toplam_yeni": 0,
   "son_hata": null,
-  "son_calisma": "2026-12-22T10:53:26.338184+00:00"
+  "son_calisma": "2026-12-22T12:42:05.585503+00:00"
  },
  "gn-rematch": {
   "aktif": true,
@@ -149,7 +149,7 @@
   "son_adet": 0,
   "toplam_yeni": 0,
   "son_hata": null,
-  "son_calisma": "2026-12-22T10:53:26.338184+00:00"
+  "son_calisma": "2026-12-22T12:42:05.585503+00:00"
  },
  "steam-bf6": {
   "aktif": true,
@@ -157,23 +157,23 @@
   "son_adet": 0,
   "toplam_yeni": 4,
   "son_hata": null,
-  "son_calisma": "2026-12-22T10:53:26.338184+00:00"
+  "son_calisma": "2026-12-22T12:42:05.585503+00:00"
  },
  "gn-bf6": {
   "aktif": true,
   "hata_serisi": 0,
-  "son_adet": 4,
-  "toplam_yeni": 12,
+  "son_adet": 2,
+  "toplam_yeni": 14,
   "son_hata": null,
-  "son_calisma": "2026-12-22T10:53:26.338184+00:00"
+  "son_calisma": "2026-12-22T12:42:05.585503+00:00"
  },
  "gn-cod": {
   "aktif": true,
   "hata_serisi": 0,
   "son_adet": 1,
-  "toplam_yeni": 17,
+  "toplam_yeni": 18,
   "son_hata": null,
-  "son_calisma": "2026-12-22T10:53:26.338184+00:00"
+  "son_calisma": "2026-12-22T12:42:05.585503+00:00"
  },
  "xbox-wire": {
   "aktif": true,
@@ -181,7 +181,7 @@
   "son_adet": 0,
   "toplam_yeni": 22,
   "son_hata": null,
-  "son_calisma": "2026-12-22T10:53:26.338184+00:00"
+  "son_calisma": "2026-12-22T12:42:05.585503+00:00"
  },
  "ps-blog": {
   "aktif": true,
@@ -189,22 +189,22 @@
   "son_adet": 0,
   "toplam_yeni": 15,
   "son_hata": null,
-  "son_calisma": "2026-12-22T10:53:26.338184+00:00"
+  "son_calisma": "2026-12-22T12:42:05.585503+00:00"
  },
  "gn-ps": {
   "aktif": true,
   "hata_serisi": 0,
-  "son_adet": 7,
-  "toplam_yeni": 112,
+  "son_adet": 2,
+  "toplam_yeni": 114,
   "son_hata": null,
-  "son_calisma": "2026-12-22T10:53:26.338184+00:00"
+  "son_calisma": "2026-12-22T12:42:05.585503+00:00"
  },
  "gn-xbox": {
   "aktif": true,
   "hata_serisi": 0,
   "son_adet": 2,
-  "toplam_yeni": 85,
+  "toplam_yeni": 87,
   "son_hata": null,
-  "son_calisma": "2026-12-22T10:53:26.338184+00:00"
+  "son_calisma": "2026-12-22T12:42:05.585503+00:00"
  }
 }
