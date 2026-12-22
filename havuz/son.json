@@ -1,5 +1,5 @@
 {
- "olusturma": "2026-12-21T22:34:42.343762+00:00",
+ "olusturma": "2026-12-22T05:23:15.134076+00:00",
  "haberler": [
   {
    "id": "7a91e6bcfb7f11c6",
@@ -171,6 +171,19 @@
    "ilk_gorulme": "2026-12-21T22:34:42.343762+00:00"
   },
   {
+   "id": "4f7ebb7eb9ab451c",
+   "oyun": "PS",
+   "baslik": "PlayStation Store'da tatil indirimi başladı — en iyi indirimleri ve teklifleri inceleyin - EGW.News",
+   "kaynak": "EGW.News",
+   "kademe": 2,
+   "tarih_tsi": "21.12 22:05",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPazRNcmRQV1hDeUQ2QjdVbEZNRkhQWjI3SEsxWTJKSHUzSTVEc2FXSDY2UGZOMnZpSjQ5bTlxMm9teTRwWGZaZkRhRWRfWldEcmxPNlVBM1Qyd0xEMU9nSldtQU9ONF9ZTFZZODN4NDNoVUFSTndzZlJXLVdTOWNyQnFJVlNpRUJKVTBaN2lNMlA1MV9qUkJIa0JkRGphUTQ?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-lol",
+   "_ts": 1797879909.0,
+   "ilk_gorulme": "2026-12-22T05:23:15.134076+00:00"
+  },
+  {
    "id": "54b89b0ea952b8c7",
    "oyun": "XBOX",
    "baslik": "YouTube TV çoklu ekran desteği Ocak 2027 sonrası bitiyor mu? - Teknoblog",
@@ -327,6 +340,19 @@
    "ilk_gorulme": "2026-12-21T22:34:42.343762+00:00"
   },
   {
+   "id": "4625471f6a3b5938",
+   "oyun": "LOL",
+   "baslik": "Demonic Mahjong, Epic Games Store'da yeni ücretsiz oyun oldu - EGW.News",
+   "kaynak": "EGW.News",
+   "kademe": 2,
+   "tarih_tsi": "21.12 19:16",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVWc1aG9weDI4cUtiTzZ2NDc1NkZ6dmlUYjctVE5RdDFUalNkckUtU1htbUVoWmNPbDlHV3hXdVI1WmNUN3VhWkdpREpndTBud0lxOWItbGtWQnB4Mldlb2V1UW1WX0ZGSTAtNy1QcWk1RU95cE84MFlWYnUtUFVBSEFqcjE3cG43ajlDMldPZDI2WkE3bDVYN2N6SmVYaW8?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-lol",
+   "_ts": 1797869806.0,
+   "ilk_gorulme": "2026-12-22T05:23:15.134076+00:00"
+  },
+  {
    "id": "c2ef2340066d891c",
    "oyun": "XBOX",
    "baslik": "Xbox, Skydance ile Halo filmi ve Warcraft dizisi yapacak - Sinetopya",
@@ -351,6 +377,19 @@
    "kaynak_id": "gn-gta6",
    "_ts": 1797868941.0,
    "ilk_gorulme": "2026-12-21T22:34:42.343762+00:00"
+  },
+  {
+   "id": "00419722a309db4e",
+   "oyun": "GTA6",
+   "baslik": "GTA 6 Online ile Rockstar bir ilke imza atabilir! - Technopat",
+   "kaynak": "Technopat",
+   "kademe": 2,
+   "tarih_tsi": "21.12 19:02",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9nRUx5bHFVLTFvZldON0M5OXFWbmFxc01XUEt0dVlPMFQ1dUtBUXJxN0V2Yk85dUlGWEx2bDRaQlh2Y3c4WFhZZlZlTkRRU0ZZNm9PUDQzMllwSXE5eDdxaDU1R1VrQkJuSjZZS1RMc3Q3ZUtPUGtiN3VsVjloZ9IBgwFBVV95cUxPNTVuUVdhUVJDRTJPM0pmSW1jMnlOQXNCZ05Pa3FCWEpBZFlwNnN0bmF2OWE0eTFHV2xYQkRxNk9ucGo0UWlBNE5DZ2lBT1pqWEFVb2J0b0ZaaTkxMzBPOVdKNEI0MlR6S2poTFh2ZXctX2NQNndXS0ItaDlHNFdmbUptOA?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-gta6",
+   "_ts": 1797868941.0,
+   "ilk_gorulme": "2026-12-22T05:23:15.134076+00:00"
   },
   {
    "id": "7f5e60192746fa43",
@@ -548,45 +587,6 @@
    "ilk_gorulme": "2026-12-21T22:34:42.343762+00:00"
   },
   {
-   "id": "e6ecc84590a8c4e8",
-   "oyun": "PS",
-   "baslik": "Sony PS5'in Dayanıklılık Testlerini Gösterdi - Webtekno",
-   "kaynak": "Webtekno",
-   "kademe": 2,
-   "tarih_tsi": "21.12 15:22",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeDk3NHdPSk5NdnRjbEJuQy00dUpPN0g0QTVlSVFIOGtmLWo2NzNHbXRGN3J1YkVDSTNQX0FWM0tvQzhqaFJWS1JERWhiRzRjenBMMEpNcHFkYS0zS3g4X193YU5GV0wxLUZMNXdKMDVQQ29kbDB1cjhNc29OUE9zeG1RVUNpUQ?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-ps",
-   "_ts": 1797855778.0,
-   "ilk_gorulme": "2026-12-21T12:57:34.158520+00:00"
-  },
-  {
-   "id": "b3a66c9d11362e3f",
-   "oyun": "XBOX",
-   "baslik": "PS6 ve Xbox Project Helix fiyatı ile 2027 çıkış beklentisi - Teknoblog",
-   "kaynak": "Teknoblog",
-   "kademe": 2,
-   "tarih_tsi": "21.12 15:16",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeFlNeWlLLUxwVVpXQ01CeHRGbkZWSnY1TXZ0MjdqRC1FMERHVkdnNDF6cFJtOEI2OWRHaTVtaE5VUUs3ZHRHZktUbG5YWTVhcU9DYW9RSDlwX3NSOFo2LTZEallSdDNqM1M1TVpFZXQyZkh0NEt2OVNtYUdqMWRCY01LQzhLbEpWTlMyYjdn?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-xbox",
-   "_ts": 1797855401.0,
-   "ilk_gorulme": "2026-12-21T12:57:34.158520+00:00"
-  },
-  {
-   "id": "921f3bd0d50304fb",
-   "oyun": "PUBG",
-   "baslik": "Manifest'ten M8 Dünya Şampiyonası'na Özel Şarkı - Turkmmo",
-   "kaynak": "Turkmmo",
-   "kademe": 2,
-   "tarih_tsi": "21.12 15:02",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNa1JkZUdsalllVG91TEJFMFdQYzc5VlF2MVdINEZxMERMNFZjS0pTazY2blBqZ3gwRE9ZcExFNlZxMVM0c0UzTzBYZGkxXzZRSnRyWlhZVUlaTDhyQmdUYkt2cGRTRHNPWk1OSWhnTUpMWktIOU9kdXhYS09YVDJXStIBhgFBVV95cUxQUnNSd3oybmZkM2FzbEJCbUtLVk1SMGpabVkxaXhEamNEaVRjWVMxRUl0WEVLdHVCbW5HSDl2N1Z1SERqU1phVzdKcHAtUHNRTFpBcG12NWNBQVBBR3ZFTDhoWEF4VnJ5c19UMWVXZ2RfaWFGSWdUUmxsdmtSTkpmYTV6Rll0Zw?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-pubg",
-   "_ts": 1797854550.0,
-   "ilk_gorulme": "2026-12-21T12:57:34.158520+00:00"
-  },
-  {
    "id": "d17565fa2ae2c086",
    "oyun": "LOL",
    "baslik": "CD Projekt RED, Lady Gaga'nın The Witcher 4'te şarkı söylemeyeceğini doğruladı - EGW.News",
@@ -598,19 +598,6 @@
    "kaynak_id": "gn-lol",
    "_ts": 1797854468.0,
    "ilk_gorulme": "2026-12-21T22:34:42.343762+00:00"
-  },
-  {
-   "id": "a5288bc9f003ac57",
-   "oyun": "PUBG",
-   "baslik": "Türkiye, IESF Dünya Espor Şampiyonası 2026’da PUBG Mobile Altın Madalyası Kazandı - Atarita",
-   "kaynak": "Atarita",
-   "kademe": 2,
-   "tarih_tsi": "21.12 15:00",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3WHBaeWtXTUM2bnA3dTZ6bG4wczc5Z1Z4MW5CWEhRLUpCeUUwekctZUY2dXJIeVphVkRreFBQRzd0SUxDVFpOMHdIVkNVU1NXRloxUlVXVjk5NEhmYThvR2RpMzVWWG9ld1RSRDQ0Vjk?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-tr-espor",
-   "_ts": 1797854400.0,
-   "ilk_gorulme": "2026-12-21T12:57:34.158520+00:00"
   },
   {
    "id": "f4facadd7cc48e3e",
@@ -639,147 +626,82 @@
    "ilk_gorulme": "2026-12-21T22:34:42.343762+00:00"
   },
   {
-   "id": "72667e3bd878ef54",
-   "oyun": "PS",
-   "baslik": "Fate/EXTRA Record PS5 demosu Türkiye’de ücretsiz - Nirvana Haber",
-   "kaynak": "Nirvana Haber",
+   "id": "9b48988ca896a14f",
+   "oyun": "VAL",
+   "baslik": "Nvidia, Çin'e çip kaçakçılığını önlemek için yapay zeka GPU'larını saatlik 5 dolara kiralamak istiyor - Teknokroki",
+   "kaynak": "Teknokroki",
    "kademe": 2,
-   "tarih_tsi": "21.12 13:22",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSURhWVN1UDZNMGFvbkcyby15SDgtY1RNZWNEMG82Y1I0QVRGck5taWlMM1J2OVh6elFwZEZsdVRWTmllMmpiXzVBbHhNbmxLQnhrQjN2cEdvaDVJaUZkbEs0bE50MUdOaHBwOVZlV1pLNDBXMzNFWWlpOEN2UzJOU0xwZng?oc=5",
+   "tarih_tsi": "21.12 10:26",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRjQzUWViUkUzTVVEbWNnODR4Q29zVFl2bEJBVlZydVlaZGU5M202S0VpN1pRSGl4bW1VdnBMb3ItV0p0cGlodHFiQjBuRXM0eWI4ekFSR216Z3BtVDVlVDh5MzZUOHJoNzlrUGc3blJ1TVo3VWJsUzBvVkpLMEMwUnVaUlg2TXhHZ0x5QWxzQU42b3ZGel9fVjFoR20tY2RkWmNyYmdkUG1rekRXTlRYVFJNU3Q1RHQzSW9kaExFejRUZUNq?oc=5",
    "bitis": null,
-   "kaynak_id": "gn-ps",
-   "_ts": 1797848520.0,
-   "ilk_gorulme": "2026-12-21T10:53:09.788149+00:00"
+   "kaynak_id": "gn-val",
+   "_ts": 1797837989.0,
+   "ilk_gorulme": "2026-12-21T15:23:15.149442+00:00"
   },
   {
-   "id": "60ebd02deb05eb2a",
-   "oyun": "CS2",
-   "baslik": "HEROIC win DraculaN Season 8",
-   "kaynak": "HLTV",
+   "id": "7566e0608f728ed3",
+   "oyun": "VAL",
+   "baslik": "Gruplar Fikstür | Masters Reykjavík - VALORANT Esports",
+   "kaynak": "VALORANT Esports",
    "kademe": 2,
-   "tarih_tsi": "21.12 13:15",
-   "link": "https://www.hltv.org/news/46294/heroic-win-draculan-season-8",
+   "tarih_tsi": "21.12 08:07",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOb2VVSm5GTFQ0X1N1SEJmZnltS3p5LU8zejJRZlNQT0dKNzBCZk8wc18wbDY2OEREMFFPZW9sOEVreTNTMXNpQjZYU0dlM19lSkJaOVlhcE1SQ3F3MWRyUjBZRkZGYjdzMUlvQlZ3bGM1SVZFNUcwR0dvT2pwWVlFVlZZc3ZJUGRTT0h4ampUSXZvQQ?oc=5",
    "bitis": null,
-   "kaynak_id": "hltv-rss",
-   "_ts": 1797848100.0,
-   "ilk_gorulme": "2026-12-21T10:53:09.788149+00:00"
+   "kaynak_id": "gn-val",
+   "_ts": 1797829675.0,
+   "ilk_gorulme": "2026-12-21T22:34:42.343762+00:00"
   },
   {
-   "id": "84e0ad4e9d1dd2ba",
+   "id": "1472a24a5015d02e",
+   "oyun": "VAL",
+   "baslik": "Gruplar Fikstür | Türkiye Elemesi Playoff'u - VALORANT Esports",
+   "kaynak": "VALORANT Esports",
+   "kademe": 2,
+   "tarih_tsi": "20.12 23:59",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUzBoczhBSHVZc091RkNTY0VtdE5ZZnNzZXhpTExobG1xNlliaHlOaVdkcmVGNk9vcWE0a3M2bGxxbV9KRHlKTXdXQ3FPWjhzSEVyQzg0UHVrLUxVRzZ0S1l2TnIxdjFqTklXLVNFRktCS2FJa1puMHoxSkhEal9NUHJHU2c3alpYWkJqVFZadzhUQQ?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-val",
+   "_ts": 1797800395.0,
+   "ilk_gorulme": "2026-12-21T15:23:15.149442+00:00"
+  },
+  {
+   "id": "ebeef05a8d8470c2",
    "oyun": "LOL",
-   "baslik": "LoL Oyuncularının 2026 Yılı Favorisi: ARAM Şamata! - Oyungezer Online",
-   "kaynak": "Oyungezer Online",
+   "baslik": "Nintendo eShop'ta Kış İndirimi — en iyi indirimlere ve fırsatlara göz atın - EGW.News",
+   "kaynak": "EGW.News",
    "kademe": 2,
-   "tarih_tsi": "21.12 12:11",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNLXRKVmNxeEowdi1xdGFJcmw4cTBhUzJ4em9sZW1GSm5YWjRoMnZFMHEtXzktVnRoNFl4U3BxeXM1ZHdVQ0xCSEloSGpIc1hzaU1ULU1vdThrQ200Z0RlSlBCelVWSE5YWC1aM2J1WTJTeEc1T0lCdkhoR2xMbVluQkhYd3JjZw?oc=5",
+   "tarih_tsi": "20.12 22:37",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUVROOHVsZkUweWU1cG9YRE9YdjVqcDB4RzB6RFV4R2xEY0E5dVBGV2l2Y3NkUXJZdC1pQlZ0TE9NUUNvR2tFbmJhVjFVWkZORURRazNZSDQ4N3gtY3JNMjJhT1FQR3hhMVhvWkFFb1hYTVVVaTFfVXhra2VnTUVtU0oxekFRNjlxV3E1WlB3YXJONVIyZVJ1M2NHWWZhN1E?oc=5",
    "bitis": null,
    "kaynak_id": "gn-lol",
-   "_ts": 1797844315.0,
-   "ilk_gorulme": "2026-12-21T10:53:09.788149+00:00"
+   "_ts": 1797795473.0,
+   "ilk_gorulme": "2026-12-21T15:23:15.149442+00:00"
   },
   {
-   "id": "9856660d90197f81",
-   "oyun": "XBOX",
-   "baslik": "Xbox, Avengers: Doomsday için özel konsol tasarladı - Campaign Türkiye",
-   "kaynak": "Campaign Türkiye",
+   "id": "468e0dbb42ec830c",
+   "oyun": "GENEL",
+   "baslik": "Nilüfer Belediyesi'nin Pancar Deposu e-Spor Merkezi hizmete açıldı - Bursaport.com",
+   "kaynak": "Bursaport.com",
    "kademe": 2,
-   "tarih_tsi": "21.12 12:01",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQandQNEhvbU4zWXZfRVNINEgtWFNvbHFYX2kwNlJfTUphNUNqZnBrSWtvdUFvVHlOQ2RKNkwxQ2FQM1RtMDVyOEpNMGt1QjIwTUpsSnRGd09oLUZtWVlGYTdrREQwYVZ1ZHZFYzVicGhHbVc2eko0cDlPQ19rd21YRXNlTm1FRDlENWNxLWdMVFE0UURvem1GenN3TTg?oc=5",
+   "tarih_tsi": "20.12 22:06",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTmx4RDFPd1BWWnQtSXFneS16UkVreHBzTDI0RzRJQWZUbUxwTk5qYUU5NVdZSUdPR1g5QkkyT1ZUbVRrNnVTTjNYd0tqMnBnbzhHLW1UQWxpUVo1eUdhQmt5V1BTOUN0YjlKeXFyRWIzaDMwaFd3ZzUwLW1LTGk1ekxCQ3hDbDY2NlQwUEkzT0VnODV4Xy0xZG5JS0pvVmx3R1pvc0MyRXNJYlVB?oc=5",
    "bitis": null,
-   "kaynak_id": "gn-xbox",
-   "_ts": 1797843714.0,
-   "ilk_gorulme": "2026-12-21T10:53:09.788149+00:00"
+   "kaynak_id": "gn-tr-espor",
+   "_ts": 1797793586.0,
+   "ilk_gorulme": "2026-12-21T22:34:42.343762+00:00"
   },
   {
-   "id": "e661171ae01b4ced",
-   "oyun": "GTA6",
-   "baslik": "Rockstar'ın yeni oyunu için dikkat çeken iddia: PS5 ve Xbox bir araya gelebilir - Ege Telgraf",
-   "kaynak": "Ege Telgraf",
+   "id": "8f5f97ab916f2451",
+   "oyun": "LOL",
+   "baslik": "Epic Games’in Yapay Zeka Tartışması: Tim Sweeney, Kotaku’yu Hedef Aldı - EGW.News",
+   "kaynak": "EGW.News",
    "kademe": 2,
-   "tarih_tsi": "21.12 11:59",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOelpkR0cxYmJCRkZhSTJlZDZVM0l6c2VnZG51VWdlWFVUV183QmRTdkxPNFV4ZjhlOWo5QWl5dVBHMnFGLU8tcS1mQlRfLTBEdzdMbHRXVVlodV9UR0lQbGF1dHREcVZ4WjhmVzMwX1hTRmRYYVNINUo5S2VLN1pFNzUxazQ2U2JIRmUyay03SGdjZjkxd25nTGV6QjY5VVN0bFRCOHc1SQ?oc=5",
+   "tarih_tsi": "20.12 18:33",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPd2dPX005NjlkWlVhT0VJTTY5a3F1aTFCdkV4c0w1YWliQ1NSMXN3UEpWWVFxZU9welFheW1pZVlyN01Dbmx3eDRNa3lHMTZMYUsydUFMcUxjUy0zNGN5WHJTRi1fT09RanVrbXdoaldoY2RhbVZzVTM4UWpyZlM2OXQ5a1lzR3ZIekpzdW9IXzBMeVQwS2FMcEhRSGFLUQ?oc=5",
    "bitis": null,
-   "kaynak_id": "gn-gta6",
-   "_ts": 1797843540.0,
-   "ilk_gorulme": "2026-12-21T10:53:09.788149+00:00"
-  },
-  {
-   "id": "9b424b7c0a21ace6",
-   "oyun": "PUBG",
-   "baslik": "Dünya Bankası'ndan Çin İçin 2026 Büyüme Revizyonu - Dosya Haber",
-   "kaynak": "Dosya Haber",
-   "kademe": 2,
-   "tarih_tsi": "21.12 11:53",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRzQ3OFYxUHJQdVExY0FPM1pVdzNJd2NWSnBLbzU2WTRCRk5VdEVOdFBKdVV4X3k5RjlHM2tRdHFOcVk1clBvZ09nTUd6X3ZZU3R0NWV3c1VvOGctYnZvc1hUSF9rWFhSVWFMOTJYcUNPRFpzVDhRMzdKd2RWZndRczJ1bjdqelhTclNEQjNkWDVkQQ?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-yama-pubgm",
-   "_ts": 1797843212.0,
-   "ilk_gorulme": "2026-12-21T10:53:09.788149+00:00"
-  },
-  {
-   "id": "790a71ad5eb91e5d",
-   "oyun": "XBOX",
-   "baslik": "Xbox Game Pass bu ayın sonunda 8 oyuna veda edecek - DonanımHaber",
-   "kaynak": "DonanımHaber",
-   "kademe": 2,
-   "tarih_tsi": "21.12 11:42",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTlVGdFlIYUpnX0FZTnRaWnFQcVlYaUhaSUVpcXJ4R0JZeUFoNkpFNjdlZ3RHMnBsSENwck55UmtVdVphcVpPU3E0MmJRa3NCdTRxZ0E3aW9mS2xkR2dPNWoyMVRPLTdyOG9DMGVYVTFzM2lmVjJEY0tDWFhtYUhJdWNETQ?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-xbox",
-   "_ts": 1797842520.0,
-   "ilk_gorulme": "2026-12-21T10:53:09.788149+00:00"
-  },
-  {
-   "id": "31d8738156e9426d",
-   "oyun": "PS",
-   "baslik": "Antalya'da PS5 Satmak: Kışın Kullanılmayan Konsolu Evden Çıkmadan Satmanın Yolu - Gün Haber",
-   "kaynak": "Gün Haber",
-   "kademe": 2,
-   "tarih_tsi": "21.12 11:36",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNd09DOER3ZmlfN25jVkROemVtVElEcVNlbWFVWTV5ZDZJMm4zbnZ2NTRtX2dNdVpuZ0RtSUJVVVQ1Nkg2M082U2xCdnBrMlZmbDlvNTJubUZNUWdFNUlfUENqd09PQ3Vzb2hBeXBiUUNGVWduVXZ3eEtTSjlVU0piYzdGdTJzY01EM1FMbTZSSFZ2SzZ6OUxSempIZGhidXBNdjJWby1SS0E2emVYcUFubjVFeXloSFlfcWFscg?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-ps",
-   "_ts": 1797842160.0,
-   "ilk_gorulme": "2026-12-21T10:53:09.788149+00:00"
-  },
-  {
-   "id": "e1a82165bc2b524c",
-   "oyun": "PS",
-   "baslik": "PlayStation: Fenix Store - PS3 için ücretsiz oyun ve uygulama mağazası - Technopat",
-   "kaynak": "Technopat",
-   "kademe": 2,
-   "tarih_tsi": "21.12 11:28",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZmlwUGM0MEpLYkVtc2h0OV9hMFFTM2lFa3M1TmJVRjNXRDNacGlqUFYzTy1hZU9uNVdCVTBfTlpVMHRwMkhyMU1sd2lfbmtyaVhsTjFubWJjdV94RC1TU0tWXy1xUUUzYVBRelpJNWk2YzczeEhrdkdpbmUyYkpwQ2ItczVaa3AtamdOUUdZeDhtMDZHRnZrZjRxa3hMcnpjNG8xbA?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-ps",
-   "_ts": 1797841714.0,
-   "ilk_gorulme": "2026-12-21T10:53:09.788149+00:00"
-  },
-  {
-   "id": "d60dae9ccda70fb5",
-   "oyun": "GTA6",
-   "baslik": "GTA 6 online için büyük sızıntı - 12punto",
-   "kaynak": "12punto",
-   "kademe": 2,
-   "tarih_tsi": "21.12 11:19",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdGVNM29LX3dTb01QdHVKdlRlQkxlbEgxZVJSeFd4SVB4RjdiWjQ1X2U4eF9zaW9XQ2lOQXlpa1paSEtCckt1emsxQzVGSDhOMVlBdjVkdU40dHB0cE93TnhqbmtvLWYxdFlrUmZZc3IxT1ZvNndVWWhFQmpEanVob2ZiOA?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-gta6",
-   "_ts": 1797841145.0,
-   "ilk_gorulme": "2026-12-21T10:53:09.788149+00:00"
-  },
-  {
-   "id": "3814513c24347191",
-   "oyun": "GTA6",
-   "baslik": "GTA 6 Online Sızdırıldı: Çapraz Oyun ve Yeni Abonelik Sistemi Gelebilir - BeeTekno.com",
-   "kaynak": "BeeTekno.com",
-   "kademe": 2,
-   "tarih_tsi": "21.12 11:13",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNTUyT2NZcmJCVGwxTHctSEtoRDlPN2NCX2g2NzlWQWsycUdXWXZDTjVfLWZ0M1ZYNGdTbkFPMURYTlZvMWJyMXU4dkE3V21xZDNVU21DV1RGLTdhSG1Fd3o2LXZLcW53THFKMEZIcTY1dm5GQ2QyZFJCTjdvRTRVS0VkR0xrZGM5bkV4bXZGNThjNDBXQUE?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-gta6",
-   "_ts": 1797840827.0,
-   "ilk_gorulme": "2026-12-21T10:53:09.788149+00:00"
+   "kaynak_id": "gn-lol",
+   "_ts": 1797780798.0,
+   "ilk_gorulme": "2026-12-21T15:23:15.149442+00:00"
   }
  ]
 }
