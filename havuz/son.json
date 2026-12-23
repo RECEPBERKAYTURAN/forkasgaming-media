@@ -1,5 +1,5 @@
 {
- "olusturma": "2026-12-23T10:53:18.214374+00:00",
+ "olusturma": "2026-12-23T12:18:15.753439+00:00",
  "haberler": [
   {
    "id": "9c24a55ecf6ff183",
@@ -26,6 +26,58 @@
    "kaynak_id": "ps-blog",
    "_ts": 1797984000.0,
    "ilk_gorulme": "2026-12-23T05:23:22.992809+00:00"
+  },
+  {
+   "id": "c64540ecc828c1c8",
+   "oyun": "PS",
+   "baslik": "Sony'den Tüm PS5 Kullanıcılarına Güvenlik Uyarısı: Hesaplarınızı Kontrol Edin - Webtekno",
+   "kaynak": "Webtekno",
+   "kademe": 2,
+   "tarih_tsi": "23.12 15:02",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTktqb2JIOFl0a042UWNqQkZtUEFXT1h3SHdzbUxlNE9tZkhOX1FTYjRyVXo1QjFGWTVNX1lyZzJYYWhYeDJUd0NkZUQtZjZITU5uNHhOSlVEV094bl9MWlhYcXpkc2xvNWVPZ2lSRzFWelRwTmp4ejNCUDZiUkUxU3J0Y1Bkdw?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-ps",
+   "_ts": 1798027376.0,
+   "ilk_gorulme": "2026-12-23T12:18:15.753439+00:00"
+  },
+  {
+   "id": "dd7adc1f90757fa4",
+   "oyun": "CS2",
+   "baslik": "0SAMAS departs JiJieHao",
+   "kaynak": "HLTV",
+   "kademe": 2,
+   "tarih_tsi": "23.12 14:32",
+   "link": "https://www.hltv.org/news/46303/0samas-departs-jijiehao",
+   "bitis": null,
+   "kaynak_id": "hltv-rss",
+   "_ts": 1798025520.0,
+   "ilk_gorulme": "2026-12-23T12:18:15.753439+00:00"
+  },
+  {
+   "id": "9bddbfa1060c0721",
+   "oyun": "LOL",
+   "baslik": "GTA 6 Online ne zaman çıkacak, PC'ye gelecek mi? GTA 6 kaç TL, son güncellemede ne var? - Sporx.com",
+   "kaynak": "Sporx.com",
+   "kademe": 2,
+   "tarih_tsi": "23.12 14:25",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTlB2M1VKSGlnU0pYQldaUDFqNUtMS3lGTFIyRUdrNHJxcy04N1l3X2M3Mmo3cFhWc2dNWW1ieXNOczV5eDNOZVhmRy1XVmxfUzNsQjJDYlVUbWlwelVZUkdTYUEzajFyMV9ydlN2dDhzNmM2N1drMmg2RUNPaE90WUpBVnNscm9aUDVUVTNVYXVZclBHT2xOUGpDNlMxT1QyRnVpMjhvcVFPUzdiOUZnbmFONGw5X2ZhZnpDa3ln?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-gta6",
+   "_ts": 1798025113.0,
+   "ilk_gorulme": "2026-12-23T12:18:15.753439+00:00"
+  },
+  {
+   "id": "4b32984171afde5c",
+   "oyun": "GENEL",
+   "baslik": "Türk markası EXVEGA, iki dünya şampiyonasının resmi partneri Oldu - BirGün Gazetesi",
+   "kaynak": "BirGün Gazetesi",
+   "kademe": 2,
+   "tarih_tsi": "23.12 14:16",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSVJNNWprbUhJOXZJMkJGMHZNc3Zwc0pWZHVpMlJ1Qlk4Mzh6RUtzVnM4VjlBYW5DSi1VYmt5bGMzTEtPSUJULVlabFVTQTBpbnFNSnJiSDkwc1R4ZWxDWGpPTUswbkhMY1VZT25FalJObFpzcWM4a2JPZXNfME0yMkhxNElCcng4cnJaWnAtWEViVGJqT3JhSThPVG1yNGNlTUE?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-tr-espor",
+   "_ts": 1798024560.0,
+   "ilk_gorulme": "2026-12-23T12:18:15.753439+00:00"
   },
   {
    "id": "380a5c6fd7ba58f6",
