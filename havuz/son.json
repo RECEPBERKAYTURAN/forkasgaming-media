@@ -1,5 +1,5 @@
 {
- "olusturma": "2026-12-23T12:18:15.753439+00:00",
+ "olusturma": "2026-12-23T15:23:17.470967+00:00",
  "haberler": [
   {
    "id": "9c24a55ecf6ff183",
@@ -26,6 +26,162 @@
    "kaynak_id": "ps-blog",
    "_ts": 1797984000.0,
    "ilk_gorulme": "2026-12-23T05:23:22.992809+00:00"
+  },
+  {
+   "id": "1b247f14d4852209",
+   "oyun": "PS",
+   "baslik": "PlayStation, Tuşa Basılacağını Önceden Tahmin Eden Patent Aldı - Webtekno",
+   "kaynak": "Webtekno",
+   "kademe": 2,
+   "tarih_tsi": "23.12 17:59",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdHB4SE0zSXZrUEZ3VjZFZnRZcW54dEM0cUdhNXJvLU9nN1lkd3RMd0l6TmxJVzFqeTNQS2VGTVJmZUFBTFc2Tnp4NDZsc3FGQWhGV2JBQkxUd1pKSGJYbUNtQVZxVGN4M2tpYXZVd25aMkNWYWdkSTFaLUJ5NFZWTGFJX0JNOHI2eHZ2UTIzb2t5QzJxVXJpNDNB?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-ps",
+   "_ts": 1798037959.0,
+   "ilk_gorulme": "2026-12-23T15:23:17.470967+00:00"
+  },
+  {
+   "id": "e842c97b912f17dc",
+   "oyun": "GTA6",
+   "baslik": "Eski Rockstar Çalışanından İddialı Sözler: \"GTA 6, Son Örneklerinden Biri…\" - Webtekno",
+   "kaynak": "Webtekno",
+   "kademe": 2,
+   "tarih_tsi": "23.12 17:59",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQUFpeUN1ZnF0ZFk3VXNmcVdQNGUzTVgyM2VnYW1GcXB3QldiQTN3UFVVMTVpc0pCQUZ6aWNETExoYmV0T296TWM2bUZiSGo2azUwdmExUmtJRjdwOHpOOXdrcTdVMGNpV3pTVDlBazNuUVNtM0xaZ2dRMkYxQU9SRUlmUksyV3YwVmhEOWJR?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-gta6",
+   "_ts": 1798037941.0,
+   "ilk_gorulme": "2026-12-23T15:23:17.470967+00:00"
+  },
+  {
+   "id": "061b02704e49a972",
+   "oyun": "GTA6",
+   "baslik": "Eski Rockstar Yöneticisinden Red Dead Redemption 3 İçin Heyecanlandıran Açıklama - R10.net",
+   "kaynak": "R10.net",
+   "kademe": 2,
+   "tarih_tsi": "23.12 17:29",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUWZ6Qm1XY0ZKNkNzWFdud3JWYXlLVG9faFhzUnhWbnFvcUtWenRMazdkVUxGbVNXRVkybmNwbzYtb010VGtRTlZzbXI3UG5mUkJXVXl3QUZGUHF0aU15MXBlbGpPTmFUc19RdldleGRmSlBOTXVDQ2VmTTgwWkdRTDRiaFdqRlVydUJzWC10OG1pNkNEUnkzaUhWWkZpaGtCbzcwanZNR0RyS1pwSGQtSkJ1bW0?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-gta6",
+   "_ts": 1798036145.0,
+   "ilk_gorulme": "2026-12-23T15:23:17.470967+00:00"
+  },
+  {
+   "id": "3c5d7600d416ff09",
+   "oyun": "PUBG",
+   "baslik": "Çoğu oyun yıllar içinde küçülürken PUBG, 10. yılına daha da güçlenerek giriyor - DonanımHaber",
+   "kaynak": "DonanımHaber",
+   "kademe": 2,
+   "tarih_tsi": "23.12 17:16",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE03THpRYUdqcDdQUGpCM3NnT0RJbkdCYWZOcktjYlhnd0FsdURpcjlya2F2NE1CQk54eXVrT05kVW5DbjdKYS1WYlNpRHQxYnZxMDRpTXVHcUpaNUlJLXVSY2NqUTU3OWN0ZmFBV040MlBjRVgwRHBXS0t3?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-tr-espor",
+   "_ts": 1798035360.0,
+   "ilk_gorulme": "2026-12-23T15:23:17.470967+00:00"
+  },
+  {
+   "id": "f306df02baf46b2c",
+   "oyun": "GTA6",
+   "baslik": "İddia: Red Dead Redemption 3 bir süredir hazırlık aşamasında - DonanımHaber",
+   "kaynak": "DonanımHaber",
+   "kademe": 2,
+   "tarih_tsi": "23.12 16:34",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeEZrVVBROEY0d0dLbkhhdmZidlpvaEVSSGFUV0cwOFFacUs2V00ySkozMGRGZHF6eUgyaFh2aW5nOC1maXd4ZXVuS3dwUWQ0Ry1KSDlfSnBjYkVGYTVVMmk1RndXYkNqeC1rdUZvam1ES2swelBUUWRMQ2xoOFNPa2NWb0hObHBRT2p3dXpqYlNzcDgwQWJWa1lnMXU?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-gta6",
+   "_ts": 1798032840.0,
+   "ilk_gorulme": "2026-12-23T15:23:17.470967+00:00"
+  },
+  {
+   "id": "223743d1c2fc1f07",
+   "oyun": "FC",
+   "baslik": "Báo chí Hàn Quốc bình luận khi VĐV nhà thua game thủ Việt Nam ở chung kết - Vietnam.vn",
+   "kaynak": "Vietnam.vn",
+   "kademe": 2,
+   "tarih_tsi": "23.12 16:17",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVF9aMlhrNGlBU3NlMUFMYWg3Ykg0NGVOa2xTVjJNaWkteGVVNEY4NkYyUXBLOUsxaXJ3VldmWV9JQUhzeTh6MjdEY0VMY0cyNzhQaFRBS2ZNREg0MmlDd1NQWEV3SjBscUVJRjl4Rlp6YlFpTFVCU0dvcjdOdEpZZm42MWVLWjA0RHpCQkdXTGNNNS0tdm04MjlUcktPWFBQ?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-fc",
+   "_ts": 1798031839.0,
+   "ilk_gorulme": "2026-12-23T15:23:17.470967+00:00"
+  },
+  {
+   "id": "309b5f8ccdb728bf",
+   "oyun": "LOL",
+   "baslik": "Saber, gelecekte Star Wars: KOTOR 2’nin yeniden yapımını gerçekleştirebileceklerini ima etti - EGW.News",
+   "kaynak": "EGW.News",
+   "kademe": 2,
+   "tarih_tsi": "23.12 16:16",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUFZFc2tvV3dlWXhvalQtVUlzMXlGMkZKSTVjVDlhcGFmSTJRRzZmTUFuYUU1dTVCUTBuZnJZcHFJbENERDNEclJhMnhxLXptUnYzZTl2Wms3UG1fY0EtbkRIMGV3V1JHZnVISlM4S0pwRDcyaWVzb0Z5cHctYkpJVjN6bEVHM0lrNnkyTGl4dW4yaGdiZGhoNWh6OUV2Ulk?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-lol",
+   "_ts": 1798031775.0,
+   "ilk_gorulme": "2026-12-23T15:23:17.470967+00:00"
+  },
+  {
+   "id": "4d226ade87b796db",
+   "oyun": "LOL",
+   "baslik": "Star Wars KOTOR Remake Game Pass'e Gelecek mi? Açıklama Yapıldı - Tamindir",
+   "kaynak": "Tamindir",
+   "kademe": 2,
+   "tarih_tsi": "23.12 15:56",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOOGdBYWhCTzFlNmhoZ2N2VS1CeXpoTVFtRFdaM2hTVWNucXRPc2FMZHFFX09aY2FhYVJ1UF9CNmJsN0ZXWTQ1eXV1T0w5aWRmTUhGTzliS2s0MG40WkNiam5ZSkw3RGFQRlRtWEFHWnhGSUdTVFZtVC1mSktpSGhtTTFSTkNqai1IWmc?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-xbox",
+   "_ts": 1798030560.0,
+   "ilk_gorulme": "2026-12-23T15:23:17.470967+00:00"
+  },
+  {
+   "id": "400b33c0cdec57b6",
+   "oyun": "GTA6",
+   "baslik": "GTA 6 için büyük sürpriz: Yeni bir genişleme paketi geliyor! - Teknoloji Turu",
+   "kaynak": "Teknoloji Turu",
+   "kademe": 2,
+   "tarih_tsi": "23.12 15:52",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWmdUSTZFeVBNVHlJbjhKeDRmUWFaVzE0RGxfRURxb3l3QXhpbXh1Z3ZUQWdVQ05RSW5DSUtYTkRYdElmblJidVNpb2JKclk3ZGJIaFdDX3FpVWlBX3pBVE1XS2RERDlUcWhaNk5MMzZQVUJhQ0c4Y28zck5YM3F3WFZqaEpkQkktYlBwcHlMVTBlaE8zZ04zTXNSa3FKQk94R3c?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-gta6",
+   "_ts": 1798030351.0,
+   "ilk_gorulme": "2026-12-23T15:23:17.470967+00:00"
+  },
+  {
+   "id": "dbc019e674fef36b",
+   "oyun": "LOL",
+   "baslik": "Arkadaşlarla Oynanacak En İyi Ücretsiz Online Mobil Oyunlar - Turkmmo",
+   "kaynak": "Turkmmo",
+   "kademe": 2,
+   "tarih_tsi": "23.12 15:30",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQa2FhYTQ3RnJWTVRrYTNYajZQcVBaZUo0MVU3ZnNfcmxWQ0dwam9scEZkUk45cU1lUHBlSnVXZHpucGNzN0R3ZmQ3NUhabjBjN2poSlBTZTY2MFdJU1dYYThzS0M2WTBpbDNSZXYyemhrR1E0VXg1N01UcEwtSEhxczlZQllTYTFEdERtRGlOSdIBlAFBVV95cUxPWkpxSWxOR3BRZ0txbE11TTVkbEotZ3dLV2k5R2V5c3p6Zy16bUd1bFJqOEROVFM2UGprXzYyRTE2MDVkNHc1eVJZZms0eW1lWDZPM01sZFZtQk9MS1FJdG5NRUNlbkllanp2cWJIQzFPTHNFS1RoSzJ5NnotSU9ES1R0elhfXzQ0V3Y3djBtSWRlNUxw?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-lol",
+   "_ts": 1798029000.0,
+   "ilk_gorulme": "2026-12-23T15:23:17.470967+00:00"
+  },
+  {
+   "id": "1f9106217faaef38",
+   "oyun": "GENEL",
+   "baslik": "Başkentli Türk Markası EXVEGA, İki Dünya Şampiyonasının Resmi Partneri Oldu - Bizim Ankara",
+   "kaynak": "Bizim Ankara",
+   "kademe": 2,
+   "tarih_tsi": "23.12 15:22",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTFJkUXk4T25kWkR4cmRhOGNwSGd4WTJBM2VBX3o4bWZoYmtCX284WEM1R1hpbGkxRlRUTzlRdFJhNnRuVWZpM3RYbUZfbVBtUW44aURMd0VHVWJlbkh3NHZjdHNPZ2x2Q0FKaFN1d3NIZEI1dHJXVmRwSjQzQXZCYld3d2FPc2w1UGlTbThwQVdMSzhvUzkwLVhNQS1QRnZvam1DZFNLQWs?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-tr-espor",
+   "_ts": 1798028520.0,
+   "ilk_gorulme": "2026-12-23T15:23:17.470967+00:00"
+  },
+  {
+   "id": "7fc3e0022b15738b",
+   "oyun": "PS",
+   "baslik": "PlayStation’ın yılbaşı sorusu ters tepti: Tepki yağınca paylaşım silindi - Technopat",
+   "kaynak": "Technopat",
+   "kademe": 2,
+   "tarih_tsi": "23.12 15:17",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NQ01QT2dlWlN5bW9halh6YmpBSHhRYjd6N3Y5ZU1Sc3pjM1BsREhBNHFtZlgxZ2JfZmpGX19UdWRoTmxwdVJoWHpzVV8yalZuYXE1M3FPMThaeE1OOFlXT1c3aHhhRmlrSTl5bHo0VV9NaUtEUWfSAXtBVV95cUxPcmtDQmIyT245V0VkU3MxOWd6djJjcFd0N3hlUWZMVnd4YTFybGpqRzl1ZDdzdm1Ua3RacWtMMEpYbFp1d1F2djUtU1JmZC1PczFVNG9fX3BJeGNPRGQtcEQzZG4xR1FycWRmVEZSMmtmU3JZSWFfTFRqVWs?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-ps",
+   "_ts": 1798028246.0,
+   "ilk_gorulme": "2026-12-23T15:23:17.470967+00:00"
   },
   {
    "id": "c64540ecc828c1c8",
@@ -78,6 +234,19 @@
    "kaynak_id": "gn-tr-espor",
    "_ts": 1798024560.0,
    "ilk_gorulme": "2026-12-23T12:18:15.753439+00:00"
+  },
+  {
+   "id": "c7a67bfc5212f647",
+   "oyun": "GENEL",
+   "baslik": "DNK – LUNTIKI - Canlı Sonuç - Sofascore",
+   "kaynak": "Sofascore",
+   "kademe": 2,
+   "tarih_tsi": "23.12 13:30",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9mRC11WHV0LW1kQ3JvUmZrSm1hWUVGOTRTLXZIOTZ1aWprREdheTF4RFY0b2Q3Um43VHBKaXAtZDFCbzZwblduQm0tb3RFdDlhZ0piTjhjT1lFZ1BleUo2dEZYSHZ5Z3lWc19fUUQ0SnZkQQ?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-tr-espor",
+   "_ts": 1798021806.0,
+   "ilk_gorulme": "2026-12-23T15:23:17.470967+00:00"
   },
   {
    "id": "380a5c6fd7ba58f6",
@@ -143,6 +312,19 @@
    "kaynak_id": "gn-ps",
    "_ts": 1798012938.0,
    "ilk_gorulme": "2026-12-23T10:53:18.214374+00:00"
+  },
+  {
+   "id": "ac8b6775188ff4d0",
+   "oyun": "PS",
+   "baslik": "PlayStation Oyuncuları, 31 Aralık'ta Sekiz Oyuna Veda Ediyor - Turkmmo",
+   "kaynak": "Turkmmo",
+   "kademe": 2,
+   "tarih_tsi": "23.12 10:55",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWVUyMndkUnNHejFVdS1LT1lsSnJreDlndV80WHM0WFMzTVZ5dmdLN2JDQllMLTNKUUdXQVlKZG9xLXpCTnRqbFV0NWdnRWNOdVdiUXF3SVR5VnJoMVVVdGp5bmVpbWlXVW9lc09VOXowbDAzbHBBOXJScGw2ajhLbEdLcl9qZEtlVDFJVzVXWUFEZXpBUWRoVnctbVFJYWc0ZkpkTlpDaDl6MjZp0gGyAUFVX3lxTE9zZVpmbkwyeUNHdVRWU1ZRX0JZNlR6c2tLRWNDMWs1ckNGZE5URld4NU9IMWNEM2NqZ3RvR1liaDJQUGZnekNyNGJrUEFyREFoTzJVbVVMQ1pJeXZkU19PWHpsTllya0VTMWMwYXQza05Va21ZSVJESjh1Wld2dmNfV1B5Qnl6NUFxVWxZaTBOX2Vjcmc3MFN6b1RDYlNYNGllTklfcFZRUXBsS3pUVkRNekE?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-ps",
+   "_ts": 1798012527.0,
+   "ilk_gorulme": "2026-12-23T15:23:17.470967+00:00"
   },
   {
    "id": "e6591bf547e288b1",
@@ -223,6 +405,19 @@
    "ilk_gorulme": "2026-12-23T10:53:18.214374+00:00"
   },
   {
+   "id": "f4a5d3aaa0eb075d",
+   "oyun": "VAL",
+   "baslik": "UK & Ireland Circuit 2026: Christmas Clash - Valorant - İzleyici, Genel Bakış, Ödül Havuzu - Esports Charts",
+   "kaynak": "Esports Charts",
+   "kademe": 2,
+   "tarih_tsi": "23.12 05:48",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYTlvUkhiUGZ6RGtiUmtvb05PYjVqU3dkZGpWTk5Yb1prN0ItTEVVSU1MU0FkMnh0UVQwalZhU19RS0djZndKUVJZY1Y3OWJ5UGRkaFdLVkZfSjJVbjNFLS1ha3ZzQU4yWHZDaGdBaWNZN0NHUUNnTEx1dm9xbWFfSDZhV29xWlAzcjlPSQ?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-cs2",
+   "_ts": 1797994111.0,
+   "ilk_gorulme": "2026-12-23T15:23:17.470967+00:00"
+  },
+  {
    "id": "aadbd9a1e913a306",
    "oyun": "PS",
    "baslik": "S.T.A.L.K.E.R. 2’ye PS5’te resmî mod desteği eklendi - Nirvana Haber",
@@ -288,6 +483,19 @@
    "ilk_gorulme": "2026-12-23T05:23:22.992809+00:00"
   },
   {
+   "id": "515bc3829a1acf18",
+   "oyun": "GENEL",
+   "baslik": "Yerli espor ekipman markası EXVEGA iki dünya şampiyonasında - Dosya Haber",
+   "kaynak": "Dosya Haber",
+   "kademe": 2,
+   "tarih_tsi": "22.12 23:31",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUFVqSmN0R04xYkxfVmxKVC1TdEVMLTRQRFd3MkdCTi13NXlaNUd1ZGNMdGFfUS1PcjlZdlJRYURRNFFBeGNNSVM0XzBMZExwTWl1STN0aXlqT0oyNWsxa2RwZ01Ya2lVOURwRmJPQkYxXzFDUHhyb1lub0I3NE5DWnlHNWJTQkxhTWloTVJGUTRCVmxrYmxpVmVzdndoOUk?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-tr-espor",
+   "_ts": 1797971517.0,
+   "ilk_gorulme": "2026-12-23T15:23:17.470967+00:00"
+  },
+  {
    "id": "6fe61115af0a9b94",
    "oyun": "CS2",
    "baslik": "Peace Festival 2026 - Apex - İzleyici, Genel Bakış, Ödül Havuzu - Esports Charts",
@@ -299,6 +507,19 @@
    "kaynak_id": "gn-cs2",
    "_ts": 1797967183.0,
    "ilk_gorulme": "2026-12-23T10:53:18.214374+00:00"
+  },
+  {
+   "id": "deb32855cae4cf21",
+   "oyun": "GENEL",
+   "baslik": "Sezon Sonunda Sözleşmesi Bitecek 16 Futbolcu - Spor Depor",
+   "kaynak": "Spor Depor",
+   "kademe": 2,
+   "tarih_tsi": "22.12 20:29",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOUtYQm5tVTZqb3duNnNiSUotS2MzZm01cHU2NnZybDNldVJENmNfMzBhWlE5LU9vVTA4ZTFxZ2ZDWE9XMmRWQmVRUGpRVTV1NnFQWm1kQmhpMTZ0a2ttUGRmZWE0QjhCM2Z2TlRCNWVyTnNzakgtZ2twYkVfc1pNVWhRX2FLNnRBWEE?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-tr-espor",
+   "_ts": 1797960540.0,
+   "ilk_gorulme": "2026-12-23T15:23:17.470967+00:00"
   },
   {
    "id": "85eda279a0929721",
@@ -366,6 +587,19 @@
    "ilk_gorulme": "2026-12-23T05:23:22.992809+00:00"
   },
   {
+   "id": "31b8530bb8906aaa",
+   "oyun": "GENEL",
+   "baslik": "Alexander Nübel, Süper Lig Hakkında Konuştu - Spor Depor",
+   "kaynak": "Spor Depor",
+   "kademe": 2,
+   "tarih_tsi": "22.12 18:20",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZEtrby1lYnpqM0haaDZyRjYzbGdEcGJ4dTB5YVlITVA2UDFWRlFMaWJTVVY3NjJEdndTX05JWU03NVEwVGFuTV90WWs4cGUxai1wLW5UeGJCSHN3dHVIcnU3a0hpc2NreW1mSnBBV0JyNFc0MDRrWU43QUdrY2h2aDFfMVphbmc?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-tr-espor",
+   "_ts": 1797952800.0,
+   "ilk_gorulme": "2026-12-23T15:23:17.470967+00:00"
+  },
+  {
    "id": "57590827b1f72b07",
    "oyun": "GENEL",
    "baslik": "EPL World Series: Southeast Asia Season 1 - MLBB - İzleyici, Genel Bakış, Ödül Havuzu - Esports Charts",
@@ -377,6 +611,19 @@
    "kaynak_id": "gn-tr-espor",
    "_ts": 1797952198.0,
    "ilk_gorulme": "2026-12-23T05:23:22.992809+00:00"
+  },
+  {
+   "id": "edfeeb15a74e9d12",
+   "oyun": "XBOX",
+   "baslik": "Roblox çöktü mü, 22 Aralık Salı Roblox sorun mu var? - Haberler",
+   "kaynak": "Haberler",
+   "kademe": 2,
+   "tarih_tsi": "22.12 17:43",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaWR2YTcxT1JpMTkzM0NtVHJrTGplRTB4NzVHR1hKTUlmQmotMnZJX05ZS2NjRjFJSC1ZZE13M0Noc09NeWxETFYtVlI2Q24wZkRYb1lfbzVWUWU4bFhpeWxKUkN3SHFXZ09TVFE5UHZ6WThrMHMzYW5FTWl4bVUxTkRSX2FGNHUwb01lc0l0NG9iV3lZZm5PQTlRay1hRlHSAZwBQVVfeXFMT1p3cmlGWG1KM0ZoUGFFZmRGWk1GTUhfRlZCOVBiMW9sZ2oydHp1RFJ2VnJUN1hWZDI4N09FY0Q1VnZqN1BqY0xGRVVkY3NnVHdPRW83X2VpdDVwZVVfcjdleDVZLU9uSDQwZk1YbVhqQWNqVWZoYVpGUy1Rb01tdzVMeUk3MEN2M19BeDV4c1cyQXdhbktQeTFGUjVR?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-xbox",
+   "_ts": 1797950593.0,
+   "ilk_gorulme": "2026-12-23T15:23:17.470967+00:00"
   },
   {
    "id": "ff83724bd93d281f",
