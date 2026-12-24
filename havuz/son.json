@@ -1,6 +1,19 @@
 {
- "olusturma": "2026-12-24T10:53:04.023881+00:00",
+ "olusturma": "2026-12-24T12:26:38.385356+00:00",
  "haberler": [
+  {
+   "id": "e4d189a038d3749f",
+   "oyun": "GENEL",
+   "baslik": "ERKAN AYDIN O KOLTUĞU DAHA FAZLA MEŞGUL ETME, İSTİFA ET! - bursa tv",
+   "kaynak": "bursa tv",
+   "kademe": 2,
+   "tarih_tsi": "24.12 14:35",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWnVqVXRXNUtXU2c0THdieXMyVXVoRkxhcEtrOEhrNFNuNjJUckVkR25BbVhVQ0czM2tTTERXdWVhMFUxT1pkQUJsS2l3dEZiR1pXZGk1Zk5QRDJrazBhODhsOGlSUC12ZS1RM3o4SHJ2Ym1QdTRTb0dOdnJKZlpQNjVrMF9IS0Fo?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-tr-espor",
+   "_ts": 1798112100.0,
+   "ilk_gorulme": "2026-12-24T12:26:38.385356+00:00"
+  },
   {
    "id": "6dcdf061fd17e7a2",
    "oyun": "GTA6",
@@ -65,6 +78,19 @@
    "kaynak_id": "gn-tr-espor",
    "_ts": 1798101799.0,
    "ilk_gorulme": "2026-12-24T10:53:04.023881+00:00"
+  },
+  {
+   "id": "415f182d253e6d88",
+   "oyun": "GTA6",
+   "baslik": "Red Dead Redemption 3 İçin İddialı Açıklama: GTA 6'yı Geçecek - Turkmmo",
+   "kaynak": "Turkmmo",
+   "kademe": 2,
+   "tarih_tsi": "24.12 11:25",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3pnOVFUM3NqOWtmVkRvNHJjVUdrVVZxUlNHY1NPYVRVN0lhS0E3UTZJRGZrRWlKeWxHdTRTZDhRX1o5RzJPZ2k4S1R0TzA3Uk5vUk5rdlVoT01na0gyYUw0LUZjeXN2UnVSLTFFTDRZSllzWEh2ZzgzdV8yRGtERWN6dV90LWlzT0ZCVFYzQnJFRjBjZUpMS245enhRSk1lTXBZRk96aTV5UVJnSHdLTVNnNUV6d2Z0SUxjQUhWLXTSAcYBQVVfeXFMTW9pZlkxTks2Y2gxU3V0cDVNTmU1c05tT1Z0dlVjTF95QzlmRWZueF82RnNCektmUDlGU0lhUkZOSnplTTBoVGh5Qk01U3BGTEk4TmxQanMxX1k0Zk9MLV9jOUgzdmVWMHVqbE9yYi0wb2l3MVhOX0pkU0dQMkVadGd0R1VDWVRKWFY1ckt1X2NaV1VmRG0xWmtvT0JMTXl6ZFd5ZV9HM3FWZVE2cy1aN1BTVmx2blFUS3RKeG4yOEthUnNhcmpR?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-gta6",
+   "_ts": 1798100753.0,
+   "ilk_gorulme": "2026-12-24T12:26:38.385356+00:00"
   },
   {
    "id": "48d17207c37eb8c4",
@@ -247,6 +273,32 @@
    "kaynak_id": "gn-xbox",
    "_ts": 1798024800.0,
    "ilk_gorulme": "2026-12-24T05:23:11.151782+00:00"
+  },
+  {
+   "id": "a719409330defa89",
+   "oyun": "GTA6",
+   "baslik": "GTA 6, Gebelik Testinin Ekranına Taşındı - NuvemMag",
+   "kaynak": "NuvemMag",
+   "kademe": 2,
+   "tarih_tsi": "23.12 14:15",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBiWmZiLW5fUzFITkdkV2JtUmpCZ054ZlVNUklvUjhKZnFubkFuQ0E3SWw0d0FsbDV2eUdfZEpOdEk1MHlLVXJndjhkTEpzVkV6Zm5wSE43cVJuTFpCek52NXc5SjROT3M5RHR0UA?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-xbox",
+   "_ts": 1798024515.0,
+   "ilk_gorulme": "2026-12-24T12:26:38.385356+00:00"
+  },
+  {
+   "id": "e66db217de14e4f7",
+   "oyun": "GTA6",
+   "baslik": "Minik ekranda GTA 6 deneyimi - DonanımHaber",
+   "kaynak": "DonanımHaber",
+   "kademe": 2,
+   "tarih_tsi": "23.12 11:54",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9QZE9vaTF2YlQ0QldMajdEMkYzSy1wLXpFVzhPeXBlNzM5V2tHZU5CTlMwS2daZ2doSDlYY3VOb0FzcHJmdWItTy1WUUJQQVI1SW0zNmFfYTU4NXVOakxSSHZwM0E1Tmt4RW5QNFF5SFhpQTQ?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-xbox",
+   "_ts": 1798016040.0,
+   "ilk_gorulme": "2026-12-24T12:26:38.385356+00:00"
   },
   {
    "id": "a997f0d9dac595de",
