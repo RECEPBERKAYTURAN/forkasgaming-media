@@ -1,5 +1,5 @@
 {
- "olusturma": "2026-12-25T20:31:40.049136+00:00",
+ "olusturma": "2026-12-25T22:13:42.378043+00:00",
  "haberler": [
   {
    "id": "29298a6d397462b9",
@@ -13,6 +13,45 @@
    "kaynak_id": "epic-ucretsiz",
    "_ts": 1798214400.0,
    "ilk_gorulme": "2026-12-25T20:31:40.049136+00:00"
+  },
+  {
+   "id": "dc72b702b8c7ba8d",
+   "oyun": "PS",
+   "baslik": "Sony PlayStation 5 ve PlayStation 4 Kullanıcılarını Uyarıyor - Merlin'in Kazanı",
+   "kaynak": "Merlin'in Kazanı",
+   "kademe": 2,
+   "tarih_tsi": "26.12 00:59",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb01EeldERnpwNGtqUUZEdzFQVENudEtBb0ZBV2FMUENzOEt3VlJ6Slh1UlNrVEYzUllKOWptdmxRTFZ0eXY1STUzaUtnYW52MXlyaWg5c2JteGlnazF0S0xzTW5penlRNk93YW5hYzlDc20yX1k3NWVDODVXNC1EUjFTSEtnZ0FrOFl5VVJRSmxqRVB4dWNRMFB6Q0xZNG1DNWJlb3VuTQ?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-ps",
+   "_ts": 1798235997.0,
+   "ilk_gorulme": "2026-12-25T22:13:42.378043+00:00"
+  },
+  {
+   "id": "e50dc9c309e7663c",
+   "oyun": "PS",
+   "baslik": "ARMSX2 oyunları doğrudan belleğe yüklüyor - Teknoblog",
+   "kaynak": "Teknoblog",
+   "kademe": 2,
+   "tarih_tsi": "26.12 00:00",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE42RlRfNUlOTGxSM0lVT2lwVWdPYzRYNUVtQmpxOVhTZ0tLM1JKQVZnYTVFOUlCTzNLYmpQd0Q3bGhwNlpLUGdyR0ZrMXBSVHBoYV9sTmNraFpJeElIWjJVM0VtT2N0NEti?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-ps",
+   "_ts": 1798232446.0,
+   "ilk_gorulme": "2026-12-25T22:13:42.378043+00:00"
+  },
+  {
+   "id": "50c7b477f739b288",
+   "oyun": "XBOX",
+   "baslik": "XBOX Series S donanımıyla çalışan el konsolu projesi - Technopat",
+   "kaynak": "Technopat",
+   "kademe": 2,
+   "tarih_tsi": "25.12 23:23",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQV0c5SHRIYnFYMTQ4aVRIUExRdGVjS09YbmR5SE5QNnVxaXNlaTVIOVBRcTA2M3hRZWJYdmRnTkU2VUJCSUxPVEY0elJGTzlpdElldTZNaTYzVEFDdXhpdHBtTG5lWUVpb2lIRmpwdjJ1Q0tncW9QVElMUEw0VE9kdGZtd01WbGR0NjFSX1VwQmhiOVNpUmF5YUljTkprWldzVHlFRlJtWms?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-xbox",
+   "_ts": 1798230188.0,
+   "ilk_gorulme": "2026-12-25T22:13:42.378043+00:00"
   },
   {
    "id": "783fadbf4baaddbb",
@@ -249,6 +288,19 @@
    "ilk_gorulme": "2026-12-25T20:31:40.049136+00:00"
   },
   {
+   "id": "bdb0c7c903e7d4dc",
+   "oyun": "GENEL",
+   "baslik": "Karabük’te Nöbetçi Eczaneler Belli Oldu! - Bölgenin Sesi Gazetesi",
+   "kaynak": "Bölgenin Sesi Gazetesi",
+   "kademe": 2,
+   "tarih_tsi": "25.12 17:02",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNc0JpZTNqb194NjBmbFVJbk54TnRLVzlwQkNvVUJ1UnlGQy10VzJnRXl0TzNyazNFWUhwWFdzeW5JakcxUXRuTVJ6NVBtMEVHQmpTdk4zWkg4MGVXa1ptanBUNFNaTVNEcU96QTEycnpxaGJFeTRfZndSU3lwNGF3SGZMUQ?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-tr-espor",
+   "_ts": 1798207341.0,
+   "ilk_gorulme": "2026-12-25T22:13:42.378043+00:00"
+  },
+  {
    "id": "ddf12562770e25b9",
    "oyun": "GENEL",
    "baslik": "Şanlıurfa’dan e-spor hamlesi! MERDER’den bölgede bir ilk - Gazete İpekyol",
@@ -273,6 +325,19 @@
    "kaynak_id": "gn-tr-espor",
    "_ts": 1798206000.0,
    "ilk_gorulme": "2026-12-25T20:31:40.049136+00:00"
+  },
+  {
+   "id": "7902aff99d52b570",
+   "oyun": "XBOX",
+   "baslik": "Playground Games, oyunları parçalamayı seven oyuncular için Fable’ı “tüm kusurlarıyla birlikte” geliştirdi - EGW.News",
+   "kaynak": "EGW.News",
+   "kademe": 2,
+   "tarih_tsi": "25.12 16:20",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdVhCSmZQZ1NHRmsybW83TG0xNEF3NWpsNjdmNk9GY19NdnNCTlJXZm5wbzI5T2FlWDJTZGQtdnZuUmJfLU5tQXVXM1hjTWpjY1drN1FzNzVHWHowUVhERi1wLWJvYndLbzNiZUdyc01XUkJaNDhTTUpyUElWMmh2OHdvMm4wb256dmN2blJFbVMtWEcwajg1VlA3ckdra3c?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-xbox",
+   "_ts": 1798204849.0,
+   "ilk_gorulme": "2026-12-25T22:13:42.378043+00:00"
   },
   {
    "id": "6b9d935aa722b46e",
@@ -715,71 +780,6 @@
    "kaynak_id": "gn-tr-espor",
    "_ts": 1798181838.0,
    "ilk_gorulme": "2026-12-25T20:31:40.049136+00:00"
-  },
-  {
-   "id": "18cdf90de400a1ec",
-   "oyun": "COD",
-   "baslik": "2026'nın En Çok İzlenen Oyun Fragmanları Açıklandı - Merlin'in Kazanı",
-   "kaynak": "Merlin'in Kazanı",
-   "kademe": 2,
-   "tarih_tsi": "25.12 09:54",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRnBSMXVPM3Yxc1U2bWJQYTRWVEt5OUIyNExaeEJ0TW5vSEJPSEk5SFlNeElPODA5N2gxQm1JRWQwZm1yVzgyWjQxa0s2Zm9XVGEyaVdlMkE0bTNBU0dJazVVZTFNV0VBajNqWXFhYnBpVjZkbWdROHA0SWNwUml2VlFhai1CQ1ptMU1TWA?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-cod",
-   "_ts": 1798181676.0,
-   "ilk_gorulme": "2026-12-25T10:53:12.084476+00:00"
-  },
-  {
-   "id": "8e8b73b22bd974e6",
-   "oyun": "XBOX",
-   "baslik": "Steam'de 2026'nın en çok kazananları belli oldu - ShiftDelete.Net",
-   "kaynak": "ShiftDelete.Net",
-   "kademe": 2,
-   "tarih_tsi": "25.12 09:18",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55c2oxaXcwR0lBdlZpU3Q5WFkzUEUxU0Y4c0F4eTVITFNycllKMVlpOVNEODBJXzEtX3BHX2pMWEprb1hBTVVTa29PUmpvUG0xVXB2YzZjWlZNSS1PekJzei1WQi13SURU?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-xbox",
-   "_ts": 1798179490.0,
-   "ilk_gorulme": "2026-12-25T10:53:12.084476+00:00"
-  },
-  {
-   "id": "c4197d30a54c7afc",
-   "oyun": "PS",
-   "baslik": "Sony, PlayStation 5 kontrolcüsünü yeniliyor: Gözler analog çubuklarda - Ege Telgraf",
-   "kaynak": "Ege Telgraf",
-   "kademe": 2,
-   "tarih_tsi": "25.12 06:45",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbEFQbVpxQmtDbWVQN2FvQVJYUHZpbzUwUi1WUmZmcWUzQUxEa25nNmU4NXJrMC1lYk50ZnllV2VzbGF3XzQ5M2NseWc5Ukdtd3F6bXNXVXpfV05YYU9yZElWWEpKUUdxSFpTd0lCQ2JIb3NrTTlDdDJWdFhTTjRpbEs2Z0xXaXNBNVM0R2tfQ1J1dTVJT0RKMVln?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-ps",
-   "_ts": 1798170300.0,
-   "ilk_gorulme": "2026-12-25T10:53:12.084476+00:00"
-  },
-  {
-   "id": "b4f3df39cb9408af",
-   "oyun": "PS",
-   "baslik": "PlayStation 5, Windows 11 Bilgisayara Dönüştürüldü - Merlin'in Kazanı",
-   "kaynak": "Merlin'in Kazanı",
-   "kademe": 2,
-   "tarih_tsi": "25.12 05:59",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPLVhzREpmN1NOdk5YaExmeXNWWldNcy1DNTFsU1FITmM4dmc4bWR0Y3RLbENqTDBENmtaREM5dTFTZmVjcDJmenZpbWVQUHNfN013Ukc3UkROUkVSRVdybHBJT0FxNGRSNHRFMHNsd3E2dU5VXzhkeHdtWlZlVHF3VEdoTE9raHJ6LVNHZzMxT2Y2RXJoTjl4akUzMHYyZw?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-ps",
-   "_ts": 1798167554.0,
-   "ilk_gorulme": "2026-12-25T12:12:05.600709+00:00"
-  },
-  {
-   "id": "6f57d778b0fa3564",
-   "oyun": "PS",
-   "baslik": "14 Yıllık PlayStation Oyunu Twisted Metal Sonunda PC'ye Geldi - Merlin'in Kazanı",
-   "kaynak": "Merlin'in Kazanı",
-   "kademe": 2,
-   "tarih_tsi": "25.12 05:59",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaG1BQ004NS1kblNWb0t0RzlXN0xqeFNLTllzb1QyY1d0dmQ2ZzVBMUxnVm16dERkNk5lb25ldGFUVXozVndoeGFDeFJfQ2RlX0p0V3M5RFBtNG1rZTdQdkhtTXEyNzIycW9DVzdTWDZIWWtLbHF5UWlUaUZpS21GQVh1WlJIN1E0LWRjc3U4Zk00YjdZdkpFWnI1Z0xaeEhFSmtZdmtiaUo?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-ps",
-   "_ts": 1798167554.0,
-   "ilk_gorulme": "2026-12-25T12:12:05.600709+00:00"
   }
  ]
 }
