@@ -204,5 +204,29 @@
   "sorgu": "(Xbox OR \"Game Pass\") when:2d",
   "oyun": "XBOX",
   "kademe": 2
+ },
+ {
+  "id": "supercell-bs",
+  "ad": "Brawl Stars blogu (resmi)",
+  "tip": "supercell_blog",
+  "url": "https://supercell.com/brawlstars/en/blog/",
+  "oyun": "BS",
+  "kademe": 1
+ },
+ {
+  "id": "supercell-cr",
+  "ad": "Clash Royale blogu (resmi)",
+  "tip": "supercell_blog",
+  "url": "https://supercell.com/en/games/clashroyale/blog/",
+  "oyun": "CLASH",
+  "kademe": 1
+ },
+ {
+  "id": "supercell-coc",
+  "ad": "Clash of Clans blogu (resmi)",
+  "tip": "supercell_blog",
+  "url": "https://supercell.com/en/games/clashofclans/blog/",
+  "oyun": "CLASH",
+  "kademe": 1
  }
 ]

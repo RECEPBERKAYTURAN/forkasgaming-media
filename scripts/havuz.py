@@ -16,7 +16,7 @@ import sys
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from urllib.parse import quote_plus
+from urllib.parse import quote_plus, urljoin
 
 import requests
 
@@ -35,6 +35,8 @@ SEEN_DAYS = 10
 WINDOW_HOURS = 30  # bundan eski haberler havuza girmez
 
 OYUN_ANAHTAR = {
+    "BS": ["brawl stars"],
+    "CLASH": ["clash royale", "clash of clans"],
     "RMT": ["rematch", "sloclap"],  # önce: "Major Rematch Championship" CS2 sayılmasın
     "BF6": ["battlefield", "redsec"],  # CS2'den önce: "major" kelimesi karışmasın
     "COD": ["call of duty", "warzone", "modern warfare", "black ops", "cdl ", "cod league"],  # CS2'den önce: "CDL Major"
@@ -177,7 +179,19 @@ def gamerpower(src):
     return out
 
 
-OKUYUCU = {"rss": rss, "google_news": google_news, "steam_news": steam_news,
+def supercell_blog(src):
+    """Supercell bloglarında RSS yok; liste sayfasının içindeki yazı verisi (başlık, bağlantı, tarih) okunur."""
+    r = requests.get(src["url"], headers=UA, timeout=25)
+    r.raise_for_status()
+    veri = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', r.content.decode("utf-8"), re.S)
+    if not veri:  # sayfa düzeni değişirse sessizce boş kalmasın, hata sayacı işlesin
+        raise ValueError("sayfada yazı verisi bulunamadı")
+    return [{"baslik": clean(a["title"]), "link": urljoin(src["url"], a["linkUrl"]),
+             "tarih": parse_date(a["publishDate"]), "kaynak_adi": None}
+            for a in json.loads(veri.group(1))["props"]["pageProps"]["articles"]]
+
+
+OKUYUCU = {"rss": rss, "supercell_blog": supercell_blog, "google_news": google_news, "steam_news": steam_news,
            "epic_free": epic_free, "gamerpower": gamerpower}
 
 
