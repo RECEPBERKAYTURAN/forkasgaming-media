@@ -531,5 +531,44 @@
   "kaynak_id": "gn-xbox",
   "_ts": 1798275249.0,
   "ilk_gorulme": "2026-12-26T10:53:26.253461+00:00"
+ },
+ {
+  "id": "5eb87bdd48b2b651",
+  "oyun": "GENEL",
+  "baslik": "Şanlıurfa'da Kaldırıma Yığılan Vatandaşın Yardımına Zabıta Koştu - Şanlıurfa Olay",
+  "kaynak": "Şanlıurfa Olay",
+  "kademe": 2,
+  "tarih_tsi": "26.12 09:52",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQX2hoNHg2TUZIdHpsNWFWeThfRG9acnVaOVV0X3NSVmhZSkU5dGZTcjNpTnV2ZUVKQ3VzMlo2ZUxSQ05jX3JneGtxZmlVV0lKSVMzeTJUbnhiX2pJdE9oalNwVTFpY3JnS2swdG5LcFJ1SENSQzBqYTZMZjlreldRVUE1UlZXLW5BdkZtTkNxSnhPY00yT1ZSZmVudm10X3dHSGc1VXdsQkVMeUF10gGyAUFVX3lxTE5XT1B1ZUw5YWhhQWxzeFJnVldnVXVsOG1SUVpPS0VMRXFDY09XNFpfRUg2SHlNS0dKckhTUEJfa3BMNWlSNURFUkEwVFFlU2JlNVR4OEZZSktrb2xsb3JqcFRzOUE3WWRNNmliZnhZYTU1ekpQemdueTBwNWxrbjh6aGktMEdqRFpuaUJyR3R0WE9OVHI4c3Y5QWh0SGg4QTlUXzZIT1Uwd0hCZW5TVlp0Rmc?oc=5",
+  "bitis": null,
+  "kaynak_id": "gn-tr-espor",
+  "_ts": 1798267920.0,
+  "ilk_gorulme": "2026-12-26T11:41:10.809530+00:00"
+ },
+ {
+  "id": "86325b58d096a33b",
+  "oyun": "LOL",
+  "baslik": "Mete Gazoz Okçuluk Becerilerini Oyun Dünyasıyla Birleştirdi - Başak Gazetesi",
+  "kaynak": "Başak Gazetesi",
+  "kademe": 2,
+  "tarih_tsi": "25.12 13:23",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTU5CZXJMM1VrWHYwOEtQQ1dRSWhXUkczTWpCYkRRZWJ4N05zMnh1dTl3Y2lqei10UEpuZG0tdDJpZkpRYXlYY09jMm5GbXkzaWFXeGkxSnByS3BVV3ZNS3UtczJPVVZXaTczakZoNFZMQTNfX1drSklwMGNzZ3ZSXzd0T1FPUlB1MTVGdGZDNEw3OGhnbWh2bVpiV2xQeknSAaQBQVVfeXFMTUZNeWgyRlFydXBJcU9VS3FBa1BnbDljR3E1bE03cHJTSWNqZTdoNnZtMUFHWWFQSnZTUXd1M0VQRjhyYTFmMzdkY3R4Z1dOZDJ6QzJ1QWlhaURzdVlQVzFoWDBxZFdxVGlqTFZHMWR2ajNULTNUOVJvZm1KVFRodE9NN1dBOFR2RDJEcFoxaEg1Ym5YVkJhZVhqZGY2Y0R4dDIwVGQ?oc=5",
+  "bitis": null,
+  "kaynak_id": "gn-lol",
+  "_ts": 1798194199.0,
+  "ilk_gorulme": "2026-12-26T11:41:10.809530+00:00"
+ },
+ {
+  "id": "907db33fae6801e9",
+  "oyun": "PS",
+  "baslik": "PlayStation Portal'da Steam dönemi başladı! İşte dikkat çeken gelişme - Ege Telgraf",
+  "kaynak": "Ege Telgraf",
+  "kademe": 2,
+  "tarih_tsi": "26.12 14:24",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZWxMbVl4cW5MLVVLRUpBMHhic0lOU1Ffalh1Mng1Rk1xdWJyWS1LTlBQejhJNVl4OWN4elZhY2NvcU5wWGFaS202eFFhb2pzM3BONVZadm5PRWhCc2JYMVN6bE9vQnB5OHgzU2Q1b1ByS0RCZmJqaVVqVUFWU3YzcXBpQlZTbEhYeTc1SkZEcDFMWnZ5Yld2VGNR?oc=5",
+  "bitis": null,
+  "kaynak_id": "gn-ps",
+  "_ts": 1798284240.0,
+  "ilk_gorulme": "2026-12-26T11:41:10.809530+00:00"
  }
 ]
