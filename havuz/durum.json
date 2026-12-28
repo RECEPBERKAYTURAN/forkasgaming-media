@@ -5,7 +5,7 @@
   "son_adet": 0,
   "toplam_yeni": 12,
   "son_hata": null,
-  "son_calisma": "2026-12-28T05:23:23.576841+00:00"
+  "son_calisma": "2026-12-28T10:53:16.823275+00:00"
  },
  "gamerpower-steam": {
   "aktif": true,
@@ -13,7 +13,7 @@
   "son_adet": 0,
   "toplam_yeni": 5,
   "son_hata": null,
-  "son_calisma": "2026-12-28T05:23:23.576841+00:00"
+  "son_calisma": "2026-12-28T10:53:16.823275+00:00"
  },
  "steam-cs2": {
   "aktif": true,
@@ -21,7 +21,7 @@
   "son_adet": 0,
   "toplam_yeni": 3,
   "son_hata": null,
-  "son_calisma": "2026-12-28T05:23:23.576841+00:00"
+  "son_calisma": "2026-12-28T10:53:16.823275+00:00"
  },
  "steam-pubg": {
   "aktif": true,
@@ -29,111 +29,111 @@
   "son_adet": 0,
   "toplam_yeni": 4,
   "son_hata": null,
-  "son_calisma": "2026-12-28T05:23:23.576841+00:00"
+  "son_calisma": "2026-12-28T10:53:16.823275+00:00"
  },
  "hltv-rss": {
   "aktif": true,
   "hata_serisi": 0,
-  "son_adet": 0,
-  "toplam_yeni": 89,
+  "son_adet": 1,
+  "toplam_yeni": 90,
   "son_hata": null,
-  "son_calisma": "2026-12-28T05:23:23.576841+00:00"
+  "son_calisma": "2026-12-28T10:53:16.823275+00:00"
  },
  "gn-tr-espor": {
   "aktif": true,
-  "hata_serisi": 1,
-  "son_adet": 7,
-  "toplam_yeni": 314,
-  "son_hata": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=espor+OR+e-spor+when%3A2d&hl=tr&gl=TR&ceid=TR:tr",
-  "son_calisma": "2026-12-27T19:41:11.210165+00:00"
+  "hata_serisi": 0,
+  "son_adet": 10,
+  "toplam_yeni": 324,
+  "son_hata": null,
+  "son_calisma": "2026-12-28T10:53:16.823275+00:00"
  },
  "gn-cs2": {
   "aktif": true,
-  "hata_serisi": 1,
+  "hata_serisi": 0,
   "son_adet": 0,
   "toplam_yeni": 13,
-  "son_hata": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=CS2+%28Major+OR+IEM+OR+BLAST+OR+PGL+OR+transfer%29+when%3A2d&hl=tr&gl=TR&ceid=TR:tr",
-  "son_calisma": "2026-12-27T19:41:11.210165+00:00"
+  "son_hata": null,
+  "son_calisma": "2026-12-28T10:53:16.823275+00:00"
  },
  "gn-val": {
   "aktif": true,
-  "hata_serisi": 1,
+  "hata_serisi": 0,
   "son_adet": 0,
   "toplam_yeni": 37,
-  "son_hata": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=VALORANT+%28VCT+OR+Masters+OR+Champions+OR+transfer%29+when%3A2d&hl=tr&gl=TR&ceid=TR:tr",
-  "son_calisma": "2026-12-27T19:41:11.210165+00:00"
+  "son_hata": null,
+  "son_calisma": "2026-12-28T10:53:16.823275+00:00"
  },
  "gn-lol": {
   "aktif": true,
-  "hata_serisi": 1,
-  "son_adet": 0,
-  "toplam_yeni": 127,
-  "son_hata": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22League+of+Legends%22+when%3A2d&hl=tr&gl=TR&ceid=TR:tr",
-  "son_calisma": "2026-12-27T19:41:11.210165+00:00"
+  "hata_serisi": 0,
+  "son_adet": 2,
+  "toplam_yeni": 129,
+  "son_hata": null,
+  "son_calisma": "2026-12-28T10:53:16.823275+00:00"
  },
  "gn-pubg": {
   "aktif": true,
-  "hata_serisi": 2,
-  "son_adet": 1,
+  "hata_serisi": 0,
+  "son_adet": 0,
   "toplam_yeni": 43,
-  "son_hata": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22PUBG+Mobile%22+OR+%22PUBG%22+turnuva+OR+esports+when%3A2d&hl=tr&gl=TR&ceid=TR:tr",
-  "son_calisma": "2026-12-27T11:46:50.194979+00:00"
+  "son_hata": null,
+  "son_calisma": "2026-12-28T10:53:16.823275+00:00"
  },
  "gn-fc": {
   "aktif": true,
-  "hata_serisi": 1,
+  "hata_serisi": 0,
   "son_adet": 0,
   "toplam_yeni": 10,
-  "son_hata": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22FC+Pro%22+OR+eChampions+OR+ePremier+OR+%22FC+Pro+Open%22+-Reytingi+when%3A2d&hl=tr&gl=TR&ceid=TR:tr",
-  "son_calisma": "2026-12-27T19:41:11.210165+00:00"
+  "son_hata": null,
+  "son_calisma": "2026-12-28T10:53:16.823275+00:00"
  },
  "gn-gta6": {
   "aktif": true,
-  "hata_serisi": 1,
-  "son_adet": 1,
-  "toplam_yeni": 144,
-  "son_hata": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+Rockstar+when%3A2d&hl=tr&gl=TR&ceid=TR:tr",
-  "son_calisma": "2026-12-27T19:41:11.210165+00:00"
+  "hata_serisi": 0,
+  "son_adet": 6,
+  "toplam_yeni": 150,
+  "son_hata": null,
+  "son_calisma": "2026-12-28T10:53:16.823275+00:00"
  },
  "gn-fc-tr": {
   "aktif": true,
-  "hata_serisi": 1,
+  "hata_serisi": 0,
   "son_adet": 0,
   "toplam_yeni": 3,
-  "son_hata": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22EA+FC%22+espor+OR+TEFL+OR+%22Wings+Cup%22+-Reytingi+when%3A2d&hl=tr&gl=TR&ceid=TR:tr",
-  "son_calisma": "2026-12-27T19:41:11.210165+00:00"
+  "son_hata": null,
+  "son_calisma": "2026-12-28T10:53:16.823275+00:00"
  },
  "gn-yama-val": {
   "aktif": true,
-  "hata_serisi": 1,
+  "hata_serisi": 0,
   "son_adet": 0,
   "toplam_yeni": 0,
-  "son_hata": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=VALORANT+%28%22patch+notes%22+OR+%22yama+notlar%C4%B1%22%29+when%3A3d&hl=tr&gl=TR&ceid=TR:tr",
-  "son_calisma": "2026-12-27T19:41:11.210165+00:00"
+  "son_hata": null,
+  "son_calisma": "2026-12-28T10:53:16.823275+00:00"
  },
  "gn-yama-lol": {
   "aktif": true,
-  "hata_serisi": 1,
+  "hata_serisi": 0,
   "son_adet": 0,
   "toplam_yeni": 0,
-  "son_hata": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22League+of+Legends%22+%28%22patch+notes%22+OR+%22yama+notlar%C4%B1%22%29+when%3A3d&hl=tr&gl=TR&ceid=TR:tr",
-  "son_calisma": "2026-12-27T19:41:11.210165+00:00"
+  "son_hata": null,
+  "son_calisma": "2026-12-28T10:53:16.823275+00:00"
  },
  "gn-yama-fc": {
   "aktif": true,
-  "hata_serisi": 1,
+  "hata_serisi": 0,
   "son_adet": 0,
   "toplam_yeni": 0,
-  "son_hata": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22FC+27%22+%28%22Title+Update%22+OR+%22Pitch+Notes%22+OR+%22patch+notes%22+OR+g%C3%BCncelleme%29+-Reytingi+when%3A3",
-  "son_calisma": "2026-12-27T19:41:11.210165+00:00"
+  "son_hata": null,
+  "son_calisma": "2026-12-28T10:53:16.823275+00:00"
  },
  "gn-yama-pubgm": {
   "aktif": true,
-  "hata_serisi": 1,
-  "son_adet": 3,
+  "hata_serisi": 0,
+  "son_adet": 0,
   "toplam_yeni": 18,
-  "son_hata": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22PUBG+Mobile%22+%28update+OR+%22patch+notes%22+OR+g%C3%BCncelleme%29+when%3A3d&hl=tr&gl=TR&ceid=TR:tr",
-  "son_calisma": "2026-12-27T19:41:11.210165+00:00"
+  "son_hata": null,
+  "son_calisma": "2026-12-28T10:53:16.823275+00:00"
  },
  "steam-rematch": {
   "aktif": true,
@@ -141,15 +141,15 @@
   "son_adet": 0,
   "toplam_yeni": 1,
   "son_hata": null,
-  "son_calisma": "2026-12-28T05:23:23.576841+00:00"
+  "son_calisma": "2026-12-28T10:53:16.823275+00:00"
  },
  "gn-rematch": {
   "aktif": true,
-  "hata_serisi": 1,
+  "hata_serisi": 0,
   "son_adet": 0,
   "toplam_yeni": 0,
-  "son_hata": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Rematch+Sloclap+when%3A2d&hl=tr&gl=TR&ceid=TR:tr",
-  "son_calisma": "2026-12-27T19:41:11.210165+00:00"
+  "son_hata": null,
+  "son_calisma": "2026-12-28T10:53:16.823275+00:00"
  },
  "steam-bf6": {
   "aktif": true,
@@ -157,23 +157,23 @@
   "son_adet": 0,
   "toplam_yeni": 4,
   "son_hata": null,
-  "son_calisma": "2026-12-28T05:23:23.576841+00:00"
+  "son_calisma": "2026-12-28T10:53:16.823275+00:00"
  },
  "gn-bf6": {
   "aktif": true,
-  "hata_serisi": 1,
-  "son_adet": 1,
-  "toplam_yeni": 27,
-  "son_hata": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28%22Battlefield+6%22+OR+%22Battlefield+REDSEC%22%29+when%3A2d&hl=tr&gl=TR&ceid=TR:tr",
-  "son_calisma": "2026-12-27T19:41:11.210165+00:00"
+  "hata_serisi": 0,
+  "son_adet": 2,
+  "toplam_yeni": 29,
+  "son_hata": null,
+  "son_calisma": "2026-12-28T10:53:16.823275+00:00"
  },
  "gn-cod": {
   "aktif": true,
-  "hata_serisi": 1,
+  "hata_serisi": 0,
   "son_adet": 0,
   "toplam_yeni": 30,
-  "son_hata": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28%22Modern+Warfare+4%22+OR+%22Call+of+Duty%3A+Warzone%22+OR+%22Call+of+Duty+League%22%29+when%3A2d&hl=tr&gl=TR&cei",
-  "son_calisma": "2026-12-27T19:41:11.210165+00:00"
+  "son_hata": null,
+  "son_calisma": "2026-12-28T10:53:16.823275+00:00"
  },
  "xbox-wire": {
   "aktif": true,
@@ -181,7 +181,7 @@
   "son_adet": 0,
   "toplam_yeni": 25,
   "son_hata": null,
-  "son_calisma": "2026-12-28T05:23:23.576841+00:00"
+  "son_calisma": "2026-12-28T10:53:16.823275+00:00"
  },
  "ps-blog": {
   "aktif": true,
@@ -189,23 +189,23 @@
   "son_adet": 0,
   "toplam_yeni": 17,
   "son_hata": null,
-  "son_calisma": "2026-12-28T05:23:23.576841+00:00"
+  "son_calisma": "2026-12-28T10:53:16.823275+00:00"
  },
  "gn-ps": {
   "aktif": true,
-  "hata_serisi": 1,
-  "son_adet": 4,
-  "toplam_yeni": 192,
-  "son_hata": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28PlayStation+OR+PS5+OR+%22PS+Plus%22+OR+%22State+of+Play%22%29+when%3A2d&hl=tr&gl=TR&ceid=TR:tr",
-  "son_calisma": "2026-12-27T19:41:11.210165+00:00"
+  "hata_serisi": 0,
+  "son_adet": 11,
+  "toplam_yeni": 203,
+  "son_hata": null,
+  "son_calisma": "2026-12-28T10:53:16.823275+00:00"
  },
  "gn-xbox": {
   "aktif": true,
-  "hata_serisi": 1,
-  "son_adet": 2,
+  "hata_serisi": 0,
+  "son_adet": 0,
   "toplam_yeni": 165,
-  "son_hata": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28Xbox+OR+%22Game+Pass%22%29+when%3A2d&hl=tr&gl=TR&ceid=TR:tr",
-  "son_calisma": "2026-12-27T19:41:11.210165+00:00"
+  "son_hata": null,
+  "son_calisma": "2026-12-28T10:53:16.823275+00:00"
  },
  "supercell-bs": {
   "aktif": true,
@@ -213,7 +213,7 @@
   "son_adet": 0,
   "toplam_yeni": 0,
   "son_hata": null,
-  "son_calisma": "2026-12-28T05:23:23.576841+00:00"
+  "son_calisma": "2026-12-28T10:53:16.823275+00:00"
  },
  "supercell-cr": {
   "aktif": true,
@@ -221,7 +221,7 @@
   "son_adet": 0,
   "toplam_yeni": 0,
   "son_hata": null,
-  "son_calisma": "2026-12-28T05:23:23.576841+00:00"
+  "son_calisma": "2026-12-28T10:53:16.823275+00:00"
  },
  "supercell-coc": {
   "aktif": true,
@@ -229,6 +229,6 @@
   "son_adet": 0,
   "toplam_yeni": 0,
   "son_hata": null,
-  "son_calisma": "2026-12-28T05:23:23.576841+00:00"
+  "son_calisma": "2026-12-28T10:53:16.823275+00:00"
  }
 }
