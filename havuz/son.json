@@ -1,18 +1,70 @@
 {
- "olusturma": "2027-01-02T10:52:41.909312+00:00",
+ "olusturma": "2027-01-02T12:12:41.715824+00:00",
  "haberler": [
   {
-   "id": "b7dfe23cd7796d76",
-   "oyun": "PS",
-   "baslik": "14 most-wanted PS5 games of early 2027",
-   "kaynak": "PlayStation Blog (resmi)",
-   "kademe": 1,
-   "tarih_tsi": "01.01 19:00",
-   "link": "https://blog.playstation.com/2027/01/01/14-most-wanted-ps5-games-of-early-2027/",
+   "id": "6c46dfc5431c95ed",
+   "oyun": "VAL",
+   "baslik": "Every Player at VCT 2027 EMEA Kickoff - Insider Gaming",
+   "kaynak": "Insider Gaming",
+   "kademe": 2,
+   "tarih_tsi": "02.01 15:00",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAtTVh5djJvemM2TzRmX1B1OHhaTldGR3JLNTFLRzgxYkpMR2FHbG9zODc2QkI5Y2ZaZGFyZ002T3RaSWlUcXlZY0tNZEZiLUtWTHBRMFFycDc0YTBOSjRkOV80bDJHenZWZG1oeWNrV1BzSk0?oc=5",
    "bitis": null,
-   "kaynak_id": "ps-blog",
-   "_ts": 1798819200.0,
-   "ilk_gorulme": "2027-01-01T21:40:56.977498+00:00"
+   "kaynak_id": "gn-val",
+   "_ts": 1798891200.0,
+   "ilk_gorulme": "2027-01-02T12:12:41.715824+00:00"
+  },
+  {
+   "id": "a0a6139536041c37",
+   "oyun": "LOL",
+   "baslik": "Ananta, 15 Ocak’taki lansmanı öncesinde 34,4 milyon ön kayıt sayısını aştı - EGW.News",
+   "kaynak": "EGW.News",
+   "kademe": 2,
+   "tarih_tsi": "02.01 14:41",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSmJnaDhoQmFjbGliVGlFRjdZdi14VUxjZF9aS2VtQ0xOVVFnbTh4U2RVNXdLR0hXQjIzemVENDlmYVEtSHEwcjlxQlhxWXJKTU01dzFZc3EzTHFEUXpDaHJKN0ZPZ20xZDMwTjEya1Ywc0JsLThMOERnUDhXTDhRcUlBU0FWYUJvQ1lmTkFQaEx0SVVKWnZoaUMxT1NjTlk?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-lol",
+   "_ts": 1798890061.0,
+   "ilk_gorulme": "2027-01-02T12:12:41.715824+00:00"
+  },
+  {
+   "id": "8bad483c10c4156e",
+   "oyun": "LOL",
+   "baslik": "Söylenti: Tides of Annihilation’ın Çıkış Tarihi Bu Ay Açıklanacak - EGW.News",
+   "kaynak": "EGW.News",
+   "kademe": 2,
+   "tarih_tsi": "02.01 14:02",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZWo2b3hVMmUzTHl5cWJHalc2UUlmSV9jb3lBV2M1NmRfN2k0Y29wWHQ5MWEyajltT0pFRTIwS3FHUWZxUGhyeWVsMk1FRTJBajZhZ1FVdklkUWZRS2tjMnppTzlTNWE1MFBKT0x1NWg0NG9kX24ydlctVkJlSERiUHZCNkJIZUwtVWtkVHBiVUlWTVFWRDlGWTJiVlB5N0k?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-lol",
+   "_ts": 1798887724.0,
+   "ilk_gorulme": "2027-01-02T12:12:41.715824+00:00"
+  },
+  {
+   "id": "9944d727fec5539f",
+   "oyun": "LOL",
+   "baslik": "LoL Nick Değiştirme: Ücretsiz Riot ID Değişikliği - Atarita",
+   "kaynak": "Atarita",
+   "kademe": 2,
+   "tarih_tsi": "02.01 14:00",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE14ekMtanB1bUVSSWdFTC0zRlh5cVo4eU5hQjNoNDJ4ajJtb0RVVW9CLUtMMVltRzhrZTQyUjFaNk9vOXkxcGhRbXYtdDRHR3FiaW5SNEppNA?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-lol",
+   "_ts": 1798887600.0,
+   "ilk_gorulme": "2027-01-02T12:12:41.715824+00:00"
+  },
+  {
+   "id": "b24e41fdfa02d19e",
+   "oyun": "LOL",
+   "baslik": "Watch Dogs filmi nihayet 2027'de vizyona girebilir - EGW.News",
+   "kaynak": "EGW.News",
+   "kademe": 2,
+   "tarih_tsi": "02.01 13:30",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUl94ZEVNNnhOZFV1ZzRjN3FEczFYY00wa2pFcTZZOWlNSWhkQlJjV3BWOVhOTmpxZjZIVkxRNXhDNXRHRGgzRjc1YU42YTc2NUU3b1lSTEYtOHZMc0Z3M2ExVUVWQjZBblZ2U0hEUjc5SjFnZ2VpajZiZDJmOXE2Unc4WkdMMkNWaUZuR29OZVdtMDdjYUFkZ0JvXzYtYlE?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-lol",
+   "_ts": 1798885859.0,
+   "ilk_gorulme": "2027-01-02T12:12:41.715824+00:00"
   },
   {
    "id": "fb134f6d03d5bb12",
@@ -145,6 +197,19 @@
    "ilk_gorulme": "2027-01-02T10:52:41.909312+00:00"
   },
   {
+   "id": "f908e6a097cbf42d",
+   "oyun": "GTA6",
+   "baslik": "GTA 6’da Grafik Ayarları Değişebilir! İki Yeni Seçenek Gündemde - 724ege.com",
+   "kaynak": "724ege.com",
+   "kademe": 2,
+   "tarih_tsi": "02.01 07:00",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTkhIcU5KcnE3UUJEZ0FILUp1bW5XM29zVjFCUzc4RmQyYXVFNGcyR2swSWZsUlJtbU5CMV9xZ09vOHhnaVpaNmxwTlpjeHlkYjE2MVp5QVBsZUJDVjVvc0wyNms2allqX0JPVXdsZHduRnlBZF92bWdtZk5LRW5nOGF3Vmc5SzRqWXZuVW5na1FGUlR3?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-gta6",
+   "_ts": 1798862400.0,
+   "ilk_gorulme": "2027-01-02T12:12:41.715824+00:00"
+  },
+  {
    "id": "640db624d0a5f410",
    "oyun": "XBOX",
    "baslik": "2027'de heyecanla beklenen cihazlar - Vietnam.vn",
@@ -169,6 +234,19 @@
    "kaynak_id": "gn-xbox",
    "_ts": 1798851094.0,
    "ilk_gorulme": "2027-01-02T10:52:41.909312+00:00"
+  },
+  {
+   "id": "1b6020f3a7528438",
+   "oyun": "PS",
+   "baslik": "PS Plus Ocak 2027 Oyunları Ghost of Yōtei Legends Kena Party Animals - BeeTekno.com",
+   "kaynak": "BeeTekno.com",
+   "kademe": 2,
+   "tarih_tsi": "02.01 02:29",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWFk0YWx4VXlFMXM0WGEzaC1Ed2h4NF8xVms3Z01ad1FMUDd3UTFIZ1lEbmpyLVBHb1pNNDBQNUpMQVBNajM0clpVVEVWeXI2UUhPcTlvdUJmTTN0bW5tZTlld1d1OTgzS2ZWZF8xajY2Slp6LW1tdmF4OC1yYlA5ZDZXcHVQNTJxdXE0OS1yeUhudnc?oc=5",
+   "bitis": null,
+   "kaynak_id": "gn-ps",
+   "_ts": 1798846155.0,
+   "ilk_gorulme": "2027-01-02T12:12:41.715824+00:00"
   },
   {
    "id": "46936c788bfbead3",
@@ -197,19 +275,6 @@
    "ilk_gorulme": "2027-01-02T10:52:41.909312+00:00"
   },
   {
-   "id": "3cf1a193c473b858",
-   "oyun": "PS",
-   "baslik": "PS Plus Ocak 2027 oyunları açıklandı: Ghost of Yotei sürprizi - PCHocasi",
-   "kaynak": "PCHocasi",
-   "kademe": 2,
-   "tarih_tsi": "01.01 23:29",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPa3hoaGVtaGpTRlo2aUlkb3U0S2RXSEQtc3R6cE5TRkd0RUtkLUZFTG9oU2pnREpuVlNzZndfcUtMejZnRDBBbm41cTBpUUVRbFh4MnhkMDJVYmpsWWh3MVA0TVBDNThQRTdsaTV6MjdscnpBZEw5aVVOWUdMZTZFTWszZ3MzM3hFVG9SaW9n?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-ps",
-   "_ts": 1798835340.0,
-   "ilk_gorulme": "2027-01-01T21:40:56.977498+00:00"
-  },
-  {
    "id": "08c70445898d22db",
    "oyun": "PS",
    "baslik": "Sahte Xiaomi SU7 çarpışma videosu çeken fenomenin hapis cezası onandı - Technopat",
@@ -223,17 +288,17 @@
    "ilk_gorulme": "2027-01-02T10:52:41.909312+00:00"
   },
   {
-   "id": "78748dc861630a81",
-   "oyun": "LOL",
-   "baslik": "Cengiz Toksöz: Türkiye Geleneksel Türk Okçuluk Federasyonu'nda 25 binin üzerinde lisanslı sporcu - 懂球帝",
-   "kaynak": "懂球帝",
+   "id": "0e5634c12462b72c",
+   "oyun": "PS",
+   "baslik": "Sahte Xiaomi SU7 çarpışma videosu çeken fenomenin hapis cezası onandı - Technopat",
+   "kaynak": "Technopat",
    "kademe": 2,
-   "tarih_tsi": "01.01 22:52",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5VMDlSdWNxdTBwNnQ2aWF2eFFOVFZ2Z3paUzg3c2ZZd3BKWDk5Sks5YlpVZ3VYR3NvVVpzMjJQVnFWYTduNF93NHZDQ3E1bkk?oc=5",
+   "tarih_tsi": "01.01 23:02",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWHdyVjd3REdoYmhSRHJnS0ZfMHhnUlBNLUxZT3dXN1E5azZMWFNpOUt2SWVyZWFtV2xHM0RmSW9vLVprblIzeEsteTJSWTZyTk1PTjVpaHoxQi03aElOTWFaSHZlWTdwREpaYUgwMXAwZmpOUHprcHdaSGJsUFZfMmo4eHlBby1zWnJyYTNaVm8zWnFfWE52NDFDRmQzRE1HUVZjT1l1WVZ0RVJUblBrYzh6bFRsZ2s?oc=5",
    "bitis": null,
-   "kaynak_id": "gn-lol",
-   "_ts": 1798833146.0,
-   "ilk_gorulme": "2027-01-01T21:40:56.977498+00:00"
+   "kaynak_id": "gn-ps",
+   "_ts": 1798833740.0,
+   "ilk_gorulme": "2027-01-02T12:12:41.715824+00:00"
   },
   {
    "id": "5ceb028c6a03a594",
@@ -249,30 +314,17 @@
    "ilk_gorulme": "2027-01-02T10:52:41.909312+00:00"
   },
   {
-   "id": "a27358f4929ff07a",
+   "id": "f8c46aa55bbb8af5",
    "oyun": "XBOX",
-   "baslik": "21:9 QD-OLED monitörde sağda ve solda yanık - Technopat",
-   "kaynak": "Technopat",
+   "baslik": "Sadece kamyonlar değil – American Truck Simulator konsol çıkışında otomobiller de mevcut olacak! - Simulatoren-News",
+   "kaynak": "Simulatoren-News",
    "kademe": 2,
-   "tarih_tsi": "01.01 21:54",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaURDY1U0MVB6d1d5RzZ0QmtadWNMR0hLOGdnLUhiZ3F1WERPOFZXVFowTkNzS3Y3Ym5ablpDd01yQnB0bGJzdGhMMDJsaDZ3TlQxQ294dTNZakY5Z3FrWS1PY0xhR2FZeEJBOEZ6TU1tSjFXanF4SXJPSE1aZ1lUczVaaVBBSWt2eXc0MWRRZ3NOcF9KaE00ZEpxNktRZnRObWdhV2p3?oc=5",
+   "tarih_tsi": "01.01 22:00",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQNzc1TTlyQ2tPLW9TVHlDYTVWam1lYVR2UkZjRl9Ic2RTd25VdTNlWkJwY2RUSlkzV2xBbnByXzNTQVFXUDNReFF2ZzBadHdlWXV5VjRXazdiRXdGM2ZnYU1TZmhUTFNYN1FrTElLdDlPaW50a3owTk0zUFU0b3pkd1c2Tk42ZzVTbm0wd0psdk1tQ0xpR2hldzU0YUw2NXJlaFg3RG5TOUMxS1NORllkblpsZWsyZlppYTZqd1ptY24xcFFoQ3EtWk03Q3JGYlFaeGJtamRRMEZXMUhJVkl1Z01TMERpRTNr?oc=5",
    "bitis": null,
    "kaynak_id": "gn-xbox",
-   "_ts": 1798829640.0,
-   "ilk_gorulme": "2027-01-01T21:40:56.977498+00:00"
-  },
-  {
-   "id": "ae290bb8818de0e7",
-   "oyun": "LOL",
-   "baslik": "Chwalińska Bencić'i yendi: \"Wuhan'dan beri iki aydır resmi maç oynamıyordum\" - 懂球帝",
-   "kaynak": "懂球帝",
-   "kademe": 2,
-   "tarih_tsi": "01.01 21:33",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9sN3RHT3c4WjlhbmFyS2VXQ1BpblpuNTQyTW5sMFRZWHl5ZDZDM1FaTk5OUlVBSFVkU2UtTTlrZzh1cW42MWowQUZnYkdxbmc?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-lol",
-   "_ts": 1798828382.0,
-   "ilk_gorulme": "2027-01-01T21:40:56.977498+00:00"
+   "_ts": 1798830000.0,
+   "ilk_gorulme": "2027-01-02T12:12:41.715824+00:00"
   },
   {
    "id": "4e25fda1953dccde",
@@ -286,58 +338,6 @@
    "kaynak_id": "gn-xbox",
    "_ts": 1798827320.0,
    "ilk_gorulme": "2027-01-02T10:52:41.909312+00:00"
-  },
-  {
-   "id": "1eab75606aae3aa8",
-   "oyun": "XBOX",
-   "baslik": "10 Billion Mosquitoes iki çıplak elle başlıyor, sayacı da gerçekten sıfıra iniyor - Martin Cid Magazine",
-   "kaynak": "Martin Cid Magazine",
-   "kademe": 2,
-   "tarih_tsi": "01.01 21:00",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVE5qb2l4VHpWbkxIb0QwS21iN3hiOF9ldjQtTlJKX0c0eWN4WlZpMGx1M1JFdVVaZDhMWG55QVRlejZJX2NDRFJjbWpOQnV0UW1BWmtpT0RyQ25IWlN4TXdTdDVpNnFzdVBEckRycjBhT0pROExOR0VCTnpFRnNtZ2MxWVd3X3BNXzlFc2cwMUMtYnN5MkxPcFRVN3UxZw?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-xbox",
-   "_ts": 1798826400.0,
-   "ilk_gorulme": "2027-01-01T21:40:56.977498+00:00"
-  },
-  {
-   "id": "1fbdedde26fc38d1",
-   "oyun": "GENEL",
-   "baslik": "Alperen Şengün NBA MVP Yarışında 6. Sırada - Spor Depor",
-   "kaynak": "Spor Depor",
-   "kademe": 2,
-   "tarih_tsi": "01.01 20:02",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1zR3VMZm02V1I2QTNnbHVhME1EZVBUUkZGbGowRERnbWVyYTZwVllZc1NkaG1aaldNNkZwMFJ0TFU1cGs0VU55NGhwWGc1ekIyR3dMTEdTc3lmamJndXI2V1dZVEFXVkFCUi1ubXJoTzRIRHJLV0E?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-tr-espor",
-   "_ts": 1798822920.0,
-   "ilk_gorulme": "2027-01-01T21:40:56.977498+00:00"
-  },
-  {
-   "id": "574bc53aba084377",
-   "oyun": "PS",
-   "baslik": "PS5 2027 oyunları, Ocak'tan Mayıs'a çıkış tarihleri - Meteora Web",
-   "kaynak": "Meteora Web",
-   "kademe": 2,
-   "tarih_tsi": "01.01 19:16",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcXY2Q29PWGd3QjJMZlg0UWdTMmpVV3g2dXZ2QVJtd2VBQ3ZHdktUYzJmTkZKVnE4RTNuU1VUaG5YRTZGb0swUHk3UzBxeGdDaFI0T1U2alVMNWR2SF9tb1BRaVBia3VsMFBLRDBmTGZ5SEpUME8tTmZWYnpwQVE2NlNNQ3ZIUG9lMHlxQQ?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-ps",
-   "_ts": 1798820172.0,
-   "ilk_gorulme": "2027-01-01T21:40:56.977498+00:00"
-  },
-  {
-   "id": "d30fa19e914b0fd3",
-   "oyun": "PS",
-   "baslik": "PS5 oyun kayıtları USB'ye yedeklenebilir - ShiftDelete.Net",
-   "kaynak": "ShiftDelete.Net",
-   "kademe": 2,
-   "tarih_tsi": "01.01 19:09",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5sbEJUTVpCTVlNRm4xQlNDWGpQRGpDWlY4bzVRVGFwaVdnZU8xdXAzNGxLd0ZickFEVHdCYzM3VlY0ZmphNnVQVndjZk5nYV95MnViRDA0OEg4MVl1b0FGbUphWldvLWdwWC1idFBCbUJhZw?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-ps",
-   "_ts": 1798819743.0,
-   "ilk_gorulme": "2027-01-01T21:40:56.977498+00:00"
   },
   {
    "id": "ef2f5bd946fd6875",
@@ -366,58 +366,6 @@
    "ilk_gorulme": "2027-01-02T10:52:41.909312+00:00"
   },
   {
-   "id": "01b1a6b55fd4e594",
-   "oyun": "GENEL",
-   "baslik": "Spor Depor Mercek: İkinci Yarının İlk 15 Dakikası Ne Kadar Önemli? - Spor Depor",
-   "kaynak": "Spor Depor",
-   "kademe": 2,
-   "tarih_tsi": "01.01 18:30",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUVpLa3BSQ3VoR0R5dzNzMU93VS1MMVVFVWY0ZEFaYWVEb25abFRTRjRqUm9hY2oxVEZMT2VoTGo4UElaRFU3NmxZbHZUS19WUERiTk81VExXV3lzT2d5NlRKMW91OTM1T3lDZ25SM29mcThHV1Z1WEN5VkhtY0h0ODZxb3JtRmJoZ2hjbmNieUhJMFBI?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-tr-espor",
-   "_ts": 1798817400.0,
-   "ilk_gorulme": "2027-01-01T21:40:56.977498+00:00"
-  },
-  {
-   "id": "37ea270c059b945e",
-   "oyun": "PS",
-   "baslik": "PS5 jailbreak, PlayStation Plus duvarının arkasındaki özelliği ortaya çıkardı - Technopat",
-   "kaynak": "Technopat",
-   "kademe": 2,
-   "tarih_tsi": "01.01 18:22",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lcXNVWTJVcmFMWlJCQ0txSjBXb1JXNkwwWGtEVUk0bWhFM2h3aktYZE41eS1VRzVtM1N5eG02c0padVJvcnhEb0hOV05ZTDE3U2tkR1EzQ3VTU0NwR3ptb9IBZkFVX3lxTE5FSmY5d2NxNllNdXZhQ20wTk9OMlJkQ2JISFdRdHhnTUJpU1doRktFbzFlNXY5UXRQQWtsWmxyaVNTV0ppcldpMk9fMTk2clFFZE5aaW9tNm80UFcwZXhjd0pCeTVLdw?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-ps",
-   "_ts": 1798816944.0,
-   "ilk_gorulme": "2027-01-01T21:40:56.977498+00:00"
-  },
-  {
-   "id": "726d4f8dd9e0df21",
-   "oyun": "PS",
-   "baslik": "PS5 jailbreak, PlayStation Plus duvarının arkasındaki özelliği ortaya çıkardı - Technopat",
-   "kaynak": "Technopat",
-   "kademe": 2,
-   "tarih_tsi": "01.01 18:22",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSFZibk1MZmdRUzlOaUVoVzB6dnN6X194eHBkbktRQVg2U3FXRkNDLVF1bWtOUVhiY3lWREZNdTNKelEzV1prbFoweTBxSk9hbHZoS0dXbEJEdnNkRWRPdFBXRzBfNXlwbGo5NlRHdGhGdUk5YkRwR1FsSURHYU1uQmRaM2tjSFVaLWxOY0t2Y0dhVk0wV0g4RGhzalgzbFFnR00tY0FwN05ZdW5lSzJ6WXdQZXR1TEVRU1VqVDctVzc?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-ps",
-   "_ts": 1798816939.0,
-   "ilk_gorulme": "2027-01-01T21:40:56.977498+00:00"
-  },
-  {
-   "id": "99bb5c7dc5b3112f",
-   "oyun": "PS",
-   "baslik": "PS5 jailbreak, PlayStation Plus duvarının arkasındaki özelliği ortaya çıkardı - Technopat",
-   "kaynak": "Technopat",
-   "kademe": 2,
-   "tarih_tsi": "01.01 18:22",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaFJkTUItWUtmN3ZXSkJMTTBCT0hqNEgyWnVNS1VPS0FOWFlzVzhnRmhpX3dTaFRsaFctdmtPb3FhcGRIaHRnZzhUNi1YdkpSaWZaNExwZHM5d2dZTk9OZHVyMTQ3UFVodHlOUU1EaHJfR3F3U1YxNnF6R2FKdHpNR0RyYUxiTEZqZUR1dFNLTXlWMDlINElpdW54TEJraGpjd2ZHSklLYXNCVmtONVUtNjdpTGV3dnlDSFRWbWo1NXdUeWgzZXRLVg?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-xbox",
-   "_ts": 1798816939.0,
-   "ilk_gorulme": "2027-01-01T21:40:56.977498+00:00"
-  },
-  {
    "id": "f8076a64c518b078",
    "oyun": "PS",
    "baslik": "PS5 jailbreak, PlayStation Plus duvarının arkasındaki özelliği ortaya çıkardı - Technopat",
@@ -429,19 +377,6 @@
    "kaynak_id": "gn-ps",
    "_ts": 1798816939.0,
    "ilk_gorulme": "2027-01-02T10:52:41.909312+00:00"
-  },
-  {
-   "id": "b4fd23b1e86f267b",
-   "oyun": "GENEL",
-   "baslik": "Asus ROG'dan 750 Hz'e çıkan beş yeni OLED oyuncu monitörü - Oyun Günlüğü",
-   "kaynak": "Oyun Günlüğü",
-   "kademe": 2,
-   "tarih_tsi": "01.01 17:59",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOF9wSDQyY3hqN0hiSm05Q3pudDdQaWhhWWRrUXFXOXJ5RUNMRUtwVFVCc3JYTl9FRWtqVUpzeUpIRjJOXzZwcDc1UldkTW5NcDdOaGxUUVJnczdOeFNwaU9qSkRKTEdnMU84X1JxM1g4SjZLUEpoM0FaTHRrRjMtVlp2Z21rRkNrdi0wSXNEUkhyQWp6SWtob3YwWk51N2duazJwOQ?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-tr-espor",
-   "_ts": 1798815565.0,
-   "ilk_gorulme": "2027-01-01T21:40:56.977498+00:00"
   },
   {
    "id": "00609aeca618601f",
@@ -457,19 +392,6 @@
    "ilk_gorulme": "2027-01-02T10:52:41.909312+00:00"
   },
   {
-   "id": "ff0cb226572bd479",
-   "oyun": "XBOX",
-   "baslik": "Stranger Than Heaven PC sistem gereksinimleri açıklandı - Oyun Günlüğü",
-   "kaynak": "Oyun Günlüğü",
-   "kademe": 2,
-   "tarih_tsi": "01.01 17:38",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOV3JyOEdBOFE2WDdZUk4zMVJoOVh4N0dOMW8tSW9LTU1IY0I5aFVFTnhEQlpkSFQ3UmhBWXZ1MWRBbVh6aDVpSHA3cFdRZV9wTWV0aGpFNWo3WmJvNGN5eldDcGE0UDNnSV95MjF1a2FGQVpMMFRYS001dVlVTTc5OFI2aHQ1NVc3U2w1QVFhbXJhVTBFU3lyd2NudTdpSzQ?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-xbox",
-   "_ts": 1798814283.0,
-   "ilk_gorulme": "2027-01-01T21:40:56.977498+00:00"
-  },
-  {
    "id": "cf4ae1e111ea10ab",
    "oyun": "CS2",
    "baslik": "JBOEN returns to BIG to replace gr1ks*",
@@ -481,58 +403,6 @@
    "kaynak_id": "hltv-rss",
    "_ts": 1798814100.0,
    "ilk_gorulme": "2027-01-02T10:52:41.909312+00:00"
-  },
-  {
-   "id": "616732a0b385fbe3",
-   "oyun": "LOL",
-   "baslik": "Torbalı’da basılan kart oyunu matları yurt dışındaki masalara gidiyor - www.sondakikaizmir.com",
-   "kaynak": "www.sondakikaizmir.com",
-   "kademe": 2,
-   "tarih_tsi": "01.01 17:15",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbFpKd2wwTEFfU291alcxdURYWlE4YkRMV19kRDJ0VTc0X3BFSFVLYTJGOUZNbnlvY3h5YzlRMm1xU3RqWEpiOEZHekYzeU5vMnd5WGxaVGx2N2hlUENlbWJ3VEg5Tm43dTc5UWxmTUNvaVBjYTZsWkVtM240TjduZmJLcVpjdG84V1hmX1RmN052aEJCbDdfSl9LMUZmY0UwSWc?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-lol",
-   "_ts": 1798812955.0,
-   "ilk_gorulme": "2027-01-01T21:40:56.977498+00:00"
-  },
-  {
-   "id": "d74da8023dcd91af",
-   "oyun": "GENEL",
-   "baslik": "Ticaret Bakanlığının yeni gümrük kararında oyuncular yok - Oyun Günlüğü",
-   "kaynak": "Oyun Günlüğü",
-   "kademe": 2,
-   "tarih_tsi": "01.01 17:06",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQjAxMHlVMDN6by1OcDBiblpKelBMLXNXQ01Jd01SbERfR1lYRlNkbmp3cEc0S1l2UUNZS0FnWjZDWTQ0Wkw4QWlJNkQtVFlMN0x2MmNCU3pNUEduSmxsYnlXMy1lR2dySV9qVnNSd0xHRi1PQVZlelZqSjFRTVZhel9xZElTQUl6WFpfZ0JWZUFXT21uc0kySk9Pc1FUY0lJ?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-tr-espor",
-   "_ts": 1798812415.0,
-   "ilk_gorulme": "2027-01-01T21:40:56.977498+00:00"
-  },
-  {
-   "id": "e1c1160a953d8f3f",
-   "oyun": "GENEL",
-   "baslik": "Süper Lig'de Ara Transfer Dönemi Başladı: İşte Unutulmaz Kış Transferleri - Spor Depor",
-   "kaynak": "Spor Depor",
-   "kademe": 2,
-   "tarih_tsi": "01.01 16:56",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMHJ3Tk5Sb2JCZURVcXZ1OFJFQTBIdk9GTUVBLTJncEgyOHdrX1J0NTB4WkdPeEViQ0d5VHMtUXVIMjBlYW8tWHlESTU1NWk2N3RLS3NESGN4V2xQNElyVklRZVJ4YnF3NURQQ3A3Ri1sbW1UWWVPNXVxV0h0dnN0eTRXMmVFLWxpTEtyWlNNNEt5R2cwTF9ZOFQwamZVUGJ6MktIZ3lmaVRWSjlzWkE?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-tr-espor",
-   "_ts": 1798811760.0,
-   "ilk_gorulme": "2027-01-01T21:40:56.977498+00:00"
-  },
-  {
-   "id": "3a1a959f696c2e8e",
-   "oyun": "GTA6",
-   "baslik": "GTA 6 satışları tahminen 65 milyona ulaştı, PlayStation Store’da hâlâ indirim yok - Martin Cid Magazine",
-   "kaynak": "Martin Cid Magazine",
-   "kademe": 2,
-   "tarih_tsi": "01.01 16:42",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYkMwbTlSbEJDOXZmUkJmekkxY0VBNGhJcjFOY1pUSEVYWXR1eDJtNHZHWERTazFyM0V4ZjctbzJUZFFjWmJmM2FJSUo3VTBuVkRPMGNpQV9MbHo1a25kM0E0a3NTZmtxS2tocGVELWRKeElJdGhvZmJfWGtFVE9INjMyV29yTVVDSjN5d2pHamNVNURxaXcwb21JZlJCQUVBMnAtbFNMdlVndW1HY1ZENjZJMlZWY1Bo?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-ps",
-   "_ts": 1798810958.0,
-   "ilk_gorulme": "2027-01-01T21:40:56.977498+00:00"
   },
   {
    "id": "951789fd474751be",
@@ -548,58 +418,6 @@
    "ilk_gorulme": "2027-01-02T10:52:41.909312+00:00"
   },
   {
-   "id": "eb19f5a6b7d6f4a1",
-   "oyun": "GENEL",
-   "baslik": "Asus ROG, yeni Zephyrus modellerini CES 2027'de gösterecek - Oyun Günlüğü",
-   "kaynak": "Oyun Günlüğü",
-   "kademe": 2,
-   "tarih_tsi": "01.01 15:35",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNS3hPUklhY1p5U0tnaHpKMU9NaEllMHFvRHhMWkE0V1VJNEY3SUhHMTFTM3M5SGx1MmxlbjVYdUg4U0tQTTJiSzU5Sm9xZjg5RkJ5UW5SUWxIUmJNMVUyN29YWlZMTEVvYmpCU1FuYUIydUY4Q0Q3TnJXOWt3SEZ2NVF4bjNHaF90N0NUR2oxVVY2U2xfYkJFRmJhNlhpZXFZaTFz?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-tr-espor",
-   "_ts": 1798806900.0,
-   "ilk_gorulme": "2027-01-01T21:40:56.977498+00:00"
-  },
-  {
-   "id": "8e68e21534dffbf3",
-   "oyun": "XBOX",
-   "baslik": "2027'de hangi oyun ne zaman çıkacak? İşte merak edilen liste - Ege Telgraf",
-   "kaynak": "Ege Telgraf",
-   "kademe": 2,
-   "tarih_tsi": "01.01 14:17",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObG1yaUk5N0I1ajg4eDd2cGdqZWFYWmNHWGREYS1PeEdmNU16Q3o1c2tUZmR3aTRWOVBGXzEwVFV1WTFPZmNZXzVQdVlNS2ZsQWZmb2xmZVRFZGtIbXRZQUJ2al9LMzhTUTNTRlJIVDl3TldKektGUmw3dmpqaHFuLXJHc2ZZNmVVblpSaUpR?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-xbox",
-   "_ts": 1798802220.0,
-   "ilk_gorulme": "2027-01-01T21:40:56.977498+00:00"
-  },
-  {
-   "id": "f0f4f7f1e6353f18",
-   "oyun": "PS",
-   "baslik": "Konsol lansmanında doğrudan otobüsler – SCS, PS5 ve Xbox için Euro Truck Simulator 2'de Coaches'ı doğruladı! - Simulatoren-News",
-   "kaynak": "Simulatoren-News",
-   "kademe": 2,
-   "tarih_tsi": "01.01 14:00",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNk03b3RmM090VFRydTV0cGV2VDhKNEdkc2Y5VXNzVkRWeGstUzVwaEpSaUt0d012RkY2RGJSNW9WUllPeTRNN2RaR24zOFRiU0pUTm8xTTltdGZQem5ZUUdfeFFGZHNURDN5VW1Bd0xIdUR4ZXBpN1RVNXVub09WVzNjRlkzNnVwWFBGa2J6QXZ5UU1nWVlUWThFNndCWjBNRG92UENvcURoX0xvNkZhbUxmeldGcE9wZEhhMVFDREc1VTZXOTNVY01NTXJ2Slgtb3ZrcG42d0NxaUk?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-xbox",
-   "_ts": 1798801200.0,
-   "ilk_gorulme": "2027-01-01T21:40:56.977498+00:00"
-  },
-  {
-   "id": "cd911726e2fbecd9",
-   "oyun": "GENEL",
-   "baslik": "Trabzon'da gençlik merkezi ve kamp projeleri için çalışma başlatılıyor - Yorumla.Net",
-   "kaynak": "Yorumla.Net",
-   "kademe": 2,
-   "tarih_tsi": "01.01 12:52",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYkZTSkItNmRSUVV4dFBOeFdRUFVqMlRPcjdUQTdOOTYtMF94cnIzaE1fUGFraGhpTGRXNnRkbVNIcE1TVGVqYXY4Y2c3dl9zQ2ZucWhCaUxjTUljZjRkR0Q3eGZwZWNkZmNBS1N3cXdwb0xCNDc1T0poOVEtcXAtVWg0ZkRmMlBTM0Y0ckhSWFhFUm1QSDBxWUxCdncycVpvdk5GTzhHZHNNbVE3?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-tr-espor",
-   "_ts": 1798797152.0,
-   "ilk_gorulme": "2027-01-01T21:40:56.977498+00:00"
-  },
-  {
    "id": "47584d8bd03c0824",
    "oyun": "GENEL",
    "baslik": "Garena Challenger Series Spring 2027 - Seat Challenge - AoV - İzleyici, Genel Bakış, Ödül Havuzu - Esports Charts",
@@ -611,45 +429,6 @@
    "kaynak_id": "gn-tr-espor",
    "_ts": 1798794324.0,
    "ilk_gorulme": "2027-01-02T10:52:41.909312+00:00"
-  },
-  {
-   "id": "2ee505fa2ca66b2f",
-   "oyun": "GENEL",
-   "baslik": "Birmingham City - Portsmouth maçı ne zaman, saat kaçta, hangi kanalda? Canlı izle - Haber Sunum",
-   "kaynak": "Haber Sunum",
-   "kademe": 2,
-   "tarih_tsi": "01.01 12:03",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9lLXFPNXFBOGo4SjVLUVdjX2pCd0JldkF2dzdtYTJJQ00wYlhTNFhaOEpOby10LWdBX0N2NkNTaFJpcmZ0OTB0MUJlUmlSNjNCQkxOVHlsSG1EMmlaUnFXVTZrOXVTWnJCems1cmtSRk9KWDdyOGtPVA?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-tr-espor",
-   "_ts": 1798794199.0,
-   "ilk_gorulme": "2027-01-01T21:40:56.977498+00:00"
-  },
-  {
-   "id": "7c45a84da628cd69",
-   "oyun": "GENEL",
-   "baslik": "Mete Gazoz'dan espor hamlesi: Hedefim 11 olimpiyat - Haber Sunum",
-   "kaynak": "Haber Sunum",
-   "kademe": 2,
-   "tarih_tsi": "01.01 11:57",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdFlMamVGdDNOczd4YzhPSFEyN0pUVUJ2QTNqUi1WNmNfeWlJR1VrYUl3eEhTNFQzVXlFYkR4djgxN3hBR1g0dGhUbHNmUE8xUENmZm8zMG9TbERKSzI1b1FLd2sxUjBQNG9fNHJhSzZsZEpPQnpNZkgxWUtoeVk5OFRYd0FrMlR0WmRTOA?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-tr-espor",
-   "_ts": 1798793831.0,
-   "ilk_gorulme": "2027-01-01T21:40:56.977498+00:00"
-  },
-  {
-   "id": "0854b35b17869058",
-   "oyun": "GENEL",
-   "baslik": "Milli okçu Mete Gazoz'dan SABAH Spor'a özel açıklamalar! - Sabah",
-   "kaynak": "Sabah",
-   "kademe": 2,
-   "tarih_tsi": "01.01 11:31",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWmFyenY2V3UxTUUzNm9IWklpUlBRMm53Q3ZKNVBkSllBVnV0X0NtZTVvMHAtRnBERmUza3hzUmRxd3FmVHpFVk9xeWRVcU1vYmdjUFJ6dnEwSi1iSHFWc2hSRkY0N2ZlbVNrcEphMkRNdzNQX3NFb2RDLVhod2F5ckF1QTFWbXpseURaczUtTHh6RUhXaThndzYxMjAyTHdwTVBLTi1DYXBXQdIBrAFBVV95cUxNVS1BRVBlQ2ZGVThMSGhfMGt1QzFncHB5RVlYR2VEMjE5Tmg5ckxtTHFvdjdydnJqV19jX0RubTA3Snk2YjVVUkNfZHFuQjQxQkt2LVpLOWJaaHpob2pqcWlRUFFFUXJaUlRoRW1jSnFpbHdoNUFKNkcxajdOckp0ZzB0Y3NoMUNpYmhiV3AxTVFIQlhNc211OW1EZ0JkenVJSkhjbmRRR05QZmpJ?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-tr-espor",
-   "_ts": 1798792306.0,
-   "ilk_gorulme": "2027-01-01T21:40:56.977498+00:00"
   },
   {
    "id": "005be23d2897bf9a",
@@ -689,19 +468,6 @@
    "kaynak_id": "gn-tr-espor",
    "_ts": 1798779600.0,
    "ilk_gorulme": "2027-01-02T10:52:41.909312+00:00"
-  },
-  {
-   "id": "82f260cc960d3d73",
-   "oyun": "GENEL",
-   "baslik": "Watford - Queens Park Rangers maçı ne zaman, saat kaçta, hangi kanalda? Canlı izle - Haber Sunum",
-   "kaynak": "Haber Sunum",
-   "kademe": 2,
-   "tarih_tsi": "01.01 03:52",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE93SzFUOFpBdk8yMjltRFNnMmtfR0hFaWtMdXk5aDZoWVN0SE85U20xOGlwZU9xaXdXNkdmNzZpN2VmalNNV2taeC1kOWVpdFRSQl8wRHN4WU5OQzlNRTQtMm1kOEZ6SV9iVk5oLVpCanZkWlUxSUt0QnlR?oc=5",
-   "bitis": null,
-   "kaynak_id": "gn-tr-espor",
-   "_ts": 1798764755.0,
-   "ilk_gorulme": "2027-01-01T21:40:56.977498+00:00"
   }
  ]
 }
